@@ -23,7 +23,7 @@ probabilities of the reader. The last two are produced anyway.
 | A certified delivery rule keeps the error target of 0.30 | 16 of 16 conditions | `analisis_propio/out/p157_report.txt` |
 | A rule calibrated with BM25 does not carry over to a dense retriever | error up to 0.4752 | `analisis_propio/out/p159b_report.txt` |
 
-Four readings fixed in advance failed and are reported in the article (its Table 10). One further pass that asks the reader whether its answer is true adds to the reader set in four of four conditions, and the lexical agreement of ten sampled answers does not (`analisis_propio/out/p168b_report.txt`, `p168d_report.txt`, `p168e_report.txt`; Table 9 of the article).
+Four readings fixed in advance failed and are reported in the article (its Table 10). One further pass that asks the reader whether its answer is true adds to the reader set in four of four conditions, and the lexical agreement of ten sampled answers gives no qualifying gain (`analisis_propio/out/p168b_report.txt`, `p168d_report.txt`, `p168e_report.txt`; Table 9 of the article).
 
 ## 3. Where things are
 

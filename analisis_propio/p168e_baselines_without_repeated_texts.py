@@ -49,7 +49,8 @@ def main():
     for data in ("triviaqa2", "popqa2"):
         T = {str(q["qid"]): q["question"].strip().lower() for q in json.load(open(R.H / "p98_minilm6" / data / "plan.json"))["queries"]}
         for tag in ("qwen7b", "phi35"):
-            assert (R.H / "p168c" / f"{data}_{tag}_ptrue.jsonl").exists(), "P(True) must be read as the difference of logits of p168c"
+            source = R.H / "p168c" / f"{data}_{tag}_ptrue.jsonl"
+            assert source.exists() and all("log_odds" in json.loads(l) for l in open(source)), "P(True) must be read as the difference of logits of p168c in every record"
             z = R.load(data, tag); y = z["y"]; n = len(y); fold = rng.permutation(n) % R.FOLDS; draws = rng.integers(0, n, (R.BOOT, n))
             zn = C.pair("minilm6", tag, data[:-1], R.K)[1]; row = {str(q): i for i, q in enumerate(zn["qid"])}; S = np.asarray(zn["score"], float)[[row[str(q)] for q in z["qid"]]]
             seen = set(); first = np.array([not (T[str(q)] in seen or seen.add(T[str(q)])) for q in z["qid"]]); m = int(first.sum()); texts = {}
