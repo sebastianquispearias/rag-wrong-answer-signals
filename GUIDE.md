@@ -29,10 +29,9 @@ Four readings fixed in advance failed and are reported in the article (its Table
 
 | What | Where |
 |---|---|
-| Every number with its file and quoted lines | `analisis_propio/article_b_claims.json`, readable table in `analisis_propio/article_b_claims.json` |
+| Every number with its file and quoted lines | `analisis_propio/article_b_claims.json` |
 | Plan written before each analysis | `analisis_propio/pNN_NOTA_<date>.md` |
 | Script and output of each analysis | `analisis_propio/pNN_*.py`, `analisis_propio/out/pNN_*` |
-| Critical review of the draft against ten criteria | `analisis_propio/out/REVISION_CRITERIOS_ARTICULO_B_2026-12-28.txt` |
 
 ## 4. How to check it
 

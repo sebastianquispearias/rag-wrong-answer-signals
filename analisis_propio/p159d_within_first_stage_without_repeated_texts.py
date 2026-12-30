@@ -61,9 +61,15 @@ def counts():
 def table():
     a = pd.DataFrame([r for f in sorted(ORIGINAL.glob("rows_*.json")) for r in json.load(open(f))]); b = pd.DataFrame([r for f in sorted(M.ROWS.glob("rows_*.json")) for r in json.load(open(f))])
     on = ["stage", "reranker", "data", "k", "kind", "name"]; d = a.merge(b, on=on, suffixes=("", "_first")); t = d[d.data == "triviaqa"]
-    worst = max(float(np.nanmax(np.abs(t[c] - t[c + "_first"]))) for c in KEYS)
+    worst = max(float(np.nanmax(np.abs(t[c] - t[c + "_first"]))) for c in KEYS); det_t = t[t.kind == "detection"]; labels = int((det_t.reading != det_t.reading_first).sum())
+    unique = not a.duplicated(on).any() and not b.duplicated(on).any() and len(a.groupby(on[:4])) == len(b.groupby(on[:4])) == len(B.CONDITIONS)
     print(f"conditions: {len(a.groupby(on[:4]))} with all records, {len(b.groupby(on[:4]))} with first texts; TriviaQA (no repeated text): largest absolute difference with the rows of p159c {worst:.3g} over {len(t)} rows")
-    print("GATE PASSED" if worst == 0 and len(t) > 0 and len(d) == len(a) == len(b) else "GATE FAILED")
+    print(f"TriviaQA: detection labels that differ from those of p159c {labels} of {len(det_t)}; keys unique and the {len(B.CONDITIONS)} conditions present: {unique}")
+    ok = worst == 0 and labels == 0 and unique and len(t) > 0 and len(d) == len(a) == len(b); print("GATE PASSED" if ok else "GATE FAILED")
+    if not ok:
+        sys.exit(1)
+    for s, rr in dict.fromkeys((c[0], c[1]) for c in B.CONDITIONS):
+        z = NEW(rr, f"popqa_{s}", 5); m = first(rr, f"popqa_{s}", z["qid"]); print(f"PopQA {s} {rr}: records {len(m)}, kept as the first occurrence of their text {int(m.sum())}, dropped {int((~m).sum())}")
     print("\nNOT PLANNED. PopQA, everything fitted inside each first stage, all records -> records that are the first occurrence of their question text. Reader Qwen2.5-7B, label of the judge.\n")
     p = d[d.data == "popqa"]; det, dec = p[p.kind == "detection"], p[p.kind == "decision"]; cnt = lambda x, c: f"higher {int((x[c] == 'higher').sum())}, lower {int((x[c] == 'lower').sum())}, equivalent {int((x[c] == 'equivalent').sum())} of {len(x)}"
     for s in B.STAGES:

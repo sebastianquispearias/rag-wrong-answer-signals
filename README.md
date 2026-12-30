@@ -27,7 +27,7 @@ The folder keeps its original name because the scripts use it as a path.
 
 The pools of passages, the generated answers, the verdicts of the judge and the model checkpoints are not in this
 repository. The scripts read them from `~/replica_cohen/`. Without them the analyses cannot be rerun, but every output
-they produced is here.
+that backs a claim of the article is here.
 
 ## Article
 

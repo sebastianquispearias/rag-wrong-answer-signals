@@ -1,0 +1,59 @@
+26 16:24:27 cost on NVIDIA RTX 6000 Ada Generation; 200 questions of triviaqa; 5 repetitions
+26 16:24:29 cross-encoder/ms-marco-MiniLM-L-6-v2: dropout rates in the published configuration [0.1]
+26 16:24:45 minilm6: 40000 pairs of the 200 candidates, 2200 pairs of the first passages, 200 questions
+26 16:25:24 minilm6: deterministic score of the 200 candidates: 23.71 ms per question (min 23.31, max 24.08)
+26 16:25:26 minilm6: deterministic score of the first passages: 1.31 ms per question (min 1.30, max 1.31)
+26 16:25:43 minilm6: dropout, 10 passes on the first passages: 14.68 ms per question (min 14.62, max 14.71)
+26 16:26:37 minilm6: dropout, 30 passes on the first passages: 44.65 ms per question (min 44.33, max 44.96)
+26 16:29:41 minilm6: dropout, 150 passes on the first passages: 230.66 ms per question (min 229.18, max 231.82)
+26 16:29:42 minilm6: posterior of 385 parameters from 200000 training pairs in 0.8 s (once; the pass that stored those features is not included)
+26 16:29:43 minilm6: last-layer Laplace on the first passages: 1.41 ms per question (min 1.39, max 1.44)
+26 16:29:43 minilm6: quadratic form of the Laplace alone (CPU): 0.10 ms per question (min 0.10, max 0.10)
+26 16:29:43 GATE minilm6: {'pairs': 2200, 'of': 2200, 'largest_absolute_difference': 0.0002922676871168692, 'median_stored_sigma': 0.021630630570171002}
+26 16:30:21 minilm6: one question at a time, deterministic score of the 200 candidates: 23.65 ms per question (min 23.54, max 23.71)
+26 16:30:28 minilm6: one question at a time, deterministic score of the first passages: 5.62 ms per question (min 5.62, max 5.64)
+26 16:30:36 minilm6: one question at a time, last-layer Laplace on the first passages: 6.93 ms per question (min 6.07, max 9.78)
+26 16:30:42 BAAI/bge-reranker-v2-m3: dropout rates in the published configuration [0.1]
+26 16:30:56 bgem3: 40000 pairs of the 200 candidates, 2200 pairs of the first passages, 200 questions
+26 16:39:16 bgem3: deterministic score of the 200 candidates: 410.40 ms per question (min 402.96, max 413.47)
+26 16:39:42 bgem3: deterministic score of the first passages: 22.35 ms per question (min 22.33, max 22.35)
+26 16:44:30 bgem3: dropout, 10 passes on the first passages: 239.90 ms per question (min 239.73, max 240.02)
+26 16:58:54 bgem3: dropout, 30 passes on the first passages: 719.83 ms per question (min 718.10, max 720.74)
+26 17:46:57 bgem3: dropout, 150 passes on the first passages: 3602.68 ms per question (min 3598.56, max 3605.67)
+26 17:47:01 bgem3: posterior of 1025 parameters from 200000 training pairs in 3.9 s (once; the pass that stored those features is not included)
+26 17:47:27 bgem3: last-layer Laplace on the first passages: 22.12 ms per question (min 22.02, max 22.25)
+26 17:47:28 bgem3: quadratic form of the Laplace alone (CPU): 0.38 ms per question (min 0.37, max 0.38)
+26 17:47:28 GATE bgem3: {'pairs': 2200, 'of': 2200, 'largest_absolute_difference': 0.00023423258956030424, 'median_stored_sigma': 0.11330055202785685}
+26 17:55:31 bgem3: one question at a time, deterministic score of the 200 candidates: 393.97 ms per question (min 388.30, max 397.31)
+26 17:55:55 bgem3: one question at a time, deterministic score of the first passages: 20.20 ms per question (min 20.18, max 20.20)
+26 17:56:21 bgem3: one question at a time, last-layer Laplace on the first passages: 22.11 ms per question (min 21.72, max 23.45)
+26 17:58:41 qwen7b: generation, 5 passages: 159.94 ms per question (min 158.38, max 162.53)
+26 18:00:44 qwen7b: confidence by a second pass, 5 passages: 154.14 ms per question (min 153.72, max 154.59)
+26 18:02:56 qwen7b: generation that returns the logits, 5 passages: 164.62 ms per question (min 164.07, max 165.55)
+26 18:02:56 qwen7b k5: agreement {'answers': 200, 'correlation': 0.9994457376615008, 'mean_absolute_difference': 0.0014367027064364107, 'share_within_0.01': 0.965}
+26 18:07:01 qwen7b: generation, 10 passages: 306.92 ms per question (min 306.53, max 307.25)
+26 18:10:51 qwen7b: confidence by a second pass, 10 passages: 288.02 ms per question (min 287.75, max 288.47)
+26 18:14:55 qwen7b: generation that returns the logits, 10 passages: 304.08 ms per question (min 301.82, max 306.04)
+26 18:14:55 qwen7b k10: agreement {'answers': 200, 'correlation': 0.9997948925415747, 'mean_absolute_difference': 0.0009398908495406273, 'share_within_0.01': 0.98}
+[transformers] This model config has set a `rope_parameters['original_max_position_embeddings']` field, to be used together with `max_position_embeddings` to determine a scaling factor. Please set the `factor` field of `rope_parameters`with this ratio instead -- we recommend the use of this field over `original_max_position_embeddings`, as it is compatible with most model architectures.
+26 18:17:17 phi35: generation, 5 passages: 168.70 ms per question (min 166.26, max 173.56)
+26 18:18:38 phi35: confidence by a second pass, 5 passages: 100.79 ms per question (min 100.73, max 100.90)
+26 18:20:50 phi35: generation that returns the logits, 5 passages: 169.08 ms per question (min 164.62, max 174.41)
+26 18:20:50 phi35 k5: agreement {'answers': 200, 'correlation': 0.9346654703562227, 'mean_absolute_difference': 0.021154691344669692, 'share_within_0.01': 0.615}
+26 18:24:35 phi35: generation, 10 passages: 281.28 ms per question (min 278.63, max 284.18)
+26 18:27:08 phi35: confidence by a second pass, 10 passages: 190.98 ms per question (min 190.85, max 191.10)
+26 18:30:47 phi35: generation that returns the logits, 10 passages: 274.10 ms per question (min 270.50, max 277.24)
+26 18:30:47 phi35 k10: agreement {'answers': 200, 'correlation': 0.9018592103952634, 'mean_absolute_difference': 0.01949021104862311, 'share_within_0.01': 0.65}
+26 18:30:48 RATIO minilm6: dropout, 10 passes on the first passages: 0.62 of the deterministic re-ranking of the 200 candidates; 0.092 of one call to the reader (Qwen2.5-7B, 5 passages)
+26 18:30:48 RATIO minilm6: dropout, 30 passes on the first passages: 1.88 of the deterministic re-ranking of the 200 candidates; 0.279 of one call to the reader (Qwen2.5-7B, 5 passages)
+26 18:30:48 RATIO minilm6: dropout, 150 passes on the first passages: 9.73 of the deterministic re-ranking of the 200 candidates; 1.442 of one call to the reader (Qwen2.5-7B, 5 passages)
+26 18:30:48 RATIO minilm6: last-layer Laplace on the first passages: 0.06 of the deterministic re-ranking of the 200 candidates; 0.009 of one call to the reader (Qwen2.5-7B, 5 passages)
+26 18:30:48 RATIO bgem3: dropout, 10 passes on the first passages: 0.58 of the deterministic re-ranking of the 200 candidates; 1.500 of one call to the reader (Qwen2.5-7B, 5 passages)
+26 18:30:48 RATIO bgem3: dropout, 30 passes on the first passages: 1.75 of the deterministic re-ranking of the 200 candidates; 4.501 of one call to the reader (Qwen2.5-7B, 5 passages)
+26 18:30:48 RATIO bgem3: dropout, 150 passes on the first passages: 8.78 of the deterministic re-ranking of the 200 candidates; 22.525 of one call to the reader (Qwen2.5-7B, 5 passages)
+26 18:30:48 RATIO bgem3: last-layer Laplace on the first passages: 0.05 of the deterministic re-ranking of the 200 candidates; 0.138 of one call to the reader (Qwen2.5-7B, 5 passages)
+26 18:30:48 RATIO qwen7b k5: the second pass costs 0.964 of the generation; generation with logits 1.029 of plain generation
+26 18:30:48 RATIO qwen7b k10: the second pass costs 0.938 of the generation; generation with logits 0.991 of plain generation
+26 18:30:48 RATIO phi35 k5: the second pass costs 0.597 of the generation; generation with logits 1.002 of plain generation
+26 18:30:48 RATIO phi35 k10: the second pass costs 0.679 of the generation; generation with logits 0.974 of plain generation
+26 18:30:48 COST_DONE

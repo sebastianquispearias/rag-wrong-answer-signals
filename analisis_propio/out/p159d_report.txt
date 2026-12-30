@@ -1,5 +1,10 @@
 conditions: 16 with all records, 16 with first texts; TriviaQA (no repeated text): largest absolute difference with the rows of p159c 0 over 80 rows
+TriviaQA: detection labels that differ from those of p159c 0 of 48; keys unique and the 16 conditions present: True
 GATE PASSED
+PopQA dense minilm6: records 3000, kept as the first occurrence of their text 2929, dropped 71
+PopQA dense bgem3: records 3000, kept as the first occurrence of their text 2929, dropped 71
+PopQA hybrid minilm6: records 3000, kept as the first occurrence of their text 2929, dropped 71
+PopQA hybrid bgem3: records 3000, kept as the first occurrence of their text 2929, dropped 71
 
 NOT PLANNED. PopQA, everything fitted inside each first stage, all records -> records that are the first occurrence of their question text. Reader Qwen2.5-7B, label of the judge.
 

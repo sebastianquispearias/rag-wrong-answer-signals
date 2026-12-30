@@ -11,6 +11,12 @@ gemma2 nq k=5 label judge: 1865 questions, wrong 0.1845; AUROC conf 0.6996, scor
   3. reader set minus strong set before generation: +0.1012 [+0.0610, +0.1408] higher
      both sets minus reader set: -0.0095 [-0.0297, +0.0117] no difference detected
 
+gemma2 nq k=5 label phi4: 1865 questions, wrong 0.1775; AUROC conf 0.6868, score 0.6442, reader 0.7189, before 0.6094, both 0.7046
+  1. mean log-probability minus score signals: +0.0426 [+0.0049, +0.0801] higher
+  2. reader set minus mean log-probability: +0.0321 [+0.0149, +0.0489] higher
+  3. reader set minus strong set before generation: +0.1095 [+0.0709, +0.1491] higher
+     both sets minus reader set: -0.0143 [-0.0351, +0.0056] no difference detected
+
 gemma2 nq k=10 label exact match: 1865 questions, wrong 0.4665; AUROC conf 0.7421, score 0.6025, reader 0.7629, before 0.6041, both 0.7587
   1. mean log-probability minus score signals: +0.1396 [+0.1112, +0.1679] higher
   2. reader set minus mean log-probability: +0.0209 [+0.0105, +0.0315] higher
@@ -22,6 +28,12 @@ gemma2 nq k=10 label judge: 1865 questions, wrong 0.1780; AUROC conf 0.7010, sco
   2. reader set minus mean log-probability: +0.0497 [+0.0294, +0.0693] higher
   3. reader set minus strong set before generation: +0.1047 [+0.0653, +0.1421] higher
      both sets minus reader set: +0.0018 [-0.0152, +0.0196] no difference detected
+
+gemma2 nq k=10 label phi4: 1865 questions, wrong 0.1689; AUROC conf 0.6899, score 0.6299, reader 0.7415, before 0.6263, both 0.7409
+  1. mean log-probability minus score signals: +0.0601 [+0.0215, +0.0987] higher
+  2. reader set minus mean log-probability: +0.0516 [+0.0308, +0.0723] higher
+  3. reader set minus strong set before generation: +0.1152 [+0.0741, +0.1551] higher
+     both sets minus reader set: -0.0006 [-0.0193, +0.0175] no difference detected
 
 gemma2 hotpotqa k=5 label exact match: 6285 questions, wrong 0.5636; AUROC conf 0.6649, score 0.5386, reader 0.7171, before 0.5897, both 0.7197
   1. mean log-probability minus score signals: +0.1263 [+0.1071, +0.1456] higher
@@ -35,6 +47,12 @@ gemma2 hotpotqa k=5 label judge: 6285 questions, wrong 0.3096; AUROC conf 0.7062
   3. reader set minus strong set before generation: +0.1478 [+0.1296, +0.1666] higher
      both sets minus reader set: +0.0079 [+0.0020, +0.0135] difference smaller than the margin
 
+gemma2 hotpotqa k=5 label phi4: 6285 questions, wrong 0.3047; AUROC conf 0.7073, score 0.5510, reader 0.7758, before 0.6252, both 0.7818
+  1. mean log-probability minus score signals: +0.1563 [+0.1364, +0.1757] higher
+  2. reader set minus mean log-probability: +0.0685 [+0.0590, +0.0774] higher
+  3. reader set minus strong set before generation: +0.1506 [+0.1318, +0.1694] higher
+     both sets minus reader set: +0.0060 [+0.0003, +0.0116] difference smaller than the margin
+
 gemma2 hotpotqa k=10 label exact match: 6285 questions, wrong 0.5583; AUROC conf 0.6718, score 0.5065, reader 0.7288, before 0.5868, both 0.7319
   1. mean log-probability minus score signals: +0.1653 [+0.1467, +0.1836] higher
   2. reader set minus mean log-probability: +0.0570 [+0.0475, +0.0666] higher
@@ -46,6 +64,12 @@ gemma2 hotpotqa k=10 label judge: 6285 questions, wrong 0.3069; AUROC conf 0.710
   2. reader set minus mean log-probability: +0.0804 [+0.0703, +0.0910] higher
   3. reader set minus strong set before generation: +0.1682 [+0.1502, +0.1855] higher
      both sets minus reader set: +0.0043 [-0.0008, +0.0095] equivalent
+
+gemma2 hotpotqa k=10 label phi4: 6285 questions, wrong 0.3061; AUROC conf 0.7122, score 0.5331, reader 0.7909, before 0.6239, both 0.7946
+  1. mean log-probability minus score signals: +0.1791 [+0.1596, +0.1985] higher
+  2. reader set minus mean log-probability: +0.0787 [+0.0689, +0.0889] higher
+  3. reader set minus strong set before generation: +0.1670 [+0.1484, +0.1839] higher
+     both sets minus reader set: +0.0036 [-0.0016, +0.0087] equivalent
 
 gemma2 triviaqa k=5 label exact match: 3000 questions, wrong 0.3367; AUROC conf 0.7617, score 0.6482, reader 0.8099, before 0.6508, both 0.8088
   1. mean log-probability minus score signals: +0.1134 [+0.0895, +0.1383] higher
@@ -59,6 +83,12 @@ gemma2 triviaqa k=5 label judge: 3000 questions, wrong 0.2040; AUROC conf 0.7580
   3. reader set minus strong set before generation: +0.0865 [+0.0617, +0.1114] higher
      both sets minus reader set: +0.0176 [+0.0067, +0.0280] higher
 
+gemma2 triviaqa k=5 label phi4: 3000 questions, wrong 0.1887; AUROC conf 0.7519, score 0.6995, reader 0.8217, before 0.7370, both 0.8392
+  1. mean log-probability minus score signals: +0.0524 [+0.0264, +0.0794] higher
+  2. reader set minus mean log-probability: +0.0698 [+0.0552, +0.0846] higher
+  3. reader set minus strong set before generation: +0.0847 [+0.0584, +0.1105] higher
+     both sets minus reader set: +0.0176 [+0.0064, +0.0285] higher
+
 gemma2 triviaqa k=10 label exact match: 3000 questions, wrong 0.3230; AUROC conf 0.7611, score 0.6361, reader 0.8151, before 0.6340, both 0.8076
   1. mean log-probability minus score signals: +0.1250 [+0.0997, +0.1497] higher
   2. reader set minus mean log-probability: +0.0540 [+0.0432, +0.0653] higher
@@ -70,6 +100,12 @@ gemma2 triviaqa k=10 label judge: 3000 questions, wrong 0.1890; AUROC conf 0.754
   2. reader set minus mean log-probability: +0.0572 [+0.0440, +0.0696] higher
   3. reader set minus strong set before generation: +0.0970 [+0.0709, +0.1239] higher
      both sets minus reader set: +0.0109 [+0.0006, +0.0218] higher
+
+gemma2 triviaqa k=10 label phi4: 3000 questions, wrong 0.1737; AUROC conf 0.7519, score 0.6948, reader 0.8196, before 0.7199, both 0.8291
+  1. mean log-probability minus score signals: +0.0571 [+0.0288, +0.0853] higher
+  2. reader set minus mean log-probability: +0.0677 [+0.0540, +0.0819] higher
+  3. reader set minus strong set before generation: +0.0997 [+0.0719, +0.1267] higher
+     both sets minus reader set: +0.0095 [-0.0014, +0.0209] no difference detected
 
 gemma2 popqa k=5 label exact match: 3000 questions, wrong 0.6117; AUROC conf 0.7169, score 0.7063, reader 0.8185, before 0.8061, both 0.8710
   1. mean log-probability minus score signals: +0.0106 [-0.0131, +0.0346] no difference detected
@@ -83,6 +119,12 @@ gemma2 popqa k=5 label judge: 3000 questions, wrong 0.5433; AUROC conf 0.6706, s
   3. reader set minus strong set before generation: -0.0271 [-0.0445, -0.0079] lower
      both sets minus reader set: +0.0727 [+0.0606, +0.0843] higher
 
+gemma2 popqa k=5 label phi4: 3000 questions, wrong 0.5417; AUROC conf 0.6742, score 0.7091, reader 0.8156, before 0.8391, both 0.8871
+  1. mean log-probability minus score signals: -0.0349 [-0.0577, -0.0107] lower
+  2. reader set minus mean log-probability: +0.1414 [+0.1228, +0.1605] higher
+  3. reader set minus strong set before generation: -0.0235 [-0.0412, -0.0050] lower
+     both sets minus reader set: +0.0715 [+0.0595, +0.0831] higher
+
 gemma2 popqa k=10 label exact match: 3000 questions, wrong 0.5990; AUROC conf 0.7133, score 0.7087, reader 0.8194, before 0.8055, both 0.8657
   1. mean log-probability minus score signals: +0.0045 [-0.0192, +0.0281] no difference detected
   2. reader set minus mean log-probability: +0.1061 [+0.0888, +0.1223] higher
@@ -94,6 +136,12 @@ gemma2 popqa k=10 label judge: 3000 questions, wrong 0.5307; AUROC conf 0.6715, 
   2. reader set minus mean log-probability: +0.1466 [+0.1279, +0.1650] higher
   3. reader set minus strong set before generation: -0.0236 [-0.0423, -0.0063] lower
      both sets minus reader set: +0.0675 [+0.0566, +0.0791] higher
+
+gemma2 popqa k=10 label phi4: 3000 questions, wrong 0.5310; AUROC conf 0.6768, score 0.7084, reader 0.8192, before 0.8355, both 0.8826
+  1. mean log-probability minus score signals: -0.0316 [-0.0549, -0.0085] lower
+  2. reader set minus mean log-probability: +0.1424 [+0.1247, +0.1607] higher
+  3. reader set minus strong set before generation: -0.0164 [-0.0352, +0.0007] no difference detected
+     both sets minus reader set: +0.0634 [+0.0527, +0.0753] higher
 
 gemma4 nq k=5 label exact match: 1865 questions, wrong 0.7448; AUROC conf 0.7294, score 0.5878, reader 0.9113, before 0.5708, both 0.9102
   1. mean log-probability minus score signals: +0.1416 [+0.1022, +0.1799] higher
@@ -107,6 +155,12 @@ gemma4 nq k=5 label judge: 1865 questions, wrong 0.3024; AUROC conf 0.6641, scor
   3. reader set minus strong set before generation: +0.1435 [+0.1082, +0.1793] higher
      both sets minus reader set: -0.0135 [-0.0261, -0.0009] lower
 
+gemma4 nq k=5 label phi4: 1865 questions, wrong 0.2729; AUROC conf 0.6558, score 0.5762, reader 0.7028, before 0.5507, both 0.6827
+  1. mean log-probability minus score signals: +0.0796 [+0.0422, +0.1154] higher
+  2. reader set minus mean log-probability: +0.0470 [+0.0261, +0.0679] higher
+  3. reader set minus strong set before generation: +0.1521 [+0.1129, +0.1889] higher
+     both sets minus reader set: -0.0201 [-0.0323, -0.0076] lower
+
 gemma4 nq k=10 label exact match: 1865 questions, wrong 0.7442; AUROC conf 0.7609, score 0.5564, reader 0.9182, before 0.5516, both 0.9154
   1. mean log-probability minus score signals: +0.2045 [+0.1684, +0.2427] higher
   2. reader set minus mean log-probability: +0.1573 [+0.1316, +0.1837] higher
@@ -118,6 +172,12 @@ gemma4 nq k=10 label judge: 1865 questions, wrong 0.3062; AUROC conf 0.6825, sco
   2. reader set minus mean log-probability: +0.0551 [+0.0366, +0.0745] higher
   3. reader set minus strong set before generation: +0.1858 [+0.1498, +0.2204] higher
      both sets minus reader set: -0.0160 [-0.0269, -0.0051] lower
+
+gemma4 nq k=10 label phi4: 1865 questions, wrong 0.2643; AUROC conf 0.6774, score 0.5598, reader 0.7246, before 0.5434, both 0.7085
+  1. mean log-probability minus score signals: +0.1176 [+0.0811, +0.1535] higher
+  2. reader set minus mean log-probability: +0.0472 [+0.0281, +0.0661] higher
+  3. reader set minus strong set before generation: +0.1812 [+0.1445, +0.2193] higher
+     both sets minus reader set: -0.0161 [-0.0283, -0.0042] lower
 
 gemma4 hotpotqa k=5 label exact match: 6285 questions, wrong 0.7395; AUROC conf 0.7251, score 0.5595, reader 0.8428, before 0.6173, both 0.8488
   1. mean log-probability minus score signals: +0.1657 [+0.1444, +0.1861] higher
@@ -131,6 +191,12 @@ gemma4 hotpotqa k=5 label judge: 6285 questions, wrong 0.4778; AUROC conf 0.6803
   3. reader set minus strong set before generation: +0.0910 [+0.0740, +0.1087] higher
      both sets minus reader set: +0.0257 [+0.0190, +0.0327] higher
 
+gemma4 hotpotqa k=5 label phi4: 6285 questions, wrong 0.4622; AUROC conf 0.6813, score 0.5566, reader 0.7440, before 0.6578, both 0.7704
+  1. mean log-probability minus score signals: +0.1247 [+0.1057, +0.1431] higher
+  2. reader set minus mean log-probability: +0.0627 [+0.0527, +0.0723] higher
+  3. reader set minus strong set before generation: +0.0863 [+0.0696, +0.1037] higher
+     both sets minus reader set: +0.0264 [+0.0194, +0.0330] higher
+
 gemma4 hotpotqa k=10 label exact match: 6285 questions, wrong 0.7166; AUROC conf 0.7146, score 0.5472, reader 0.8240, before 0.6121, both 0.8280
   1. mean log-probability minus score signals: +0.1674 [+0.1473, +0.1875] higher
   2. reader set minus mean log-probability: +0.1095 [+0.0969, +0.1228] higher
@@ -142,6 +208,12 @@ gemma4 hotpotqa k=10 label judge: 6285 questions, wrong 0.4850; AUROC conf 0.695
   2. reader set minus mean log-probability: +0.0648 [+0.0552, +0.0737] higher
   3. reader set minus strong set before generation: +0.1239 [+0.1072, +0.1413] higher
      both sets minus reader set: +0.0168 [+0.0115, +0.0225] higher
+
+gemma4 hotpotqa k=10 label phi4: 6285 questions, wrong 0.4600; AUROC conf 0.6925, score 0.5267, reader 0.7584, before 0.6388, both 0.7761
+  1. mean log-probability minus score signals: +0.1659 [+0.1475, +0.1830] higher
+  2. reader set minus mean log-probability: +0.0658 [+0.0565, +0.0753] higher
+  3. reader set minus strong set before generation: +0.1196 [+0.1018, +0.1364] higher
+     both sets minus reader set: +0.0177 [+0.0120, +0.0237] higher
 
 gemma4 triviaqa k=5 label exact match: 3000 questions, wrong 0.4880; AUROC conf 0.7747, score 0.6731, reader 0.8912, before 0.6742, both 0.8931
   1. mean log-probability minus score signals: +0.1015 [+0.0790, +0.1246] higher
@@ -155,6 +227,12 @@ gemma4 triviaqa k=5 label judge: 3000 questions, wrong 0.2913; AUROC conf 0.7433
   3. reader set minus strong set before generation: +0.0792 [+0.0566, +0.1018] higher
      both sets minus reader set: +0.0247 [+0.0155, +0.0335] higher
 
+gemma4 triviaqa k=5 label phi4: 3000 questions, wrong 0.2707; AUROC conf 0.7418, score 0.7227, reader 0.8250, before 0.7512, both 0.8489
+  1. mean log-probability minus score signals: +0.0190 [-0.0057, +0.0430] no difference detected
+  2. reader set minus mean log-probability: +0.0832 [+0.0689, +0.0982] higher
+  3. reader set minus strong set before generation: +0.0738 [+0.0503, +0.0957] higher
+     both sets minus reader set: +0.0239 [+0.0145, +0.0334] higher
+
 gemma4 triviaqa k=10 label exact match: 3000 questions, wrong 0.4840; AUROC conf 0.7981, score 0.6837, reader 0.8963, before 0.6892, both 0.8975
   1. mean log-probability minus score signals: +0.1144 [+0.0936, +0.1378] higher
   2. reader set minus mean log-probability: +0.0981 [+0.0851, +0.1107] higher
@@ -166,6 +244,12 @@ gemma4 triviaqa k=10 label judge: 3000 questions, wrong 0.2923; AUROC conf 0.770
   2. reader set minus mean log-probability: +0.0717 [+0.0581, +0.0846] higher
   3. reader set minus strong set before generation: +0.0808 [+0.0589, +0.1033] higher
      both sets minus reader set: +0.0237 [+0.0149, +0.0326] higher
+
+gemma4 triviaqa k=10 label phi4: 3000 questions, wrong 0.2700; AUROC conf 0.7668, score 0.7173, reader 0.8409, before 0.7528, both 0.8599
+  1. mean log-probability minus score signals: +0.0495 [+0.0256, +0.0737] higher
+  2. reader set minus mean log-probability: +0.0740 [+0.0607, +0.0873] higher
+  3. reader set minus strong set before generation: +0.0880 [+0.0663, +0.1110] higher
+     both sets minus reader set: +0.0190 [+0.0102, +0.0281] higher
 
 gemma4 popqa k=5 label exact match: 3000 questions, wrong 0.7163; AUROC conf 0.7993, score 0.7078, reader 0.8861, before 0.7882, both 0.9067
   1. mean log-probability minus score signals: +0.0916 [+0.0657, +0.1182] higher
@@ -179,6 +263,12 @@ gemma4 popqa k=5 label judge: 3000 questions, wrong 0.6173; AUROC conf 0.7629, s
   3. reader set minus strong set before generation: +0.0116 [-0.0067, +0.0306] no difference detected
      both sets minus reader set: +0.0530 [+0.0427, +0.0633] higher
 
+gemma4 popqa k=5 label phi4: 3000 questions, wrong 0.6167; AUROC conf 0.7654, score 0.7065, reader 0.8437, before 0.8297, both 0.8956
+  1. mean log-probability minus score signals: +0.0589 [+0.0333, +0.0841] higher
+  2. reader set minus mean log-probability: +0.0783 [+0.0636, +0.0931] higher
+  3. reader set minus strong set before generation: +0.0140 [-0.0047, +0.0330] no difference detected
+     both sets minus reader set: +0.0519 [+0.0418, +0.0624] higher
+
 gemma4 popqa k=10 label exact match: 3000 questions, wrong 0.7117; AUROC conf 0.8355, score 0.7117, reader 0.9141, before 0.8098, both 0.9306
   1. mean log-probability minus score signals: +0.1239 [+0.0996, +0.1497] higher
   2. reader set minus mean log-probability: +0.0786 [+0.0649, +0.0929] higher
@@ -191,6 +281,12 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   3. reader set minus strong set before generation: +0.0455 [+0.0285, +0.0630] higher
      both sets minus reader set: +0.0320 [+0.0240, +0.0396] higher
 
+gemma4 popqa k=10 label phi4: 3000 questions, wrong 0.6187; AUROC conf 0.7992, score 0.7073, reader 0.8776, before 0.8274, both 0.9069
+  1. mean log-probability minus score signals: +0.0919 [+0.0685, +0.1167] higher
+  2. reader set minus mean log-probability: +0.0784 [+0.0645, +0.0923] higher
+  3. reader set minus strong set before generation: +0.0502 [+0.0332, +0.0677] higher
+     both sets minus reader set: +0.0294 [+0.0216, +0.0370] higher
+
 == per reader, label, reading and collection: labels at 5 and 10 passages ==
   gemma2  exact match  1. mean log-probability minus score signals        nq        higher, higher
   gemma2  exact match  2. reader set minus mean log-probability           nq        higher, higher
@@ -200,6 +296,10 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   gemma2  judge        2. reader set minus mean log-probability           nq        higher, higher
   gemma2  judge        3. reader set minus strong set before generation   nq        higher, higher
   gemma2  judge           both sets minus reader set                      nq        no difference detected, no difference detected
+  gemma2  phi4         1. mean log-probability minus score signals        nq        higher, higher
+  gemma2  phi4         2. reader set minus mean log-probability           nq        higher, higher
+  gemma2  phi4         3. reader set minus strong set before generation   nq        higher, higher
+  gemma2  phi4            both sets minus reader set                      nq        no difference detected, no difference detected
   gemma2  exact match  1. mean log-probability minus score signals        hotpotqa  higher, higher
   gemma2  exact match  2. reader set minus mean log-probability           hotpotqa  higher, higher
   gemma2  exact match  3. reader set minus strong set before generation   hotpotqa  higher, higher
@@ -208,6 +308,10 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   gemma2  judge        2. reader set minus mean log-probability           hotpotqa  higher, higher
   gemma2  judge        3. reader set minus strong set before generation   hotpotqa  higher, higher
   gemma2  judge           both sets minus reader set                      hotpotqa  difference smaller than the margin, equivalent
+  gemma2  phi4         1. mean log-probability minus score signals        hotpotqa  higher, higher
+  gemma2  phi4         2. reader set minus mean log-probability           hotpotqa  higher, higher
+  gemma2  phi4         3. reader set minus strong set before generation   hotpotqa  higher, higher
+  gemma2  phi4            both sets minus reader set                      hotpotqa  difference smaller than the margin, equivalent
   gemma2  exact match  1. mean log-probability minus score signals        triviaqa  higher, higher
   gemma2  exact match  2. reader set minus mean log-probability           triviaqa  higher, higher
   gemma2  exact match  3. reader set minus strong set before generation   triviaqa  higher, higher
@@ -216,6 +320,10 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   gemma2  judge        2. reader set minus mean log-probability           triviaqa  higher, higher
   gemma2  judge        3. reader set minus strong set before generation   triviaqa  higher, higher
   gemma2  judge           both sets minus reader set                      triviaqa  higher, higher
+  gemma2  phi4         1. mean log-probability minus score signals        triviaqa  higher, higher
+  gemma2  phi4         2. reader set minus mean log-probability           triviaqa  higher, higher
+  gemma2  phi4         3. reader set minus strong set before generation   triviaqa  higher, higher
+  gemma2  phi4            both sets minus reader set                      triviaqa  higher, no difference detected
   gemma2  exact match  1. mean log-probability minus score signals        popqa     no difference detected, no difference detected
   gemma2  exact match  2. reader set minus mean log-probability           popqa     higher, higher
   gemma2  exact match  3. reader set minus strong set before generation   popqa     no difference detected, no difference detected
@@ -224,6 +332,10 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   gemma2  judge        2. reader set minus mean log-probability           popqa     higher, higher
   gemma2  judge        3. reader set minus strong set before generation   popqa     lower, lower
   gemma2  judge           both sets minus reader set                      popqa     higher, higher
+  gemma2  phi4         1. mean log-probability minus score signals        popqa     lower, lower
+  gemma2  phi4         2. reader set minus mean log-probability           popqa     higher, higher
+  gemma2  phi4         3. reader set minus strong set before generation   popqa     lower, no difference detected
+  gemma2  phi4            both sets minus reader set                      popqa     higher, higher
   gemma4  exact match  1. mean log-probability minus score signals        nq        higher, higher
   gemma4  exact match  2. reader set minus mean log-probability           nq        higher, higher
   gemma4  exact match  3. reader set minus strong set before generation   nq        higher, higher
@@ -232,6 +344,10 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   gemma4  judge        2. reader set minus mean log-probability           nq        higher, higher
   gemma4  judge        3. reader set minus strong set before generation   nq        higher, higher
   gemma4  judge           both sets minus reader set                      nq        lower, lower
+  gemma4  phi4         1. mean log-probability minus score signals        nq        higher, higher
+  gemma4  phi4         2. reader set minus mean log-probability           nq        higher, higher
+  gemma4  phi4         3. reader set minus strong set before generation   nq        higher, higher
+  gemma4  phi4            both sets minus reader set                      nq        lower, lower
   gemma4  exact match  1. mean log-probability minus score signals        hotpotqa  higher, higher
   gemma4  exact match  2. reader set minus mean log-probability           hotpotqa  higher, higher
   gemma4  exact match  3. reader set minus strong set before generation   hotpotqa  higher, higher
@@ -240,6 +356,10 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   gemma4  judge        2. reader set minus mean log-probability           hotpotqa  higher, higher
   gemma4  judge        3. reader set minus strong set before generation   hotpotqa  higher, higher
   gemma4  judge           both sets minus reader set                      hotpotqa  higher, higher
+  gemma4  phi4         1. mean log-probability minus score signals        hotpotqa  higher, higher
+  gemma4  phi4         2. reader set minus mean log-probability           hotpotqa  higher, higher
+  gemma4  phi4         3. reader set minus strong set before generation   hotpotqa  higher, higher
+  gemma4  phi4            both sets minus reader set                      hotpotqa  higher, higher
   gemma4  exact match  1. mean log-probability minus score signals        triviaqa  higher, higher
   gemma4  exact match  2. reader set minus mean log-probability           triviaqa  higher, higher
   gemma4  exact match  3. reader set minus strong set before generation   triviaqa  higher, higher
@@ -248,6 +368,10 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   gemma4  judge        2. reader set minus mean log-probability           triviaqa  higher, higher
   gemma4  judge        3. reader set minus strong set before generation   triviaqa  higher, higher
   gemma4  judge           both sets minus reader set                      triviaqa  higher, higher
+  gemma4  phi4         1. mean log-probability minus score signals        triviaqa  no difference detected, higher
+  gemma4  phi4         2. reader set minus mean log-probability           triviaqa  higher, higher
+  gemma4  phi4         3. reader set minus strong set before generation   triviaqa  higher, higher
+  gemma4  phi4            both sets minus reader set                      triviaqa  higher, higher
   gemma4  exact match  1. mean log-probability minus score signals        popqa     higher, higher
   gemma4  exact match  2. reader set minus mean log-probability           popqa     higher, higher
   gemma4  exact match  3. reader set minus strong set before generation   popqa     higher, higher
@@ -256,3 +380,7 @@ gemma4 popqa k=10 label judge: 3000 questions, wrong 0.6160; AUROC conf 0.7945, 
   gemma4  judge        2. reader set minus mean log-probability           popqa     higher, higher
   gemma4  judge        3. reader set minus strong set before generation   popqa     no difference detected, higher
   gemma4  judge           both sets minus reader set                      popqa     higher, higher
+  gemma4  phi4         1. mean log-probability minus score signals        popqa     higher, higher
+  gemma4  phi4         2. reader set minus mean log-probability           popqa     higher, higher
+  gemma4  phi4         3. reader set minus strong set before generation   popqa     no difference detected, higher
+  gemma4  phi4            both sets minus reader set                      popqa     higher, higher
