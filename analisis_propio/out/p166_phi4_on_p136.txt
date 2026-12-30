@@ -1,0 +1,23 @@
+answers used: 98 of the first hundred (the rest are 'undecided'); cells without an answer: none
+gate: next token among the four words in 1.0000 of the 300 judged answers
+
+weighted to the population; the annotator calls correct 0.664
+label        says correct              agreement                kappa  wrong->correct answer  correct->wrong answer
+exact match         0.436    0.773 [0.689, 0.846]  0.563 [0.414, 0.699]                  0.227                  0.000
+F1>=0.5             0.570    0.873 [0.795, 0.943]  0.733 [0.550, 0.882]                  0.111                  0.017
+judge               0.664    0.955 [0.897, 0.996]  0.900 [0.760, 0.992]                  0.022                  0.022
+
+judge minus F1>=0.5 in agreement: +0.083 [-0.004, +0.167]
+criterion of the note (agreement of at least 0.90 and above that of F1): MET, the judge becomes the main label
+
+unweighted, per stratum (A exact match; B the two automatic labels disagree; C wrong by both)
+  A:  25 answers; agree with the annotator: exact match 25, F1>=0.5 25, judge 25
+  B:  50 answers; agree with the annotator: exact match 5, F1>=0.5 45, judge 47
+  C:  23 answers; agree with the annotator: exact match 16, F1>=0.5 16, judge 21
+
+answers where the judge and the annotator differ
+  id  33 B human no  judge yes margin +7.38 | Q: Having its roots in medieval jousting, if you are quick to sho | ref: Your heart | answer: Your emotions
+  id  34 B human yes judge no  margin -10.25 | Q: In what country is Ector? | ref: United States of America | the United Stat | answer: Canada and the United States.
+  id  35 C human no  judge yes margin +1.25 | Q: Which Royal Air Force is located in a town that had a populati | ref: Mount Pleasant | answer: Stanley, Falkland Islands
+  id  70 B human yes judge no  margin -5.00 | Q: which persons private jet called Trump Force One which is buil | ref: Donald J. Trump's private jet | answer: Donald J. Trump
+  id  96 C human yes judge no  margin -1.50 | Q: who were the three elves who got rings | ref: Círdan | Gil-galad | Galadriel | answer: Gil-galad, Elrond, and Galadriel

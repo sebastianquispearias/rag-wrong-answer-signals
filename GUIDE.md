@@ -23,7 +23,7 @@ probabilities of the reader. The last two are produced anyway.
 | A certified delivery rule keeps the error target of 0.30 | 16 of 16 conditions | `analisis_propio/out/p157_report.txt` |
 | A rule calibrated with BM25 does not carry over to a dense retriever | error up to 0.4752 | `analisis_propio/out/p159b_report.txt` |
 
-Four readings fixed in advance failed and are reported in the article (its Table 9).
+Four readings fixed in advance failed and are reported in the article (its Table 10). One further pass that asks the reader whether its answer is true adds to the reader set in four of four conditions, and the lexical agreement of ten sampled answers does not (`analisis_propio/out/p168b_report.txt`, `p168d_report.txt`, `p168e_report.txt`; Table 9 of the article).
 
 ## 3. Where things are
 
@@ -69,8 +69,8 @@ to article A.
 
 ## 7. What is still open
 
-Baselines of the reader that cost extra calls (`p168`), the readers of the Gemma family (`p145`, `p170`),
-and an evidential re-ranker whose training does not learn yet (`p141`). The article does not depend on them.
+An evidential re-ranker whose training does not learn yet (`p141`), and the reader Gemma-4, whose answers are long
+sentences (`p145`). The article does not use them.
 
 ## 8. Rules
 

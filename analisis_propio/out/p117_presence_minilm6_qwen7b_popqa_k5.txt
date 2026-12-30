@@ -1,0 +1,19 @@
+popqa, minilm6, first 5 passages, reader qwen7b: 3000 questions, wrong 0.6393
+
+== groups by a reference answer in one of the 200 candidates ==
+  with     1996 questions, wrong 0.4599; AUROC score signals 0.6890, reader confidence 0.7676
+  without  1004 questions, wrong 0.9960; fewer than 20 questions in one class, not evaluated
+  public        sigma over mean: with +0.0056 [-0.0027; +0.0145] no difference detected | all +0.0134
+  evid          sigma over mean: with -0.0010 [-0.0032; +0.0014] equivalent | all -0.0000
+  evid_vacuity  sigma over mean: with -0.0009 [-0.0032; +0.0017] equivalent | all +0.0001
+  laplace       sigma over mean: with +0.0008 [-0.0041; +0.0054] equivalent | all +0.0100
+  laplace_unit  sigma over mean: with +0.0061 [-0.0030; +0.0157] no difference detected | all +0.0205
+
+== groups by a reference answer in one of the 5 delivered passages ==
+  with     1588 questions, wrong 0.3275; AUROC score signals 0.6385, reader confidence 0.7673
+  without  1412 questions, wrong 0.9901; fewer than 20 questions in one class, not evaluated
+  public        sigma over mean: with +0.0027 [-0.0077; +0.0129] no difference detected | all +0.0134
+  evid          sigma over mean: with -0.0009 [-0.0039; +0.0021] equivalent | all -0.0000
+  evid_vacuity  sigma over mean: with -0.0010 [-0.0040; +0.0020] equivalent | all +0.0001
+  laplace       sigma over mean: with -0.0014 [-0.0069; +0.0045] equivalent | all +0.0100
+  laplace_unit  sigma over mean: with +0.0066 [-0.0049; +0.0181] no difference detected | all +0.0205

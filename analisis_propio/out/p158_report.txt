@@ -1,0 +1,367 @@
+167 of 167 rows computed; largest absolute difference between the ERCE with temperature and the value of p132: 8.78e-06 (tolerance 0.0001)
+GATE PASSED
+
+Held-out halves, mean of 20; point values, no intervals.  A constant 0.5 has Brier score 0.2500 and logarithmic loss 0.6931.  Margin on the ERCE 0.005.
+
+p103 p92, BERT-L2, head, run s1, standard reading: 6 collections
+  temperature median ERCE deterministic 0.0293, dispersion 0.0257, predicted dispersion 0.0250 | Brier 0.2037, 0.2038, 0.2036 | log loss 0.5943, 0.5948, 0.5940
+  platt       median ERCE deterministic 0.0293, dispersion 0.0251, predicted dispersion 0.0246 | Brier 0.2037, 0.2038, 0.2036 | log loss 0.5943, 0.5948, 0.5940
+  isotonic    median ERCE deterministic 0.0210, dispersion 0.0218, predicted dispersion 0.0224 | Brier 0.2034, 0.2040, 0.2038 | log loss 0.5950, 0.5984, 0.6002
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 6; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 6; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 6; isotonic lowers the ERCE of the dispersion by 0.005 or more in 2 of 6 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: within 3, higher 2, lower 1 | platt: within 3, higher 2, lower 1 (label differs from temperature in 0) | isotonic: within 6 (label differs from temperature in 3)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 6 | platt: within 6 (label differs from temperature in 0) | isotonic: within 6 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 1 of 6 (median +0.0020), log loss lower in 1 (median +0.0053) | platt: Brier lower in 1 of 6 (median +0.0019), log loss lower in 1 (median +0.0051) | isotonic: Brier lower in 2 of 6 (median +0.0014), log loss lower in 2 (median +0.0025)
+
+p103 p92, BERT-L2, head, run s1, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0302, dispersion 0.0377, predicted dispersion 0.0362 | Brier 0.2134, 0.2151, 0.2149 | log loss 0.6160, 0.6228, 0.6223
+  platt       median ERCE deterministic 0.0302, dispersion 0.0374, predicted dispersion 0.0359 | Brier 0.2134, 0.2150, 0.2149 | log loss 0.6160, 0.6222, 0.6217
+  isotonic    median ERCE deterministic 0.0320, dispersion 0.0371, predicted dispersion 0.0364 | Brier 0.2133, 0.2152, 0.2152 | log loss 0.6202, 0.6239, 0.6255
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: higher 3, lower 1 | platt: higher 3, lower 1 (label differs from temperature in 0) | isotonic: within 3, higher 1 (label differs from temperature in 3)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 1 of 4 (median +0.0047), log loss lower in 1 (median +0.0140) | platt: Brier lower in 1 of 4 (median +0.0046), log loss lower in 1 (median +0.0135) | isotonic: Brier lower in 0 of 4 (median +0.0045), log loss lower in 1 (median +0.0086)
+
+p103 p92, BERT-L4, head, run s1, standard reading: 3 collections
+  temperature median ERCE deterministic 0.0391, dispersion 0.0241, predicted dispersion 0.0245 | Brier 0.1909, 0.1938, 0.1933 | log loss 0.5631, 0.5706, 0.5693
+  platt       median ERCE deterministic 0.0391, dispersion 0.0249, predicted dispersion 0.0254 | Brier 0.1909, 0.1939, 0.1934 | log loss 0.5631, 0.5709, 0.5697
+  isotonic    median ERCE deterministic 0.0246, dispersion 0.0256, predicted dispersion 0.0262 | Brier 0.1908, 0.1939, 0.1935 | log loss 0.5909, 0.5893, 0.5902
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 3; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 3; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 3 (MORE THAN A QUARTER); isotonic lowers the ERCE of the dispersion by 0.005 or more in 1 of 3 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: lower 1, within 1, higher 1 | platt: lower 1, within 1, higher 1 (label differs from temperature in 0) | isotonic: within 2, higher 1 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 3 | platt: within 3 (label differs from temperature in 0) | isotonic: within 3 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 1 of 3 (median +0.0029), log loss lower in 1 (median +0.0075) | platt: Brier lower in 1 of 3 (median +0.0029), log loss lower in 1 (median +0.0079) | isotonic: Brier lower in 1 of 3 (median +0.0031), log loss lower in 1 (median +0.0076)
+
+p103 p92, BERT-L4, head, run s1, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0341, dispersion 0.0260, predicted dispersion 0.0264 | Brier 0.2046, 0.2072, 0.2064 | log loss 0.5953, 0.6023, 0.6000
+  platt       median ERCE deterministic 0.0341, dispersion 0.0268, predicted dispersion 0.0272 | Brier 0.2046, 0.2072, 0.2065 | log loss 0.5953, 0.6025, 0.6003
+  isotonic    median ERCE deterministic 0.0285, dispersion 0.0287, predicted dispersion 0.0283 | Brier 0.2043, 0.2075, 0.2066 | log loss 0.5955, 0.6045, 0.6033
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 2 (MORE THAN A QUARTER); isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: lower 1, within 1 | platt: lower 1, within 1 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 1 of 2 (median +0.0026), log loss lower in 1 (median +0.0071) | platt: Brier lower in 1 of 2 (median +0.0027), log loss lower in 1 (median +0.0072) | isotonic: Brier lower in 1 of 2 (median +0.0032), log loss lower in 1 (median +0.0090)
+
+p103 p93, BERT-L2, ens, run first, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0293, dispersion 0.0381, predicted dispersion 0.0265 | Brier 0.2019, 0.2016, 0.2000 | log loss 0.5895, 0.5911, 0.5851
+  platt       median ERCE deterministic 0.0293, dispersion 0.0313, predicted dispersion 0.0250 | Brier 0.2019, 0.2013, 0.1999 | log loss 0.5895, 0.5892, 0.5843
+  isotonic    median ERCE deterministic 0.0266, dispersion 0.0269, predicted dispersion 0.0262 | Brier 0.2020, 0.2011, 0.2002 | log loss 0.5975, 0.6092, 0.6054
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 2 of 4 (MORE THAN A QUARTER); isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 3 of 4 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 3, within 1 | platt: higher 2, within 2 (label differs from temperature in 1) | isotonic: within 3, lower 1 (label differs from temperature in 3)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: higher 4 | platt: higher 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 4)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 4 (median -0.0005), log loss lower in 2 (median +0.0033) | platt: Brier lower in 3 of 4 (median -0.0012), log loss lower in 2 (median -0.0000) | isotonic: Brier lower in 3 of 4 (median -0.0021), log loss lower in 2 (median +0.0002)
+
+p103 p93, BERT-L2, ens, run first, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0304, dispersion 0.0336, predicted dispersion 0.0291 | Brier 0.1901, 0.1878, 0.1869 | log loss 0.5598, 0.5592, 0.5534
+  platt       median ERCE deterministic 0.0304, dispersion 0.0312, predicted dispersion 0.0299 | Brier 0.1901, 0.1875, 0.1870 | log loss 0.5598, 0.5558, 0.5522
+  isotonic    median ERCE deterministic 0.0324, dispersion 0.0332, predicted dispersion 0.0315 | Brier 0.1904, 0.1877, 0.1873 | log loss 0.5648, 0.5549, 0.5546
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: higher 1, within 1 | platt: higher 1, within 1 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: higher 1, within 1 | platt: higher 1, within 1 (label differs from temperature in 0) | isotonic: higher 1, within 1 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 2 (median -0.0022), log loss lower in 1 (median -0.0007) | platt: Brier lower in 2 of 2 (median -0.0026), log loss lower in 2 (median -0.0040) | isotonic: Brier lower in 2 of 2 (median -0.0027), log loss lower in 2 (median -0.0099)
+
+p103 p93, BERT-L2, full_B, run first, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0295, dispersion 0.0268, predicted dispersion 0.0262 | Brier 0.2022, 0.1995, 0.2000 | log loss 0.5901, 0.5830, 0.5847
+  platt       median ERCE deterministic 0.0295, dispersion 0.0248, predicted dispersion 0.0246 | Brier 0.2022, 0.1992, 0.1998 | log loss 0.5901, 0.5825, 0.5841
+  isotonic    median ERCE deterministic 0.0261, dispersion 0.0269, predicted dispersion 0.0266 | Brier 0.2022, 0.1993, 0.1998 | log loss 0.5987, 0.6074, 0.6008
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: within 2, lower 2 | platt: within 2, lower 2 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 3 of 4 (median -0.0014), log loss lower in 2 (median -0.0023) | platt: Brier lower in 3 of 4 (median -0.0016), log loss lower in 3 (median -0.0039) | isotonic: Brier lower in 3 of 4 (median -0.0015), log loss lower in 2 (median -0.0015)
+
+p103 p93, BERT-L2, full_B, run first, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0304, dispersion 0.0290, predicted dispersion 0.0304 | Brier 0.1899, 0.1894, 0.1897 | log loss 0.5599, 0.5599, 0.5609
+  platt       median ERCE deterministic 0.0304, dispersion 0.0306, predicted dispersion 0.0318 | Brier 0.1899, 0.1895, 0.1898 | log loss 0.5599, 0.5590, 0.5601
+  isotonic    median ERCE deterministic 0.0323, dispersion 0.0328, predicted dispersion 0.0335 | Brier 0.1904, 0.1898, 0.1902 | log loss 0.5651, 0.5623, 0.5631
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 2 (median -0.0005), log loss lower in 1 (median +0.0001) | platt: Brier lower in 1 of 2 (median -0.0004), log loss lower in 1 (median -0.0008) | isotonic: Brier lower in 2 of 2 (median -0.0006), log loss lower in 2 (median -0.0028)
+
+p103 p93, BERT-L2, full_D, run first, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0293, dispersion 0.0266, predicted dispersion 0.0257 | Brier 0.2019, 0.1993, 0.1999 | log loss 0.5895, 0.5823, 0.5841
+  platt       median ERCE deterministic 0.0293, dispersion 0.0251, predicted dispersion 0.0241 | Brier 0.2019, 0.1993, 0.1998 | log loss 0.5895, 0.5819, 0.5836
+  isotonic    median ERCE deterministic 0.0266, dispersion 0.0271, predicted dispersion 0.0267 | Brier 0.2020, 0.1996, 0.2001 | log loss 0.5975, 0.5999, 0.5995
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: within 2, lower 1, higher 1 | platt: within 2, lower 1, higher 1 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 3 of 4 (median -0.0017), log loss lower in 2 (median -0.0029) | platt: Brier lower in 3 of 4 (median -0.0020), log loss lower in 3 (median -0.0043) | isotonic: Brier lower in 3 of 4 (median -0.0025), log loss lower in 2 (median -0.0014)
+
+p103 p93, BERT-L2, full_D, run first, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0304, dispersion 0.0293, predicted dispersion 0.0301 | Brier 0.1901, 0.1898, 0.1901 | log loss 0.5598, 0.5605, 0.5613
+  platt       median ERCE deterministic 0.0304, dispersion 0.0312, predicted dispersion 0.0318 | Brier 0.1901, 0.1899, 0.1902 | log loss 0.5598, 0.5598, 0.5607
+  isotonic    median ERCE deterministic 0.0324, dispersion 0.0333, predicted dispersion 0.0339 | Brier 0.1904, 0.1903, 0.1906 | log loss 0.5648, 0.5635, 0.5641
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 1 of 2 (median -0.0002), log loss lower in 1 (median +0.0007) | platt: Brier lower in 1 of 2 (median -0.0001), log loss lower in 1 (median +0.0000) | isotonic: Brier lower in 1 of 2 (median -0.0001), log loss lower in 1 (median -0.0013)
+
+p103 p93, BERT-L2, head, run first, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0293, dispersion 0.0433, predicted dispersion 0.0417 | Brier 0.2019, 0.2037, 0.2034 | log loss 0.5895, 0.5935, 0.5928
+  platt       median ERCE deterministic 0.0293, dispersion 0.0408, predicted dispersion 0.0392 | Brier 0.2019, 0.2036, 0.2034 | log loss 0.5895, 0.5932, 0.5926
+  isotonic    median ERCE deterministic 0.0266, dispersion 0.0286, predicted dispersion 0.0286 | Brier 0.2020, 0.2038, 0.2035 | log loss 0.5975, 0.5982, 0.6048
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 2 of 4 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 3, within 1 | platt: higher 2, within 2 (label differs from temperature in 1) | isotonic: within 4 (label differs from temperature in 3)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 4 (median +0.0025), log loss lower in 0 (median +0.0059) | platt: Brier lower in 0 of 4 (median +0.0023), log loss lower in 0 (median +0.0056) | isotonic: Brier lower in 1 of 4 (median +0.0018), log loss lower in 2 (median +0.0012)
+
+p103 p93, BERT-L2, head, run first, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0304, dispersion 0.0397, predicted dispersion 0.0395 | Brier 0.1901, 0.1947, 0.1946 | log loss 0.5598, 0.5771, 0.5764
+  platt       median ERCE deterministic 0.0304, dispersion 0.0390, predicted dispersion 0.0389 | Brier 0.1901, 0.1946, 0.1945 | log loss 0.5598, 0.5761, 0.5755
+  isotonic    median ERCE deterministic 0.0324, dispersion 0.0392, predicted dispersion 0.0390 | Brier 0.1904, 0.1949, 0.1949 | log loss 0.5648, 0.5811, 0.5796
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: higher 2 | platt: higher 2 (label differs from temperature in 0) | isotonic: within 1, higher 1 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 2 (median +0.0047), log loss lower in 0 (median +0.0173) | platt: Brier lower in 0 of 2 (median +0.0046), log loss lower in 0 (median +0.0163) | isotonic: Brier lower in 0 of 2 (median +0.0045), log loss lower in 0 (median +0.0163)
+
+p103 p93, BERT-L4, full_B, run first, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0327, dispersion 0.0276, predicted dispersion 0.0263 | Brier 0.1953, 0.1923, 0.1926 | log loss 0.5755, 0.5666, 0.5686
+  platt       median ERCE deterministic 0.0327, dispersion 0.0254, predicted dispersion 0.0244 | Brier 0.1953, 0.1922, 0.1924 | log loss 0.5755, 0.5654, 0.5666
+  isotonic    median ERCE deterministic 0.0280, dispersion 0.0278, predicted dispersion 0.0273 | Brier 0.1949, 0.1924, 0.1927 | log loss 0.6029, 0.5981, 0.5973
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 1 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: within 3, lower 1 | platt: within 3, lower 1 (label differs from temperature in 0) | isotonic: within 3, higher 1 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 4 of 4 (median -0.0027), log loss lower in 4 (median -0.0036) | platt: Brier lower in 4 of 4 (median -0.0029), log loss lower in 4 (median -0.0059) | isotonic: Brier lower in 4 of 4 (median -0.0024), log loss lower in 3 (median -0.0048)
+
+p103 p93, BERT-L4, full_B, run first, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0358, dispersion 0.0278, predicted dispersion 0.0280 | Brier 0.1885, 0.1855, 0.1850 | log loss 0.5526, 0.5466, 0.5453
+  platt       median ERCE deterministic 0.0358, dispersion 0.0285, predicted dispersion 0.0292 | Brier 0.1885, 0.1856, 0.1851 | log loss 0.5526, 0.5459, 0.5445
+  isotonic    median ERCE deterministic 0.0351, dispersion 0.0335, predicted dispersion 0.0336 | Brier 0.1889, 0.1865, 0.1860 | log loss 0.5577, 0.5494, 0.5480
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: lower 1, within 1 | platt: lower 1, within 1 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 2 (median -0.0030), log loss lower in 2 (median -0.0059) | platt: Brier lower in 2 of 2 (median -0.0029), log loss lower in 2 (median -0.0067) | isotonic: Brier lower in 2 of 2 (median -0.0024), log loss lower in 2 (median -0.0083)
+
+p103 p93, BERT-L4, full_B, run r2s1, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0358, dispersion 0.0323, predicted dispersion 0.0300 | Brier 0.1968, 0.1933, 0.1934 | log loss 0.5797, 0.5689, 0.5713
+  platt       median ERCE deterministic 0.0358, dispersion 0.0296, predicted dispersion 0.0279 | Brier 0.1968, 0.1932, 0.1933 | log loss 0.5797, 0.5677, 0.5689
+  isotonic    median ERCE deterministic 0.0310, dispersion 0.0300, predicted dispersion 0.0297 | Brier 0.1965, 0.1933, 0.1935 | log loss 0.6109, 0.6055, 0.6043
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 2 of 4 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: within 2, higher 1, lower 1 | platt: within 2, lower 2 (label differs from temperature in 2) | isotonic: within 4 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 3, higher 1 | platt: within 3, higher 1 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 1)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 4 of 4 (median -0.0030), log loss lower in 4 (median -0.0016) | platt: Brier lower in 4 of 4 (median -0.0036), log loss lower in 4 (median -0.0054) | isotonic: Brier lower in 4 of 4 (median -0.0036), log loss lower in 3 (median -0.0055)
+
+p103 p93, BERT-L4, full_B, run r2s1, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0346, dispersion 0.0307, predicted dispersion 0.0309 | Brier 0.1911, 0.1880, 0.1875 | log loss 0.5591, 0.5529, 0.5514
+  platt       median ERCE deterministic 0.0346, dispersion 0.0309, predicted dispersion 0.0313 | Brier 0.1911, 0.1881, 0.1876 | log loss 0.5591, 0.5521, 0.5507
+  isotonic    median ERCE deterministic 0.0387, dispersion 0.0350, predicted dispersion 0.0355 | Brier 0.1918, 0.1891, 0.1885 | log loss 0.5654, 0.5564, 0.5549
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: lower 1, within 1 | platt: within 2 (label differs from temperature in 1) | isotonic: within 2 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 2 (median -0.0031), log loss lower in 2 (median -0.0062) | platt: Brier lower in 2 of 2 (median -0.0031), log loss lower in 2 (median -0.0070) | isotonic: Brier lower in 2 of 2 (median -0.0028), log loss lower in 2 (median -0.0090)
+
+p103 p93, BERT-L4, full_D, run first, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0389, dispersion 0.0311, predicted dispersion 0.0296 | Brier 0.1969, 0.1929, 0.1932 | log loss 0.5809, 0.5697, 0.5713
+  platt       median ERCE deterministic 0.0389, dispersion 0.0286, predicted dispersion 0.0273 | Brier 0.1969, 0.1927, 0.1930 | log loss 0.5809, 0.5676, 0.5689
+  isotonic    median ERCE deterministic 0.0300, dispersion 0.0289, predicted dispersion 0.0289 | Brier 0.1965, 0.1928, 0.1932 | log loss 0.6106, 0.6030, 0.6022
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 1 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: within 2, higher 1, lower 1 | platt: within 3, lower 1 (label differs from temperature in 1) | isotonic: within 4 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 4 of 4 (median -0.0039), log loss lower in 4 (median -0.0045) | platt: Brier lower in 4 of 4 (median -0.0041), log loss lower in 4 (median -0.0079) | isotonic: Brier lower in 4 of 4 (median -0.0032), log loss lower in 3 (median -0.0076)
+
+p103 p93, BERT-L4, full_D, run first, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0376, dispersion 0.0340, predicted dispersion 0.0334 | Brier 0.1912, 0.1874, 0.1872 | log loss 0.5603, 0.5521, 0.5519
+  platt       median ERCE deterministic 0.0376, dispersion 0.0338, predicted dispersion 0.0334 | Brier 0.1912, 0.1875, 0.1872 | log loss 0.5603, 0.5511, 0.5508
+  isotonic    median ERCE deterministic 0.0379, dispersion 0.0351, predicted dispersion 0.0354 | Brier 0.1914, 0.1879, 0.1878 | log loss 0.5671, 0.5539, 0.5538
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: lower 1, within 1 | platt: lower 1, within 1 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 2 (median -0.0038), log loss lower in 2 (median -0.0082) | platt: Brier lower in 2 of 2 (median -0.0037), log loss lower in 2 (median -0.0092) | isotonic: Brier lower in 2 of 2 (median -0.0035), log loss lower in 2 (median -0.0132)
+
+p103 p93, BERT-L4, full_D, run r2s1, standard reading: 3 collections
+  temperature median ERCE deterministic 0.0334, dispersion 0.0165, predicted dispersion 0.0170 | Brier 0.2054, 0.2051, 0.2050 | log loss 0.5954, 0.5959, 0.5957
+  platt       median ERCE deterministic 0.0334, dispersion 0.0159, predicted dispersion 0.0146 | Brier 0.2054, 0.2051, 0.2050 | log loss 0.5954, 0.5950, 0.5949
+  isotonic    median ERCE deterministic 0.0195, dispersion 0.0186, predicted dispersion 0.0187 | Brier 0.2056, 0.2051, 0.2050 | log loss 0.5973, 0.5958, 0.5963
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 3; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 3; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 3 (MORE THAN A QUARTER); isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 3
+  reading 2, ERCE dispersion - deterministic: temperature: within 2, lower 1 | platt: within 2, lower 1 (label differs from temperature in 0) | isotonic: within 3 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 3 | platt: within 3 (label differs from temperature in 0) | isotonic: within 3 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 3 of 3 (median -0.0034), log loss lower in 2 (median -0.0040) | platt: Brier lower in 3 of 3 (median -0.0035), log loss lower in 3 (median -0.0055) | isotonic: Brier lower in 3 of 3 (median -0.0038), log loss lower in 3 (median -0.0084)
+
+p103 p93, BERT-L4, full_D, run r2s1, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0341, dispersion 0.0286, predicted dispersion 0.0287 | Brier 0.1876, 0.1850, 0.1846 | log loss 0.5506, 0.5454, 0.5442
+  platt       median ERCE deterministic 0.0341, dispersion 0.0294, predicted dispersion 0.0295 | Brier 0.1876, 0.1851, 0.1847 | log loss 0.5506, 0.5449, 0.5438
+  isotonic    median ERCE deterministic 0.0371, dispersion 0.0326, predicted dispersion 0.0331 | Brier 0.1883, 0.1857, 0.1852 | log loss 0.5552, 0.5482, 0.5467
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: lower 2 | platt: within 1, lower 1 (label differs from temperature in 1) | isotonic: within 2 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 2 (median -0.0026), log loss lower in 2 (median -0.0051) | platt: Brier lower in 2 of 2 (median -0.0025), log loss lower in 2 (median -0.0057) | isotonic: Brier lower in 2 of 2 (median -0.0026), log loss lower in 2 (median -0.0070)
+
+p103 p93, BERT-L4, head, run first, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0389, dispersion 0.0389, predicted dispersion 0.0381 | Brier 0.1969, 0.1968, 0.1963 | log loss 0.5809, 0.5769, 0.5754
+  platt       median ERCE deterministic 0.0389, dispersion 0.0384, predicted dispersion 0.0376 | Brier 0.1969, 0.1967, 0.1963 | log loss 0.5809, 0.5768, 0.5754
+  isotonic    median ERCE deterministic 0.0300, dispersion 0.0339, predicted dispersion 0.0338 | Brier 0.1965, 0.1965, 0.1961 | log loss 0.6106, 0.6032, 0.6010
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 2 of 4 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 2, lower 1, within 1 | platt: higher 2, lower 1, within 1 (label differs from temperature in 0) | isotonic: within 3, higher 1 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 4 (median +0.0004), log loss lower in 1 (median +0.0030) | platt: Brier lower in 2 of 4 (median +0.0003), log loss lower in 1 (median +0.0028) | isotonic: Brier lower in 1 of 4 (median +0.0020), log loss lower in 3 (median -0.0121)
+
+p103 p93, BERT-L4, head, run first, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0376, dispersion 0.0401, predicted dispersion 0.0394 | Brier 0.1912, 0.1951, 0.1947 | log loss 0.5603, 0.5734, 0.5718
+  platt       median ERCE deterministic 0.0376, dispersion 0.0399, predicted dispersion 0.0394 | Brier 0.1912, 0.1951, 0.1948 | log loss 0.5603, 0.5733, 0.5718
+  isotonic    median ERCE deterministic 0.0379, dispersion 0.0403, predicted dispersion 0.0396 | Brier 0.1914, 0.1957, 0.1953 | log loss 0.5671, 0.5762, 0.5748
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 2
+  reading 2, ERCE dispersion - deterministic: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 2 (median +0.0039), log loss lower in 0 (median +0.0131) | platt: Brier lower in 0 of 2 (median +0.0040), log loss lower in 0 (median +0.0129) | isotonic: Brier lower in 0 of 2 (median +0.0043), log loss lower in 0 (median +0.0091)
+
+p103 p93, BERT-L4, head, run r2s1, standard reading: 4 collections
+  temperature median ERCE deterministic 0.0368, dispersion 0.0395, predicted dispersion 0.0393 | Brier 0.1950, 0.1981, 0.1974 | log loss 0.5754, 0.5802, 0.5777
+  platt       median ERCE deterministic 0.0368, dispersion 0.0388, predicted dispersion 0.0385 | Brier 0.1950, 0.1981, 0.1974 | log loss 0.5754, 0.5801, 0.5778
+  isotonic    median ERCE deterministic 0.0305, dispersion 0.0334, predicted dispersion 0.0334 | Brier 0.1948, 0.1979, 0.1972 | log loss 0.6073, 0.6166, 0.6162
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 3 of 4 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 3, lower 1 | platt: higher 3, lower 1 (label differs from temperature in 0) | isotonic: higher 2, within 2 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 4 (median +0.0059), log loss lower in 0 (median +0.0160) | platt: Brier lower in 0 of 4 (median +0.0059), log loss lower in 0 (median +0.0154) | isotonic: Brier lower in 0 of 4 (median +0.0054), log loss lower in 1 (median +0.0093)
+
+p103 p93, BERT-L4, head, run r2s1, strict reading: 2 collections
+  temperature median ERCE deterministic 0.0341, dispersion 0.0434, predicted dispersion 0.0435 | Brier 0.1876, 0.1971, 0.1969 | log loss 0.5506, 0.5786, 0.5778
+  platt       median ERCE deterministic 0.0341, dispersion 0.0432, predicted dispersion 0.0433 | Brier 0.1876, 0.1971, 0.1970 | log loss 0.5506, 0.5782, 0.5776
+  isotonic    median ERCE deterministic 0.0371, dispersion 0.0423, predicted dispersion 0.0421 | Brier 0.1883, 0.1976, 0.1974 | log loss 0.5552, 0.5829, 0.5811
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 2; isotonic lowers the ERCE of the dispersion by 0.005 or more in 1 of 2 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 1, within 1 | platt: higher 1, within 1 (label differs from temperature in 0) | isotonic: higher 1, within 1 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2 | platt: within 2 (label differs from temperature in 0) | isotonic: within 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 2 (median +0.0095), log loss lower in 0 (median +0.0280) | platt: Brier lower in 0 of 2 (median +0.0095), log loss lower in 0 (median +0.0276) | isotonic: Brier lower in 0 of 2 (median +0.0093), log loss lower in 0 (median +0.0278)
+
+p107 public, MiniLM-L6, dropout, run first, standard reading: 8 collections
+  temperature median ERCE deterministic 0.0431, dispersion 0.0395, predicted dispersion 0.0399 | Brier 0.1574, 0.1598, 0.1594 | log loss 0.4800, 0.4869, 0.4851
+  platt       median ERCE deterministic 0.0431, dispersion 0.0354, predicted dispersion 0.0364 | Brier 0.1574, 0.1596, 0.1592 | log loss 0.4800, 0.4851, 0.4837
+  isotonic    median ERCE deterministic 0.0361, dispersion 0.0313, predicted dispersion 0.0316 | Brier 0.1575, 0.1598, 0.1594 | log loss 0.5096, 0.4889, 0.5047
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; platt lowers the ERCE of the dispersion by 0.005 or more in 1 of 8; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 8; isotonic lowers the ERCE of the dispersion by 0.005 or more in 3 of 8 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: within 4, higher 2, lower 2 | platt: within 5, lower 2, higher 1 (label differs from temperature in 1) | isotonic: within 6, higher 1, lower 1 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 7, higher 1 | platt: within 7, higher 1 (label differs from temperature in 0) | isotonic: within 7, higher 1 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 3 of 8 (median +0.0024), log loss lower in 3 (median +0.0069) | platt: Brier lower in 3 of 8 (median +0.0022), log loss lower in 3 (median +0.0050) | isotonic: Brier lower in 3 of 8 (median +0.0022), log loss lower in 5 (median -0.0023)
+
+p107 public, MiniLM-L6, dropout, run first, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0281, dispersion 0.0240, predicted dispersion 0.0260 | Brier 0.1847, 0.1884, 0.1891 | log loss 0.5450, 0.5548, 0.5573
+  platt       median ERCE deterministic 0.0281, dispersion 0.0229, predicted dispersion 0.0251 | Brier 0.1847, 0.1884, 0.1890 | log loss 0.5450, 0.5539, 0.5564
+  isotonic    median ERCE deterministic 0.0273, dispersion 0.0287, predicted dispersion 0.0297 | Brier 0.1848, 0.1889, 0.1896 | log loss 0.5465, 0.5572, 0.5585
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: lower 2, within 2 | platt: lower 2, within 2 (label differs from temperature in 0) | isotonic: within 3, lower 1 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 4 (median +0.0026), log loss lower in 2 (median +0.0079) | platt: Brier lower in 2 of 4 (median +0.0024), log loss lower in 2 (median +0.0060) | isotonic: Brier lower in 2 of 4 (median +0.0027), log loss lower in 1 (median +0.0078)
+
+p107 public, MiniLM-L6, laplace-bernoulli, run first, standard reading: 8 collections
+  temperature median ERCE deterministic 0.0431, dispersion 0.0585, predicted dispersion 0.0555 | Brier 0.1574, 0.1671, 0.1648 | log loss 0.4800, 0.5131, 0.5057
+  platt       median ERCE deterministic 0.0431, dispersion 0.0553, predicted dispersion 0.0509 | Brier 0.1574, 0.1661, 0.1640 | log loss 0.4800, 0.5095, 0.5027
+  isotonic    median ERCE deterministic 0.0361, dispersion 0.0407, predicted dispersion 0.0396 | Brier 0.1575, 0.1640, 0.1627 | log loss 0.5096, 0.5339, 0.5178
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; platt lowers the ERCE of the dispersion by 0.005 or more in 4 of 8 (MORE THAN A QUARTER); isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 8; isotonic lowers the ERCE of the dispersion by 0.005 or more in 6 of 8 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 7, lower 1 | platt: higher 7, lower 1 (label differs from temperature in 0) | isotonic: higher 4, within 4 (label differs from temperature in 4)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4, higher 3, lower 1 | platt: within 5, higher 3 (label differs from temperature in 1) | isotonic: within 8 (label differs from temperature in 4)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 8 (median +0.0097), log loss lower in 1 (median +0.0331) | platt: Brier lower in 1 of 8 (median +0.0087), log loss lower in 1 (median +0.0294) | isotonic: Brier lower in 0 of 8 (median +0.0065), log loss lower in 0 (median +0.0259)
+
+p107 public, MiniLM-L6, laplace-bernoulli, run first, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0281, dispersion 0.0401, predicted dispersion 0.0371 | Brier 0.1847, 0.1904, 0.1885 | log loss 0.5450, 0.5625, 0.5570
+  platt       median ERCE deterministic 0.0281, dispersion 0.0348, predicted dispersion 0.0319 | Brier 0.1847, 0.1901, 0.1883 | log loss 0.5450, 0.5614, 0.5562
+  isotonic    median ERCE deterministic 0.0273, dispersion 0.0333, predicted dispersion 0.0321 | Brier 0.1848, 0.1903, 0.1887 | log loss 0.5465, 0.5646, 0.5625
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 3 of 4 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 3, within 1 | platt: higher 3, within 1 (label differs from temperature in 0) | isotonic: higher 3, within 1 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 2, higher 2 | platt: within 2, higher 2 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 2)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 4 (median +0.0087), log loss lower in 0 (median +0.0362) | platt: Brier lower in 0 of 4 (median +0.0081), log loss lower in 0 (median +0.0328) | isotonic: Brier lower in 0 of 4 (median +0.0072), log loss lower in 0 (median +0.0316)
+
+p107 public, MiniLM-L6, laplace-unit, run first, standard reading: 8 collections
+  temperature median ERCE deterministic 0.0431, dispersion 0.0418, predicted dispersion 0.0404 | Brier 0.1574, 0.1573, 0.1570 | log loss 0.4800, 0.4810, 0.4797
+  platt       median ERCE deterministic 0.0431, dispersion 0.0441, predicted dispersion 0.0424 | Brier 0.1574, 0.1570, 0.1568 | log loss 0.4800, 0.4789, 0.4778
+  isotonic    median ERCE deterministic 0.0361, dispersion 0.0357, predicted dispersion 0.0342 | Brier 0.1575, 0.1572, 0.1570 | log loss 0.5096, 0.4867, 0.4931
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; platt lowers the ERCE of the dispersion by 0.005 or more in 2 of 8; isotonic lowers the ERCE of the deterministic by 0.005 or more in 1 of 8; isotonic lowers the ERCE of the dispersion by 0.005 or more in 3 of 8 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: within 7, higher 1 | platt: within 8 (label differs from temperature in 1) | isotonic: within 8 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 8 | platt: within 8 (label differs from temperature in 0) | isotonic: within 7, higher 1 (label differs from temperature in 1)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 3 of 8 (median +0.0001), log loss lower in 3 (median +0.0021) | platt: Brier lower in 4 of 8 (median -0.0001), log loss lower in 4 (median -0.0004) | isotonic: Brier lower in 5 of 8 (median -0.0003), log loss lower in 6 (median -0.0013)
+
+p107 public, MiniLM-L6, laplace-unit, run first, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0281, dispersion 0.0325, predicted dispersion 0.0302 | Brier 0.1847, 0.1849, 0.1845 | log loss 0.5450, 0.5486, 0.5458
+  platt       median ERCE deterministic 0.0281, dispersion 0.0285, predicted dispersion 0.0276 | Brier 0.1847, 0.1846, 0.1842 | log loss 0.5450, 0.5464, 0.5442
+  isotonic    median ERCE deterministic 0.0273, dispersion 0.0283, predicted dispersion 0.0276 | Brier 0.1848, 0.1847, 0.1844 | log loss 0.5465, 0.5464, 0.5454
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 1 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: higher 2, within 2 | platt: within 4 (label differs from temperature in 2) | isotonic: within 4 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 4 (median +0.0005), log loss lower in 0 (median +0.0044) | platt: Brier lower in 1 of 4 (median +0.0005), log loss lower in 0 (median +0.0025) | isotonic: Brier lower in 1 of 4 (median +0.0005), log loss lower in 1 (median +0.0011)
+
+p107 public, MiniLM-L6 (evidential head), evidential, run first, standard reading: 8 collections
+  temperature median ERCE deterministic 0.0715, dispersion 0.0735, predicted dispersion 0.0733 | Brier 0.2017, 0.2018, 0.2018 | log loss 0.5883, 0.5886, 0.5886
+  platt       median ERCE deterministic 0.0715, dispersion 0.0718, predicted dispersion 0.0716 | Brier 0.2017, 0.2017, 0.2017 | log loss 0.5883, 0.5883, 0.5883
+  isotonic    median ERCE deterministic 0.0296, dispersion 0.0296, predicted dispersion 0.0292 | Brier 0.1921, 0.1921, 0.1918 | log loss 0.5764, 0.5762, 0.5761
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 8; isotonic lowers the ERCE of the deterministic by 0.005 or more in 8 of 8 (MORE THAN A QUARTER); isotonic lowers the ERCE of the dispersion by 0.005 or more in 8 of 8 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: within 8 | platt: within 8 (label differs from temperature in 0) | isotonic: within 8 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 8 | platt: within 8 (label differs from temperature in 0) | isotonic: within 8 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 8 (median +0.0003), log loss lower in 1 (median +0.0004) | platt: Brier lower in 7 of 8 (median -0.0000), log loss lower in 6 (median -0.0001) | isotonic: Brier lower in 4 of 8 (median -0.0000), log loss lower in 5 (median -0.0006)
+
+p107 public, MiniLM-L6 (evidential head), evidential, run first, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0734, dispersion 0.0741, predicted dispersion 0.0738 | Brier 0.2109, 0.2110, 0.2110 | log loss 0.6105, 0.6108, 0.6108
+  platt       median ERCE deterministic 0.0734, dispersion 0.0735, predicted dispersion 0.0732 | Brier 0.2109, 0.2110, 0.2109 | log loss 0.6105, 0.6106, 0.6106
+  isotonic    median ERCE deterministic 0.0304, dispersion 0.0306, predicted dispersion 0.0307 | Brier 0.2058, 0.2058, 0.2057 | log loss 0.6014, 0.6005, 0.6001
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 4 of 4 (MORE THAN A QUARTER); isotonic lowers the ERCE of the dispersion by 0.005 or more in 4 of 4 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 4 (median +0.0001), log loss lower in 0 (median +0.0003) | platt: Brier lower in 3 of 4 (median -0.0000), log loss lower in 0 (median +0.0001) | isotonic: Brier lower in 3 of 4 (median -0.0000), log loss lower in 3 (median -0.0005)
+
+p107 public, MiniLM-L6 (evidential head), evidential-vacuity, run first, standard reading: 8 collections
+  temperature median ERCE deterministic 0.0715, dispersion 0.1107, predicted dispersion 0.1044 | Brier 0.2017, 0.2102, 0.2094 | log loss 0.5883, 0.6082, 0.6079
+  platt       median ERCE deterministic 0.0715, dispersion 0.1020, predicted dispersion 0.0971 | Brier 0.2017, 0.2090, 0.2082 | log loss 0.5883, 0.6064, 0.6060
+  isotonic    median ERCE deterministic 0.0296, dispersion 0.0290, predicted dispersion 0.0288 | Brier 0.1921, 0.1917, 0.1913 | log loss 0.5764, 0.5738, 0.5737
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; platt lowers the ERCE of the dispersion by 0.005 or more in 3 of 8 (MORE THAN A QUARTER); isotonic lowers the ERCE of the deterministic by 0.005 or more in 8 of 8 (MORE THAN A QUARTER); isotonic lowers the ERCE of the dispersion by 0.005 or more in 8 of 8 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 7, within 1 | platt: higher 5, within 2, lower 1 (label differs from temperature in 3) | isotonic: within 8 (label differs from temperature in 7)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 6, higher 2 | platt: within 6, higher 2 (label differs from temperature in 0) | isotonic: within 8 (label differs from temperature in 2)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 8 (median +0.0085), log loss lower in 0 (median +0.0216) | platt: Brier lower in 2 of 8 (median +0.0067), log loss lower in 0 (median +0.0194) | isotonic: Brier lower in 7 of 8 (median -0.0008), log loss lower in 7 (median -0.0016)
+
+p107 public, MiniLM-L6 (evidential head), evidential-vacuity, run first, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0734, dispersion 0.0996, predicted dispersion 0.0887 | Brier 0.2109, 0.2175, 0.2174 | log loss 0.6105, 0.6261, 0.6260
+  platt       median ERCE deterministic 0.0734, dispersion 0.0975, predicted dispersion 0.0867 | Brier 0.2109, 0.2169, 0.2168 | log loss 0.6105, 0.6252, 0.6250
+  isotonic    median ERCE deterministic 0.0304, dispersion 0.0313, predicted dispersion 0.0314 | Brier 0.2058, 0.2051, 0.2051 | log loss 0.6014, 0.6002, 0.5999
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 4 of 4 (MORE THAN A QUARTER); isotonic lowers the ERCE of the dispersion by 0.005 or more in 4 of 4 (MORE THAN A QUARTER)
+  reading 2, ERCE dispersion - deterministic: temperature: higher 3, within 1 | platt: higher 3, within 1 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 3)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 3, higher 1 | platt: within 3, higher 1 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 1)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 4 (median +0.0061), log loss lower in 0 (median +0.0155) | platt: Brier lower in 0 of 4 (median +0.0037), log loss lower in 0 (median +0.0146) | isotonic: Brier lower in 2 of 4 (median -0.0003), log loss lower in 2 (median -0.0002)
+
+p107 public, bge-reranker-v2-m3, dropout, run first, standard reading: 5 collections
+  temperature median ERCE deterministic 0.0123, dispersion 0.0167, predicted dispersion 0.0133 | Brier 0.1591, 0.1612, 0.1606 | log loss 0.4830, 0.4904, 0.4860
+  platt       median ERCE deterministic 0.0123, dispersion 0.0142, predicted dispersion 0.0120 | Brier 0.1591, 0.1611, 0.1605 | log loss 0.4830, 0.4892, 0.4856
+  isotonic    median ERCE deterministic 0.0152, dispersion 0.0156, predicted dispersion 0.0140 | Brier 0.1592, 0.1612, 0.1606 | log loss 0.4834, 0.4894, 0.4875
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 5; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 5; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 5; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 5
+  reading 2, ERCE dispersion - deterministic: temperature: within 4, higher 1 | platt: within 5 (label differs from temperature in 1) | isotonic: within 5 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 5 | platt: within 5 (label differs from temperature in 0) | isotonic: within 5 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 5 (median +0.0015), log loss lower in 0 (median +0.0052) | platt: Brier lower in 2 of 5 (median +0.0013), log loss lower in 0 (median +0.0042) | isotonic: Brier lower in 2 of 5 (median +0.0010), log loss lower in 3 (median -0.0001)
+
+p107 public, bge-reranker-v2-m3, dropout, run first, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0216, dispersion 0.0215, predicted dispersion 0.0212 | Brier 0.1642, 0.1664, 0.1651 | log loss 0.4898, 0.4978, 0.4924
+  platt       median ERCE deterministic 0.0216, dispersion 0.0216, predicted dispersion 0.0224 | Brier 0.1642, 0.1664, 0.1651 | log loss 0.4898, 0.4976, 0.4927
+  isotonic    median ERCE deterministic 0.0221, dispersion 0.0234, predicted dispersion 0.0228 | Brier 0.1645, 0.1666, 0.1654 | log loss 0.4908, 0.4998, 0.4938
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 4 (median +0.0021), log loss lower in 0 (median +0.0079) | platt: Brier lower in 0 of 4 (median +0.0021), log loss lower in 0 (median +0.0065) | isotonic: Brier lower in 0 of 4 (median +0.0021), log loss lower in 0 (median +0.0061)
+
+p107 public, bge-reranker-v2-m3, laplace-bernoulli, run first, standard reading: 8 collections
+  temperature median ERCE deterministic 0.0213, dispersion 0.0228, predicted dispersion 0.0188 | Brier 0.1353, 0.1351, 0.1346 | log loss 0.4229, 0.4228, 0.4201
+  platt       median ERCE deterministic 0.0213, dispersion 0.0252, predicted dispersion 0.0218 | Brier 0.1353, 0.1351, 0.1345 | log loss 0.4229, 0.4218, 0.4194
+  isotonic    median ERCE deterministic 0.0230, dispersion 0.0269, predicted dispersion 0.0226 | Brier 0.1352, 0.1353, 0.1347 | log loss 0.4708, 0.4700, 0.4674
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 8; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; isotonic lowers the ERCE of the dispersion by 0.005 or more in 1 of 8
+  reading 2, ERCE dispersion - deterministic: temperature: within 5, higher 2, lower 1 | platt: within 4, higher 3, lower 1 (label differs from temperature in 1) | isotonic: within 7, higher 1 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 6, higher 2 | platt: within 7, higher 1 (label differs from temperature in 1) | isotonic: within 6, higher 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 2 of 8 (median +0.0012), log loss lower in 2 (median +0.0065) | platt: Brier lower in 2 of 8 (median +0.0012), log loss lower in 2 (median +0.0057) | isotonic: Brier lower in 2 of 8 (median +0.0014), log loss lower in 2 (median +0.0052)
+
+p107 public, bge-reranker-v2-m3, laplace-bernoulli, run first, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0216, dispersion 0.0222, predicted dispersion 0.0208 | Brier 0.1642, 0.1671, 0.1649 | log loss 0.4898, 0.5020, 0.4923
+  platt       median ERCE deterministic 0.0216, dispersion 0.0227, predicted dispersion 0.0230 | Brier 0.1642, 0.1671, 0.1651 | log loss 0.4898, 0.5018, 0.4930
+  isotonic    median ERCE deterministic 0.0221, dispersion 0.0260, predicted dispersion 0.0229 | Brier 0.1645, 0.1676, 0.1653 | log loss 0.4908, 0.5045, 0.4941
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 0 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 4 | platt: within 4 (label differs from temperature in 0) | isotonic: within 4 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 0 of 4 (median +0.0018), log loss lower in 0 (median +0.0071) | platt: Brier lower in 0 of 4 (median +0.0019), log loss lower in 0 (median +0.0069) | isotonic: Brier lower in 0 of 4 (median +0.0020), log loss lower in 0 (median +0.0075)
+
+p107 public, bge-reranker-v2-m3, laplace-unit, run first, standard reading: 8 collections
+  temperature median ERCE deterministic 0.0213, dispersion 0.0239, predicted dispersion 0.0193 | Brier 0.1353, 0.1358, 0.1352 | log loss 0.4229, 0.4264, 0.4239
+  platt       median ERCE deterministic 0.0213, dispersion 0.0242, predicted dispersion 0.0203 | Brier 0.1353, 0.1354, 0.1349 | log loss 0.4229, 0.4233, 0.4211
+  isotonic    median ERCE deterministic 0.0230, dispersion 0.0266, predicted dispersion 0.0224 | Brier 0.1352, 0.1354, 0.1349 | log loss 0.4708, 0.4751, 0.4568
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; platt lowers the ERCE of the dispersion by 0.005 or more in 1 of 8; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 8; isotonic lowers the ERCE of the dispersion by 0.005 or more in 1 of 8
+  reading 2, ERCE dispersion - deterministic: temperature: within 6, higher 2 | platt: within 8 (label differs from temperature in 2) | isotonic: within 7, higher 1 (label differs from temperature in 1)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 6, higher 2 | platt: within 8 (label differs from temperature in 2) | isotonic: within 6, higher 2 (label differs from temperature in 0)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 1 of 8 (median +0.0008), log loss lower in 0 (median +0.0045) | platt: Brier lower in 1 of 8 (median +0.0006), log loss lower in 1 (median +0.0026) | isotonic: Brier lower in 2 of 8 (median +0.0007), log loss lower in 1 (median +0.0030)
+
+p107 public, bge-reranker-v2-m3, laplace-unit, run first, strict reading: 4 collections
+  temperature median ERCE deterministic 0.0216, dispersion 0.0248, predicted dispersion 0.0205 | Brier 0.1642, 0.1655, 0.1642 | log loss 0.4898, 0.4954, 0.4896
+  platt       median ERCE deterministic 0.0216, dispersion 0.0221, predicted dispersion 0.0217 | Brier 0.1642, 0.1655, 0.1642 | log loss 0.4898, 0.4952, 0.4898
+  isotonic    median ERCE deterministic 0.0221, dispersion 0.0247, predicted dispersion 0.0221 | Brier 0.1645, 0.1659, 0.1645 | log loss 0.4908, 0.4975, 0.4910
+  reading 1: platt lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; platt lowers the ERCE of the dispersion by 0.005 or more in 1 of 4; isotonic lowers the ERCE of the deterministic by 0.005 or more in 0 of 4; isotonic lowers the ERCE of the dispersion by 0.005 or more in 1 of 4
+  reading 2, ERCE dispersion - deterministic: temperature: within 2, lower 1, higher 1 | platt: within 4 (label differs from temperature in 2) | isotonic: within 4 (label differs from temperature in 2)
+  reading 2, ERCE dispersion - predicted dispersion: temperature: within 3, higher 1 | platt: within 4 (label differs from temperature in 1) | isotonic: within 4 (label differs from temperature in 1)
+  reading 3, dispersion against deterministic: temperature: Brier lower in 1 of 4 (median +0.0011), log loss lower in 1 (median +0.0056) | platt: Brier lower in 1 of 4 (median +0.0008), log loss lower in 1 (median +0.0044) | isotonic: Brier lower in 1 of 4 (median +0.0007), log loss lower in 1 (median +0.0047)
+
+ALL 167 ROWS.  Reading 1: Platt lowers the ERCE by 0.005 or more in 0 (deterministic) and 17 (dispersion); isotonic in 38 and 61.
+Reading 2: rows whose label differs from the label with temperature: platt, dispersion - deterministic: 20; platt, dispersion - predicted dispersion: 5; isotonic, dispersion - deterministic: 62; isotonic, dispersion - predicted dispersion: 16

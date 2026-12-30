@@ -1,0 +1,45 @@
+56 conditions; largest difference between the mean log-probability read here and the confidence stored in p114: 0
+GATE PASSED
+
+AUROC for detecting wrong answers.  Per collection: conditions 'higher' / 'lower' after Holm at 0.05 inside the family, of the conditions, and mean difference.
+
+bgem3, first two readers
+  lowest log-probability of a token minus mean log-probability nq 3/0 of 4 (+0.0176) | hotpotqa 2/0 of 4 (+0.0189) | triviaqa 2/0 of 4 (+0.0118) | popqa 3/0 of 4 (+0.0131)
+  probability of the first token minus mean log-probability nq 0/4 of 4 (-0.0455) | hotpotqa 0/4 of 4 (-0.0257) | triviaqa 0/4 of 4 (-0.0247) | popqa 1/0 of 4 (+0.0079)
+  entropy of the first token minus mean log-probability    nq 0/4 of 4 (-0.0379) | hotpotqa 0/2 of 4 (-0.0179) | triviaqa 0/2 of 4 (-0.0185) | popqa 4/0 of 4 (+0.0145)
+  margin of the first token minus mean log-probability     nq 0/4 of 4 (-0.0493) | hotpotqa 0/4 of 4 (-0.0307) | triviaqa 0/4 of 4 (-0.0280) | popqa 0/0 of 4 (+0.0042)
+  number of tokens minus mean log-probability              nq 0/4 of 4 (-0.1155) | hotpotqa 0/4 of 4 (-0.1223) | triviaqa 0/4 of 4 (-0.1576) | popqa 0/4 of 4 (-0.1705)
+  five probability signals over mean log-probability       nq 4/0 of 4 (+0.0296) | hotpotqa 4/0 of 4 (+0.0432) | triviaqa 4/0 of 4 (+0.0295) | popqa 4/0 of 4 (+0.0438)
+  mean log-probability over length                         nq 4/0 of 4 (+0.1490) | hotpotqa 4/0 of 4 (+0.1507) | triviaqa 4/0 of 4 (+0.1835) | popqa 4/0 of 4 (+0.1975)
+  five + length over mean log-probability + length         nq 1/0 of 4 (+0.0059) | hotpotqa 4/0 of 4 (+0.0201) | triviaqa 3/0 of 4 (+0.0127) | popqa 4/0 of 4 (+0.0239)
+
+minilm6, first two readers
+  lowest log-probability of a token minus mean log-probability nq 3/0 of 4 (+0.0180) | hotpotqa 2/0 of 4 (+0.0190) | triviaqa 2/0 of 4 (+0.0118) | popqa 4/0 of 4 (+0.0145)
+  probability of the first token minus mean log-probability nq 0/4 of 4 (-0.0418) | hotpotqa 0/4 of 4 (-0.0237) | triviaqa 0/4 of 4 (-0.0232) | popqa 1/0 of 4 (+0.0063)
+  entropy of the first token minus mean log-probability    nq 0/4 of 4 (-0.0331) | hotpotqa 0/2 of 4 (-0.0154) | triviaqa 0/3 of 4 (-0.0173) | popqa 3/0 of 4 (+0.0121)
+  margin of the first token minus mean log-probability     nq 0/4 of 4 (-0.0463) | hotpotqa 0/4 of 4 (-0.0290) | triviaqa 0/4 of 4 (-0.0268) | popqa 0/0 of 4 (+0.0019)
+  number of tokens minus mean log-probability              nq 0/4 of 4 (-0.1120) | hotpotqa 0/4 of 4 (-0.1292) | triviaqa 0/4 of 4 (-0.1667) | popqa 0/4 of 4 (-0.1809)
+  five probability signals over mean log-probability       nq 4/0 of 4 (+0.0349) | hotpotqa 4/0 of 4 (+0.0432) | triviaqa 4/0 of 4 (+0.0293) | popqa 4/0 of 4 (+0.0386)
+  mean log-probability over length                         nq 4/0 of 4 (+0.1436) | hotpotqa 4/0 of 4 (+0.1622) | triviaqa 4/0 of 4 (+0.1958) | popqa 4/0 of 4 (+0.2091)
+  five + length over mean log-probability + length         nq 2/0 of 4 (+0.0116) | hotpotqa 4/0 of 4 (+0.0201) | triviaqa 3/0 of 4 (+0.0120) | popqa 4/0 of 4 (+0.0180)
+
+minilm6, later reader configurations
+  lowest log-probability of a token minus mean log-probability nq 6/0 of 6 (+0.0451) | hotpotqa 6/0 of 6 (+0.0189) | triviaqa 6/0 of 6 (+0.0269) | popqa 6/0 of 6 (+0.0293)
+  probability of the first token minus mean log-probability nq 2/4 of 6 (-0.0083) | hotpotqa 0/4 of 6 (-0.0153) | triviaqa 1/4 of 6 (-0.0202) | popqa 4/1 of 6 (+0.0126)
+  entropy of the first token minus mean log-probability    nq 2/3 of 6 (-0.0001) | hotpotqa 1/2 of 6 (-0.0074) | triviaqa 1/3 of 6 (-0.0122) | popqa 4/0 of 6 (+0.0214)
+  margin of the first token minus mean log-probability     nq 2/4 of 6 (-0.0109) | hotpotqa 0/6 of 6 (-0.0205) | triviaqa 0/5 of 6 (-0.0250) | popqa 2/1 of 6 (+0.0071)
+  number of tokens minus mean log-probability              nq 2/4 of 6 (+0.0188) | hotpotqa 0/5 of 6 (-0.0849) | triviaqa 1/4 of 6 (-0.0505) | popqa 0/4 of 6 (-0.0564)
+  five probability signals over mean log-probability       nq 6/0 of 6 (+0.0753) | hotpotqa 6/0 of 6 (+0.0378) | triviaqa 6/0 of 6 (+0.0526) | popqa 6/0 of 6 (+0.0680)
+  mean log-probability over length                         nq 6/0 of 6 (+0.0703) | hotpotqa 6/0 of 6 (+0.1169) | triviaqa 6/0 of 6 (+0.1057) | popqa 6/0 of 6 (+0.1166)
+  five + length over mean log-probability + length         nq 0/0 of 6 (+0.0074) | hotpotqa 4/0 of 6 (+0.0127) | triviaqa 3/0 of 6 (+0.0088) | popqa 6/0 of 6 (+0.0194)
+
+Token check (every token of the answer is the most probable one) and the comparison of confidence with the score predictor on the answers that pass it:
+  conditions with a share below 0.9: 2; sign of 'confidence minus score predictor' differs between all the answers and the checked ones in 0 conditions
+  minilm6  qwen14bmb  popqa     k5   share that passes 0.8893 | confidence exactly 0 in 0.0737 | all: confidence 0.7775, score 0.7209 | passing only: confidence 0.7457, score 0.7064
+  minilm6  qwen14bmb  popqa     k10  share that passes 0.8917 | confidence exactly 0 in 0.0693 | all: confidence 0.7897, score 0.7253 | passing only: confidence 0.7667, score 0.7165
+  minilm6  qwen14bmb  hotpotqa  k5   share that passes 0.9010 | confidence exactly 0 in 0.0705 | all: confidence 0.7420, score 0.5407 | passing only: confidence 0.7060, score 0.5352
+  minilm6  qwen14bmb  nq        k5   share that passes 0.9099 | confidence exactly 0 in 0.0831 | all: confidence 0.7996, score 0.6151 | passing only: confidence 0.7817, score 0.6067
+  minilm6  qwen14bmb  hotpotqa  k10  share that passes 0.9122 | confidence exactly 0 in 0.0673 | all: confidence 0.7347, score 0.5000 | passing only: confidence 0.7033, score 0.4951
+  minilm6  qwen14bmb  triviaqa  k5   share that passes 0.9217 | confidence exactly 0 in 0.0853 | all: confidence 0.7962, score 0.6477 | passing only: confidence 0.7777, score 0.6188
+  minilm6  qwen14bmb  nq        k10  share that passes 0.9217 | confidence exactly 0 in 0.0756 | all: confidence 0.8054, score 0.6130 | passing only: confidence 0.7943, score 0.6075
+  minilm6  qwen14bmb  triviaqa  k10  share that passes 0.9303 | confidence exactly 0 in 0.0843 | all: confidence 0.7942, score 0.6454 | passing only: confidence 0.7780, score 0.6237

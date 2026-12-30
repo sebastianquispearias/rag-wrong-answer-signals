@@ -642,7 +642,15 @@
    "reader set + P(True) minus reader set: +0.0165 [+0.0099, +0.0226] higher",
    "agreement of samples minus mean log-probability: -0.0392 [-0.0565, -0.0214] lower",
    "reader set + agreement of samples minus reader set: +0.0056 [+0.0021, +0.0093] equivalent",
-   "reader set + entropy of the groups of samples minus reader set: +0.0053 [+0.0024, +0.0083] equivalent"
+   "reader set + entropy of the groups of samples minus reader set: +0.0053 [+0.0024, +0.0083] equivalent",
+   "AUROC reader set + the three 0.8921",
+   "reader set + the three minus reader set: +0.0826 [+0.0682, +0.0975] higher",
+   "AUROC reader set + the three 0.8595",
+   "reader set + the three minus reader set: +0.0461 [+0.0341, +0.0576] higher",
+   "AUROC reader set + the three 0.8418",
+   "reader set + the three minus reader set: +0.0776 [+0.0644, +0.0921] higher",
+   "AUROC reader set + the three 0.8251",
+   "reader set + the three minus reader set: +0.0201 [+0.0129, +0.0272] higher"
   ]
  },
  {
@@ -675,6 +683,43 @@
    "3. reader set + P(True) minus retrieval set + reader set: -0.0504 [-0.0627, -0.0386] lower",
    "areas compared with out/p168b_report.txt: 8, not found: 0",
    "GATE PASSED"
+  ]
+ },
+ {
+  "id": "B3",
+  "part": "reader",
+  "status": "sensitivity, post hoc",
+  "statement": "New sample of PopQA: 88 records repeat an earlier question text. Keeping the first record of each text, P(True) adds +0.0771 and +0.0162 to the reader set and the retrieval set adds +0.0422 and +0.0560 beyond P(True); none of the 20 contrasts changes its label.",
+  "file": "out/p168e_report.txt",
+  "script": "p168e_baselines_without_repeated_texts.py",
+  "quotes": [
+   "== popqa2, qwen7b: 3000 records, 2912 distinct question texts, 88 records dropped, texts in more than one fold 66 ==",
+   "reader set + P(True) minus reader set: +0.0775 [+0.0643, +0.0919] higher | first texts +0.0771 [+0.0632, +0.0908] higher",
+   "2. retrieval set + reader set + P(True) minus reader set + P(True): +0.0437 [+0.0347, +0.0534] higher | first texts +0.0422 [+0.0330, +0.0518] higher",
+   "== popqa2, phi35: 3000 records, 2912 distinct question texts, 88 records dropped, texts in more than one fold 62 ==",
+   "reader set + P(True) minus reader set: +0.0165 [+0.0099, +0.0226] higher | first texts +0.0162 [+0.0097, +0.0229] higher",
+   "2. retrieval set + reader set + P(True) minus reader set + P(True): +0.0572 [+0.0463, +0.0685] higher | first texts +0.0560 [+0.0452, +0.0660] higher",
+   "contrasts whose label changes without the repeated texts: 0",
+   "contrasts on all records compared, by collection and reader, with the stored reports: 20, not found: 0",
+   "GATE PASSED"
+  ]
+ },
+ {
+  "id": "L5",
+  "part": "limits",
+  "status": "descriptive",
+  "statement": "Qwen2.5-14B: the scoring pass reproduces the stored answer in 0.8893 to 0.9303 of the answers of a condition, and the mean log-probability is exactly zero (confidence one) in 0.0673 to 0.0853; the report labels that column 'confidence exactly 0'.",
+  "file": "out/p139_report.txt",
+  "script": "p139_reader_signals_and_length.py",
+  "quotes": [
+   "minilm6 qwen14bmb popqa k5 share that passes 0.8893 | confidence exactly 0 in 0.0737 | all: confidence 0.7775, score 0.7209 | passing only: confidence 0.7457, score 0.7064",
+   "minilm6 qwen14bmb popqa k10 share that passes 0.8917 | confidence exactly 0 in 0.0693 | all: confidence 0.7897, score 0.7253 | passing only: confidence 0.7667, score 0.7165",
+   "minilm6 qwen14bmb hotpotqa k5 share that passes 0.9010 | confidence exactly 0 in 0.0705 | all: confidence 0.7420, score 0.5407 | passing only: confidence 0.7060, score 0.5352",
+   "minilm6 qwen14bmb nq k5 share that passes 0.9099 | confidence exactly 0 in 0.0831 | all: confidence 0.7996, score 0.6151 | passing only: confidence 0.7817, score 0.6067",
+   "minilm6 qwen14bmb hotpotqa k10 share that passes 0.9122 | confidence exactly 0 in 0.0673 | all: confidence 0.7347, score 0.5000 | passing only: confidence 0.7033, score 0.4951",
+   "minilm6 qwen14bmb triviaqa k5 share that passes 0.9217 | confidence exactly 0 in 0.0853 | all: confidence 0.7962, score 0.6477 | passing only: confidence 0.7777, score 0.6188",
+   "minilm6 qwen14bmb nq k10 share that passes 0.9217 | confidence exactly 0 in 0.0756 | all: confidence 0.8054, score 0.6130 | passing only: confidence 0.7943, score 0.6075",
+   "minilm6 qwen14bmb triviaqa k10 share that passes 0.9303 | confidence exactly 0 in 0.0843 | all: confidence 0.7942, score 0.6454 | passing only: confidence 0.7780, score 0.6237"
   ]
  }
 ]

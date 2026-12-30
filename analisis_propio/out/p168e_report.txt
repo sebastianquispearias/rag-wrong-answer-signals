@@ -1,0 +1,32 @@
+
+== triviaqa2, qwen7b: 3000 records, 3000 distinct question texts, 0 records dropped, texts in more than one fold 0 ==
+  reader set + P(True) minus reader set: +0.0832 [+0.0689, +0.0980] higher  |  first texts +0.0832 [+0.0682, +0.0986] higher
+  reader set + agreement of samples minus reader set: +0.0008 [-0.0017, +0.0033] equivalent  |  first texts +0.0008 [-0.0017, +0.0035] equivalent
+  1. retrieval set + reader set minus reader set: +0.0206 [+0.0097, +0.0310] higher  |  first texts +0.0206 [+0.0100, +0.0310] higher
+  2. retrieval set + reader set + P(True) minus reader set + P(True): -0.0042 [-0.0081, -0.0002] equivalent  |  first texts -0.0042 [-0.0082, -0.0004] equivalent
+  3. reader set + P(True) minus retrieval set + reader set: +0.0625 [+0.0488, +0.0765] higher  |  first texts +0.0625 [+0.0488, +0.0769] higher
+
+== triviaqa2, phi35: 3000 records, 3000 distinct question texts, 0 records dropped, texts in more than one fold 0 ==
+  reader set + P(True) minus reader set: +0.0457 [+0.0337, +0.0572] higher  |  first texts +0.0457 [+0.0340, +0.0575] higher
+  reader set + agreement of samples minus reader set: +0.0068 [+0.0025, +0.0110] difference smaller than the margin  |  first texts +0.0068 [+0.0026, +0.0114] difference smaller than the margin
+  1. retrieval set + reader set minus reader set: +0.0226 [+0.0119, +0.0321] higher  |  first texts +0.0226 [+0.0124, +0.0323] higher
+  2. retrieval set + reader set + P(True) minus reader set + P(True): +0.0053 [-0.0009, +0.0109] no difference detected  |  first texts +0.0053 [-0.0006, +0.0111] no difference detected
+  3. reader set + P(True) minus retrieval set + reader set: +0.0231 [+0.0109, +0.0353] higher  |  first texts +0.0231 [+0.0110, +0.0354] higher
+
+== popqa2, qwen7b: 3000 records, 2912 distinct question texts, 88 records dropped, texts in more than one fold 66 ==
+  reader set + P(True) minus reader set: +0.0775 [+0.0643, +0.0919] higher  |  first texts +0.0771 [+0.0632, +0.0908] higher
+  reader set + agreement of samples minus reader set: +0.0036 [+0.0013, +0.0059] equivalent  |  first texts +0.0038 [+0.0012, +0.0064] equivalent
+  1. retrieval set + reader set minus reader set: +0.0990 [+0.0844, +0.1142] higher  |  first texts +0.0966 [+0.0817, +0.1118] higher
+  2. retrieval set + reader set + P(True) minus reader set + P(True): +0.0437 [+0.0347, +0.0534] higher  |  first texts +0.0422 [+0.0330, +0.0518] higher
+  3. reader set + P(True) minus retrieval set + reader set: -0.0215 [-0.0354, -0.0083] lower  |  first texts -0.0195 [-0.0339, -0.0064] lower
+
+== popqa2, phi35: 3000 records, 2912 distinct question texts, 88 records dropped, texts in more than one fold 62 ==
+  reader set + P(True) minus reader set: +0.0165 [+0.0099, +0.0226] higher  |  first texts +0.0162 [+0.0097, +0.0229] higher
+  reader set + agreement of samples minus reader set: +0.0056 [+0.0021, +0.0093] equivalent  |  first texts +0.0059 [+0.0023, +0.0095] equivalent
+  1. retrieval set + reader set minus reader set: +0.0669 [+0.0542, +0.0791] higher  |  first texts +0.0656 [+0.0535, +0.0768] higher
+  2. retrieval set + reader set + P(True) minus reader set + P(True): +0.0572 [+0.0463, +0.0685] higher  |  first texts +0.0560 [+0.0452, +0.0660] higher
+  3. reader set + P(True) minus retrieval set + reader set: -0.0504 [-0.0627, -0.0386] lower  |  first texts -0.0493 [-0.0606, -0.0375] lower
+
+contrasts whose label changes without the repeated texts: 0
+contrasts on all records compared, by collection and reader, with the stored reports: 20, not found: 0
+GATE PASSED

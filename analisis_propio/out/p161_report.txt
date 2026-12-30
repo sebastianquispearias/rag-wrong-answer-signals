@@ -1,0 +1,18 @@
+MiniLM-L6, 16 conditions of p124 (label exact match, score signals of p98b); time of p131b.  Point values.
+
+passes | time on the delivered passages | ratio to the re-ranking of the 200 candidates
+    10 |    14.68 ms | 0.62
+    30 |    44.65 ms | 1.88
+   150 |   230.66 ms | 9.73
+
+Mean gain in AUROC of the dispersion added to score + mean, by collection (4 conditions each) and number of passes:
+  nq        10: +0.0006 | 30: +0.0075 | 150: +0.0088 | below the margin 0.01 at 150 passes: the number of passes is irrelevant
+  hotpotqa  10: -0.0014 | 30: -0.0009 | 150: +0.0030 | below the margin 0.01 at 150 passes: the number of passes is irrelevant
+  triviaqa  10: -0.0019 | 30: -0.0022 | 150: -0.0027 | below the margin 0.01 at 150 passes: the number of passes is irrelevant
+  popqa     10: +0.0065 | 30: +0.0111 | 150: +0.0139 | smallest number of passes within 0.003 of the gain at 150: 30 (44.65 ms, 1.88 of the re-ranking)
+
+Mean gain in AUROC of the dispersion added to reader confidence + mean, by collection (4 conditions each) and number of passes:
+  nq        10: -0.0003 | 30: -0.0001 | 150: -0.0003 | below the margin 0.01 at 150 passes: the number of passes is irrelevant
+  hotpotqa  10: -0.0001 | 30: -0.0002 | 150: +0.0000 | below the margin 0.01 at 150 passes: the number of passes is irrelevant
+  triviaqa  10: -0.0006 | 30: -0.0008 | 150: -0.0008 | below the margin 0.01 at 150 passes: the number of passes is irrelevant
+  popqa     10: +0.0032 | 30: +0.0053 | 150: +0.0066 | below the margin 0.01 at 150 passes: the number of passes is irrelevant
