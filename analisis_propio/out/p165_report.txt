@@ -1,0 +1,61 @@
+rows: 96; gate (margin 0.01 reproduces the stored reading): 96 of 96: PASSED
+
+claim 1: combined reader signals over the mean log-probability | popqa
+  margin 0.005: higher 8
+  margin 0.010: higher 8
+  margin 0.020: higher 8
+
+claim 1: combined reader signals over the mean log-probability | triviaqa
+  margin 0.005: higher 8
+  margin 0.010: higher 8
+  margin 0.020: equivalent 3, higher 5
+
+claim 2: strong reader set minus strong set before generation | popqa
+  margin 0.005: lower 7, no difference detected 1
+  margin 0.010: lower 7, no difference detected 1
+  margin 0.020: equivalent 1, lower 7
+
+claim 2: strong reader set minus strong set before generation | triviaqa
+  margin 0.005: higher 4, no difference detected 4
+  margin 0.010: higher 4, no difference detected 4
+  margin 0.020: higher 4, no difference detected 4
+
+claim 3: both strong sets minus the strong reader set | popqa
+  margin 0.005: higher 8
+  margin 0.010: higher 8
+  margin 0.020: higher 8
+
+claim 3: both strong sets minus the strong reader set | triviaqa
+  margin 0.005: higher 8
+  margin 0.010: higher 8
+  margin 0.020: difference smaller than the margin 1, higher 7
+
+claim 4: laplace over the strong set before generation | popqa
+  margin 0.005: equivalent 5, no difference detected 3
+  margin 0.010: equivalent 8
+  margin 0.020: equivalent 8
+
+claim 4: laplace over the strong set before generation | triviaqa
+  margin 0.005: equivalent 8
+  margin 0.010: equivalent 8
+  margin 0.020: equivalent 8
+
+claim 4: laplace_unit over the strong set before generation | popqa
+  margin 0.005: difference smaller than the margin 5, higher 2, no difference detected 1
+  margin 0.010: equivalent 8
+  margin 0.020: equivalent 8
+
+claim 4: laplace_unit over the strong set before generation | triviaqa
+  margin 0.005: equivalent 7, no difference detected 1
+  margin 0.010: equivalent 8
+  margin 0.020: equivalent 8
+
+claim 4: public over the strong set before generation | popqa
+  margin 0.005: difference smaller than the margin 1, equivalent 7
+  margin 0.010: equivalent 8
+  margin 0.020: equivalent 8
+
+claim 4: public over the strong set before generation | triviaqa
+  margin 0.005: equivalent 7, no difference detected 1
+  margin 0.010: equivalent 8
+  margin 0.020: equivalent 8

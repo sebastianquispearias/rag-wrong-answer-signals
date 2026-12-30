@@ -1,0 +1,6 @@
+Reader set minus mean log-probability TriviaQA ['+0.0259', '+0.0213', '+0.0104', '+0.0225', '+0.0335', '+0.0275', '+0.0128', '+0.0110']
+Reader set minus mean log-probability PopQA ['+0.0594', '+0.0610', '+0.0402', '+0.0505', '+0.0603', '+0.0573', '+0.0481', '+0.0514']
+Both sets minus reader set TriviaQA ['+0.0393', '+0.0299', '+0.0328', '+0.0367', '+0.0218', '+0.0244', '+0.0234', '+0.0193']
+Both sets minus reader set PopQA ['+0.0853', '+0.0649', '+0.1271', '+0.0997', '+0.0639', '+0.0507', '+0.1080', '+0.0797']
+Dropout dispersion over the strong control TriviaQA ['+0.0004', '+0.0005', '+0.0002', '-0.0009', '+0.0004', '+0.0025', '+0.0018', '+0.0018']
+Dropout dispersion over the strong control PopQA ['+0.0002', '+0.0012', '-0.0001', '+0.0026', '-0.0004', '+0.0004', '+0.0004', '+0.0015']

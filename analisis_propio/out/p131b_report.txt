@@ -1,0 +1,22 @@
+Cost per question on NVIDIA RTX 6000 Ada Generation, 200 questions of TriviaQA; errors none; largest memory held by other processes 0.51 GB
+
+minilm6: deterministic score of the 200 candidates 23.71 ms; of the first passages 1.31 ms; tokenization of the 200 candidates 52.21 ms
+  dropout, 10 passes on the first passages            14.68 ms |   0.62 of the re-ranking of the 200 candidates |  0.092 of one call to Qwen2.5-7B with 5 passages,  0.087 to Phi-3.5
+  dropout, 30 passes on the first passages            44.65 ms |   1.88 of the re-ranking of the 200 candidates |  0.279 of one call to Qwen2.5-7B with 5 passages,  0.265 to Phi-3.5
+  dropout, 150 passes on the first passages          230.66 ms |   9.73 of the re-ranking of the 200 candidates |  1.442 of one call to Qwen2.5-7B with 5 passages,  1.367 to Phi-3.5
+  last-layer Laplace on the first passages             1.41 ms |   0.06 of the re-ranking of the 200 candidates |  0.009 of one call to Qwen2.5-7B with 5 passages,  0.008 to Phi-3.5
+  Laplace: posterior of 385 parameters built once in 0.8 s; standard deviations against the stored ones on 2200 of 2200 passages, largest absolute difference 0.0003 (median stored 0.0216)
+  one question at a time: 200 candidates 23.65 ms; first passages 5.62 ms; Laplace 6.93 ms
+
+bgem3: deterministic score of the 200 candidates 410.40 ms; of the first passages 22.35 ms; tokenization of the 200 candidates 49.90 ms
+  dropout, 10 passes on the first passages           239.90 ms |   0.58 of the re-ranking of the 200 candidates |  1.500 of one call to Qwen2.5-7B with 5 passages,  1.422 to Phi-3.5
+  dropout, 30 passes on the first passages           719.83 ms |   1.75 of the re-ranking of the 200 candidates |  4.501 of one call to Qwen2.5-7B with 5 passages,  4.267 to Phi-3.5
+  dropout, 150 passes on the first passages         3602.68 ms |   8.78 of the re-ranking of the 200 candidates | 22.525 of one call to Qwen2.5-7B with 5 passages, 21.356 to Phi-3.5
+  last-layer Laplace on the first passages            22.12 ms |   0.05 of the re-ranking of the 200 candidates |  0.138 of one call to Qwen2.5-7B with 5 passages,  0.131 to Phi-3.5
+  Laplace: posterior of 1025 parameters built once in 3.9 s; standard deviations against the stored ones on 2200 of 2200 passages, largest absolute difference 0.0002 (median stored 0.1133)
+  one question at a time: 200 candidates 393.97 ms; first passages 20.20 ms; Laplace 22.11 ms
+
+qwen7b, 5 passages: generation 159.94 ms | confidence by a second pass 154.14 ms (0.964 of a generation) | generation that returns the logits 164.62 ms (1.029) | the two confidences on 200 answers: correlation 0.9994, mean absolute difference 0.0014, within 0.01 in 0.965
+qwen7b, 10 passages: generation 306.92 ms | confidence by a second pass 288.02 ms (0.938 of a generation) | generation that returns the logits 304.08 ms (0.991) | the two confidences on 200 answers: correlation 0.9998, mean absolute difference 0.0009, within 0.01 in 0.980
+phi35, 5 passages: generation 168.70 ms | confidence by a second pass 100.79 ms (0.597 of a generation) | generation that returns the logits 169.08 ms (1.002) | the two confidences on 200 answers: correlation 0.9347, mean absolute difference 0.0212, within 0.01 in 0.615
+phi35, 10 passages: generation 281.28 ms | confidence by a second pass 190.98 ms (0.679 of a generation) | generation that returns the logits 274.10 ms (0.974) | the two confidences on 200 answers: correlation 0.9019, mean absolute difference 0.0195, within 0.01 in 0.650

@@ -1,0 +1,39 @@
+p118_holm_bgem3.txt
+  public       sigma over mean                      positive after Holm  1 of 16 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  public       sigma over predicted sigma           positive after Holm  2 of 16 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  public       sigma over reader confidence + mean  positive after Holm  2 of 16 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  laplace      sigma over mean                      positive after Holm  9 of 16 | of those, with a gain of at least 0.01: 8 (nq 0, hotpotqa 4, triviaqa 0, popqa 4)
+  laplace      sigma over predicted sigma           positive after Holm 11 of 16 | of those, with a gain of at least 0.01: 8 (nq 0, hotpotqa 4, triviaqa 0, popqa 4)
+  laplace      sigma over reader confidence + mean  positive after Holm  8 of 16 | of those, with a gain of at least 0.01: 5 (nq 0, hotpotqa 2, triviaqa 0, popqa 3)
+  laplace_unit sigma over mean                      positive after Holm  9 of 16 | of those, with a gain of at least 0.01: 8 (nq 0, hotpotqa 4, triviaqa 0, popqa 4)
+  laplace_unit sigma over predicted sigma           positive after Holm 10 of 16 | of those, with a gain of at least 0.01: 9 (nq 1, hotpotqa 4, triviaqa 0, popqa 4)
+  laplace_unit sigma over reader confidence + mean  positive after Holm  7 of 16 | of those, with a gain of at least 0.01: 4 (nq 0, hotpotqa 0, triviaqa 0, popqa 4)
+p118_holm_minilm6.txt
+  public       sigma over mean                      positive after Holm  4 of 16 | of those, with a gain of at least 0.01: 4 (nq 0, hotpotqa 0, triviaqa 0, popqa 4)
+  public       sigma over predicted sigma           positive after Holm  3 of 16 | of those, with a gain of at least 0.01: 3 (nq 0, hotpotqa 0, triviaqa 0, popqa 3)
+  public       sigma over reader confidence + mean  positive after Holm  2 of 16 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  laplace      sigma over mean                      positive after Holm  3 of 16 | of those, with a gain of at least 0.01: 2 (nq 0, hotpotqa 0, triviaqa 0, popqa 2)
+  laplace      sigma over reader confidence + mean  positive after Holm  3 of 16 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  laplace_unit sigma over mean                      positive after Holm  7 of 16 | of those, with a gain of at least 0.01: 7 (nq 0, hotpotqa 3, triviaqa 0, popqa 4)
+  laplace_unit sigma over predicted sigma           positive after Holm  6 of 16 | of those, with a gain of at least 0.01: 6 (nq 0, hotpotqa 2, triviaqa 0, popqa 4)
+  laplace_unit sigma over reader confidence + mean  positive after Holm  4 of 16 | of those, with a gain of at least 0.01: 3 (nq 0, hotpotqa 0, triviaqa 0, popqa 3)
+p118_holm_minilm6_new_readers.txt
+  public       sigma over mean                      positive after Holm  4 of 24 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  public       sigma over predicted sigma           positive after Holm  2 of 24 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  public       sigma over reader confidence + mean  positive after Holm  4 of 24 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  laplace      sigma over mean                      positive after Holm  6 of 24 | of those, with a gain of at least 0.01: 4 (nq 0, hotpotqa 0, triviaqa 0, popqa 4)
+  laplace      sigma over predicted sigma           positive after Holm  1 of 24 | of those, with a gain of at least 0.01: 1 (nq 0, hotpotqa 0, triviaqa 0, popqa 1)
+  laplace      sigma over reader confidence + mean  positive after Holm  5 of 24 | of those, with a gain of at least 0.01: 0 (nq 0, hotpotqa 0, triviaqa 0, popqa 0)
+  laplace_unit sigma over mean                      positive after Holm 12 of 24 | of those, with a gain of at least 0.01: 12 (nq 0, hotpotqa 6, triviaqa 0, popqa 6)
+  laplace_unit sigma over predicted sigma           positive after Holm 13 of 24 | of those, with a gain of at least 0.01: 13 (nq 1, hotpotqa 6, triviaqa 0, popqa 6)
+  laplace_unit sigma over reader confidence + mean  positive after Holm  6 of 24 | of those, with a gain of at least 0.01: 5 (nq 0, hotpotqa 0, triviaqa 0, popqa 5)
+all the files together
+  public       sigma over mean                      positive after Holm  9 of 56 | with a gain of at least 0.01: 4
+  public       sigma over predicted sigma           positive after Holm  7 of 56 | with a gain of at least 0.01: 3
+  public       sigma over reader confidence + mean  positive after Holm  8 of 56 | with a gain of at least 0.01: 0
+  laplace      sigma over mean                      positive after Holm 18 of 56 | with a gain of at least 0.01: 14
+  laplace      sigma over predicted sigma           positive after Holm 12 of 40 | with a gain of at least 0.01: 9
+  laplace      sigma over reader confidence + mean  positive after Holm 16 of 56 | with a gain of at least 0.01: 5
+  laplace_unit sigma over mean                      positive after Holm 28 of 56 | with a gain of at least 0.01: 27
+  laplace_unit sigma over predicted sigma           positive after Holm 29 of 56 | with a gain of at least 0.01: 28
+  laplace_unit sigma over reader confidence + mean  positive after Holm 17 of 56 | with a gain of at least 0.01: 12

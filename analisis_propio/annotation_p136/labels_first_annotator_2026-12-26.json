@@ -1,0 +1,317 @@
+{
+ "annotator": "",
+ "exported": "2026-12-26T23:15:35.221Z",
+ "labels": {
+  "1": {
+   "correct": "yes",
+   "supported": "yes",
+   "refusal": "no"
+  },
+  "2": {
+   "correct": "yes",
+   "supported": "yes",
+   "refusal": "no"
+  },
+  "3": {
+   "correct": "yes",
+   "supported": "yes",
+   "refusal": "no"
+  },
+  "4": {
+   "supported": "yes",
+   "correct": "yes",
+   "refusal": "no"
+  },
+  "5": {
+   "correct": "yes"
+  },
+  "6": {
+   "correct": "yes"
+  },
+  "7": {
+   "correct": "yes"
+  },
+  "8": {
+   "correct": "yes"
+  },
+  "9": {
+   "correct": "yes"
+  },
+  "10": {
+   "correct": "no"
+  },
+  "11": {
+   "correct": "yes"
+  },
+  "12": {
+   "correct": "yes"
+  },
+  "13": {
+   "correct": "yes"
+  },
+  "14": {
+   "correct": "yes"
+  },
+  "15": {
+   "correct": "yes"
+  },
+  "16": {
+   "correct": "yes"
+  },
+  "17": {
+   "correct": "yes"
+  },
+  "18": {
+   "correct": "yes"
+  },
+  "19": {
+   "correct": "yes"
+  },
+  "20": {
+   "correct": "no"
+  },
+  "21": {
+   "correct": "no"
+  },
+  "22": {
+   "correct": "no"
+  },
+  "23": {
+   "correct": "yes"
+  },
+  "24": {
+   "correct": "no"
+  },
+  "25": {
+   "correct": "yes"
+  },
+  "26": {
+   "correct": "yes"
+  },
+  "27": {
+   "correct": "yes"
+  },
+  "28": {
+   "correct": "yes"
+  },
+  "29": {
+   "correct": "yes"
+  },
+  "30": {
+   "correct": "yes"
+  },
+  "31": {
+   "correct": "no"
+  },
+  "32": {
+   "correct": "no"
+  },
+  "33": {
+   "correct": "no"
+  },
+  "34": {
+   "correct": "yes"
+  },
+  "35": {
+   "correct": "no"
+  },
+  "36": {
+   "correct": "no"
+  },
+  "37": {
+   "correct": "yes"
+  },
+  "38": {
+   "correct": "yes"
+  },
+  "39": {
+   "correct": "yes"
+  },
+  "40": {
+   "correct": "undecided"
+  },
+  "41": {
+   "correct": "yes"
+  },
+  "42": {
+   "correct": "yes"
+  },
+  "43": {
+   "correct": "undecided"
+  },
+  "44": {
+   "correct": "yes"
+  },
+  "45": {
+   "correct": "no"
+  },
+  "46": {
+   "correct": "yes"
+  },
+  "47": {
+   "correct": "yes"
+  },
+  "48": {
+   "correct": "yes"
+  },
+  "49": {
+   "correct": "yes"
+  },
+  "50": {
+   "correct": "yes"
+  },
+  "51": {
+   "correct": "yes"
+  },
+  "52": {
+   "correct": "yes"
+  },
+  "53": {
+   "correct": "yes"
+  },
+  "54": {
+   "correct": "no"
+  },
+  "55": {
+   "correct": "no"
+  },
+  "56": {
+   "correct": "yes"
+  },
+  "57": {
+   "correct": "yes"
+  },
+  "58": {
+   "correct": "yes"
+  },
+  "59": {
+   "correct": "no"
+  },
+  "60": {
+   "correct": "yes"
+  },
+  "61": {
+   "correct": "yes"
+  },
+  "62": {
+   "correct": "yes"
+  },
+  "63": {
+   "correct": "yes"
+  },
+  "64": {
+   "correct": "yes"
+  },
+  "65": {
+   "correct": "no"
+  },
+  "66": {
+   "correct": "yes"
+  },
+  "67": {
+   "correct": "no"
+  },
+  "68": {
+   "correct": "yes"
+  },
+  "69": {
+   "correct": "yes"
+  },
+  "70": {
+   "correct": "yes"
+  },
+  "71": {
+   "correct": "no"
+  },
+  "72": {
+   "correct": "no"
+  },
+  "73": {
+   "correct": "yes"
+  },
+  "74": {
+   "correct": "yes"
+  },
+  "75": {
+   "correct": "yes"
+  },
+  "76": {
+   "correct": "yes"
+  },
+  "77": {
+   "correct": "yes"
+  },
+  "78": {
+   "correct": "yes"
+  },
+  "79": {
+   "correct": "yes"
+  },
+  "80": {
+   "correct": "no"
+  },
+  "81": {
+   "correct": "yes"
+  },
+  "82": {
+   "correct": "yes"
+  },
+  "83": {
+   "correct": "no"
+  },
+  "84": {
+   "correct": "yes"
+  },
+  "85": {
+   "correct": "yes"
+  },
+  "86": {
+   "correct": "yes"
+  },
+  "87": {
+   "correct": "yes"
+  },
+  "88": {
+   "correct": "yes"
+  },
+  "89": {
+   "correct": "yes"
+  },
+  "90": {
+   "correct": "yes"
+  },
+  "91": {
+   "correct": "yes"
+  },
+  "92": {
+   "correct": "no"
+  },
+  "93": {
+   "correct": "yes"
+  },
+  "94": {
+   "correct": "yes"
+  },
+  "95": {
+   "correct": "yes"
+  },
+  "96": {
+   "correct": "yes"
+  },
+  "97": {
+   "correct": "yes"
+  },
+  "98": {
+   "correct": "yes"
+  },
+  "99": {
+   "correct": "yes"
+  },
+  "100": {
+   "correct": "yes"
+  },
+  "101": {
+   "correct": "yes"
+  }
+ }
+}

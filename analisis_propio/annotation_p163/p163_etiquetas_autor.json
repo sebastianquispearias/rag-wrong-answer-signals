@@ -1,0 +1,600 @@
+{
+ "annotator": "",
+ "exported": "2026-12-29T00:03:27.732Z",
+ "labels": {
+  "1": {
+   "correct": "no"
+  },
+  "2": {
+   "correct": "yes"
+  },
+  "3": {
+   "correct": "yes"
+  },
+  "4": {
+   "correct": "yes"
+  },
+  "5": {
+   "correct": "no"
+  },
+  "6": {
+   "correct": "yes"
+  },
+  "7": {
+   "correct": "yes"
+  },
+  "8": {
+   "correct": "yes"
+  },
+  "9": {
+   "correct": "yes"
+  },
+  "10": {
+   "correct": "yes"
+  },
+  "11": {
+   "correct": "yes"
+  },
+  "12": {
+   "correct": "no"
+  },
+  "13": {
+   "correct": "yes"
+  },
+  "14": {
+   "correct": "yes"
+  },
+  "15": {
+   "correct": "yes"
+  },
+  "16": {
+   "correct": "yes"
+  },
+  "17": {
+   "correct": "yes"
+  },
+  "18": {
+   "correct": "no"
+  },
+  "19": {
+   "correct": "yes"
+  },
+  "20": {
+   "correct": "yes"
+  },
+  "21": {
+   "correct": "no"
+  },
+  "22": {
+   "correct": "yes"
+  },
+  "23": {
+   "correct": "yes"
+  },
+  "24": {
+   "correct": "yes"
+  },
+  "25": {
+   "correct": "yes"
+  },
+  "26": {
+   "correct": "yes"
+  },
+  "27": {
+   "correct": "yes"
+  },
+  "28": {
+   "correct": "yes"
+  },
+  "29": {
+   "correct": "yes"
+  },
+  "30": {
+   "correct": "no"
+  },
+  "31": {
+   "correct": "yes"
+  },
+  "32": {
+   "correct": "yes"
+  },
+  "33": {
+   "correct": "no"
+  },
+  "34": {
+   "correct": "yes"
+  },
+  "35": {
+   "correct": "yes"
+  },
+  "36": {
+   "correct": "yes"
+  },
+  "37": {
+   "correct": "yes"
+  },
+  "38": {
+   "correct": "yes"
+  },
+  "39": {
+   "correct": "yes"
+  },
+  "40": {
+   "correct": "yes"
+  },
+  "41": {
+   "correct": "yes"
+  },
+  "42": {
+   "correct": "yes"
+  },
+  "43": {
+   "correct": "yes"
+  },
+  "44": {
+   "correct": "yes"
+  },
+  "45": {
+   "correct": "yes"
+  },
+  "46": {
+   "correct": "yes"
+  },
+  "47": {
+   "correct": "yes"
+  },
+  "48": {
+   "correct": "yes"
+  },
+  "49": {
+   "correct": "yes"
+  },
+  "50": {
+   "correct": "no"
+  },
+  "51": {
+   "correct": "yes"
+  },
+  "52": {
+   "correct": "yes"
+  },
+  "53": {
+   "correct": "yes"
+  },
+  "54": {
+   "correct": "yes"
+  },
+  "55": {
+   "correct": "no"
+  },
+  "56": {
+   "correct": "no"
+  },
+  "57": {
+   "correct": "yes"
+  },
+  "58": {
+   "correct": "yes"
+  },
+  "59": {
+   "correct": "no"
+  },
+  "60": {
+   "correct": "yes"
+  },
+  "61": {
+   "correct": "yes"
+  },
+  "62": {
+   "correct": "yes"
+  },
+  "63": {
+   "correct": "yes"
+  },
+  "64": {
+   "correct": "yes"
+  },
+  "65": {
+   "correct": "yes"
+  },
+  "66": {
+   "correct": "yes"
+  },
+  "67": {
+   "correct": "yes"
+  },
+  "68": {
+   "correct": "yes"
+  },
+  "69": {
+   "correct": "yes"
+  },
+  "70": {
+   "correct": "no"
+  },
+  "71": {
+   "correct": "no"
+  },
+  "72": {
+   "correct": "yes"
+  },
+  "73": {
+   "correct": "yes"
+  },
+  "74": {
+   "correct": "no"
+  },
+  "75": {
+   "correct": "yes"
+  },
+  "76": {
+   "correct": "yes"
+  },
+  "77": {
+   "correct": "yes"
+  },
+  "78": {
+   "correct": "yes"
+  },
+  "79": {
+   "correct": "yes"
+  },
+  "80": {
+   "correct": "yes"
+  },
+  "81": {
+   "correct": "yes"
+  },
+  "82": {
+   "correct": "yes"
+  },
+  "83": {
+   "correct": "yes"
+  },
+  "84": {
+   "correct": "yes"
+  },
+  "85": {
+   "correct": "yes"
+  },
+  "86": {
+   "correct": "no"
+  },
+  "87": {
+   "correct": "yes"
+  },
+  "88": {
+   "correct": "no"
+  },
+  "89": {
+   "correct": "no"
+  },
+  "90": {
+   "correct": "yes"
+  },
+  "91": {
+   "correct": "yes"
+  },
+  "92": {
+   "correct": "no"
+  },
+  "93": {
+   "correct": "yes"
+  },
+  "94": {
+   "correct": "yes"
+  },
+  "95": {
+   "correct": "yes"
+  },
+  "96": {
+   "correct": "yes"
+  },
+  "97": {
+   "correct": "no"
+  },
+  "98": {
+   "correct": "yes"
+  },
+  "99": {
+   "correct": "yes"
+  },
+  "100": {
+   "correct": "yes"
+  },
+  "101": {
+   "correct": "yes"
+  },
+  "102": {
+   "correct": "yes"
+  },
+  "103": {
+   "correct": "yes"
+  },
+  "104": {
+   "correct": "yes"
+  },
+  "105": {
+   "correct": "no"
+  },
+  "106": {
+   "correct": "no"
+  },
+  "107": {
+   "correct": "yes"
+  },
+  "108": {
+   "correct": "yes"
+  },
+  "109": {
+   "correct": "yes"
+  },
+  "110": {
+   "correct": "yes"
+  },
+  "111": {
+   "correct": "yes"
+  },
+  "112": {
+   "correct": "yes"
+  },
+  "113": {
+   "correct": "no"
+  },
+  "114": {
+   "correct": "yes"
+  },
+  "115": {
+   "correct": "yes"
+  },
+  "116": {
+   "correct": "no"
+  },
+  "117": {
+   "correct": "yes"
+  },
+  "118": {
+   "correct": "yes"
+  },
+  "119": {
+   "correct": "yes"
+  },
+  "120": {
+   "correct": "yes"
+  },
+  "121": {
+   "correct": "yes"
+  },
+  "122": {
+   "correct": "no"
+  },
+  "123": {
+   "correct": "no"
+  },
+  "124": {
+   "correct": "yes"
+  },
+  "125": {
+   "correct": "yes"
+  },
+  "126": {
+   "correct": "no"
+  },
+  "127": {
+   "correct": "yes"
+  },
+  "128": {
+   "correct": "yes"
+  },
+  "129": {
+   "correct": "no"
+  },
+  "130": {
+   "correct": "no"
+  },
+  "131": {
+   "correct": "yes"
+  },
+  "132": {
+   "correct": "no"
+  },
+  "133": {
+   "correct": "no"
+  },
+  "134": {
+   "correct": "yes"
+  },
+  "135": {
+   "correct": "yes"
+  },
+  "136": {
+   "correct": "yes"
+  },
+  "137": {
+   "correct": "yes"
+  },
+  "138": {
+   "correct": "yes"
+  },
+  "139": {
+   "correct": "yes"
+  },
+  "140": {
+   "correct": "no"
+  },
+  "141": {
+   "correct": "no"
+  },
+  "142": {
+   "correct": "yes"
+  },
+  "143": {
+   "correct": "yes"
+  },
+  "144": {
+   "correct": "no"
+  },
+  "145": {
+   "correct": "yes"
+  },
+  "146": {
+   "correct": "yes"
+  },
+  "147": {
+   "correct": "yes"
+  },
+  "148": {
+   "correct": "yes"
+  },
+  "149": {
+   "correct": "yes"
+  },
+  "150": {
+   "correct": "yes"
+  },
+  "151": {
+   "correct": "yes"
+  },
+  "152": {
+   "correct": "yes"
+  },
+  "153": {
+   "correct": "yes"
+  },
+  "154": {
+   "correct": "yes"
+  },
+  "155": {
+   "correct": "yes"
+  },
+  "156": {
+   "correct": "yes"
+  },
+  "157": {
+   "correct": "yes"
+  },
+  "158": {
+   "correct": "yes"
+  },
+  "159": {
+   "correct": "yes"
+  },
+  "160": {
+   "correct": "yes"
+  },
+  "161": {
+   "correct": "yes"
+  },
+  "162": {
+   "correct": "yes"
+  },
+  "163": {
+   "correct": "no"
+  },
+  "164": {
+   "correct": "yes"
+  },
+  "165": {
+   "correct": "no"
+  },
+  "166": {
+   "correct": "yes"
+  },
+  "167": {
+   "correct": "yes"
+  },
+  "168": {
+   "correct": "yes"
+  },
+  "169": {
+   "correct": "no"
+  },
+  "170": {
+   "correct": "yes"
+  },
+  "171": {
+   "correct": "yes"
+  },
+  "172": {
+   "correct": "no"
+  },
+  "173": {
+   "correct": "yes"
+  },
+  "174": {
+   "correct": "yes"
+  },
+  "175": {
+   "correct": "yes"
+  },
+  "176": {
+   "correct": "undecided"
+  },
+  "177": {
+   "correct": "yes"
+  },
+  "178": {
+   "correct": "no"
+  },
+  "179": {
+   "correct": "no"
+  },
+  "180": {
+   "correct": "yes"
+  },
+  "181": {
+   "correct": "no"
+  },
+  "182": {
+   "correct": "yes"
+  },
+  "183": {
+   "correct": "yes"
+  },
+  "184": {
+   "correct": "no"
+  },
+  "185": {
+   "correct": "no"
+  },
+  "186": {
+   "correct": "yes"
+  },
+  "187": {
+   "correct": "yes"
+  },
+  "188": {
+   "correct": "yes"
+  },
+  "189": {
+   "correct": "no"
+  },
+  "190": {
+   "correct": "no"
+  },
+  "191": {
+   "correct": "yes"
+  },
+  "192": {
+   "correct": "yes"
+  },
+  "193": {
+   "correct": "yes"
+  },
+  "194": {
+   "correct": "yes"
+  },
+  "195": {
+   "correct": "yes"
+  },
+  "196": {
+   "correct": "no"
+  },
+  "197": {
+   "correct": "yes"
+  },
+  "198": {
+   "correct": "yes"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+== the 300 answers of p136: agreement between judges ==
+  judge_p136.jsonl: 300 answers, correct 0.7733, next token among the four words 1.0000
+  judge_p136_phi4.jsonl: 300 answers, correct 0.7767, next token among the four words 1.0000
+  judge_p136_qwen14.jsonl: 300 answers, correct 0.6967, next token among the four words 1.0000
+  gemma and phi4: agree in 279 of 300 = 0.9300
+  gemma and qwen14: agree in 271 of 300 = 0.9033
+  phi4 and qwen14: agree in 274 of 300 = 0.9133
+
+== the 198 answers of p163 (delivered records): each judge against the annotator ==
+  judge_phi4.jsonl: 198 answers, correct 0.8030, next token among the four words 1.0000
+  judge_qwen14.jsonl: 198 answers, correct 0.7172, next token among the four words 1.0000
+  triviaqa: 100 records used; wrong by the annotator 0.2300
+    gemma   wrong 0.2000; agreement with the annotator 0.9300 (at least 0.90)
+    phi4    wrong 0.1700; agreement with the annotator 0.9200 (at least 0.90)
+    qwen14  wrong 0.2700; agreement with the annotator 0.9200 (at least 0.90)
+    gemma and phi4 agree in 0.9500
+    gemma and qwen14 agree in 0.9100
+    phi4 and qwen14 agree in 0.9000
+  popqa: 99 records used; wrong by the annotator 0.2323
+    gemma   wrong 0.2222; agreement with the annotator 0.9697 (at least 0.90)
+    phi4    wrong 0.2222; agreement with the annotator 0.9899 (at least 0.90)
+    qwen14  wrong 0.2828; agreement with the annotator 0.9495 (at least 0.90)
+    gemma and phi4 agree in 0.9798
+    gemma and qwen14 agree in 0.9394
+    phi4 and qwen14 agree in 0.9394

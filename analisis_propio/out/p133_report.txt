@@ -1,0 +1,28 @@
+14 conditions (re-ranker, reader, depth); gates passed 14; 248 comparisons (condition by test collection by source)
+Sigma over predicted sigma on the test collection: conditions 'higher' with the predicted sigma of p115 -> with the predicted sigma fitted on the source collections (median difference before -> after)
+
+bgem3: 4 conditions
+  public        nq 0 -> 2 of 4 (-0.0415 -> +0.0057) | hotpotqa 0 -> 0 of 4 (+0.0022 -> -0.0028) | triviaqa 0 -> 0 of 4 (-0.0106 -> -0.0059) | popqa 2 -> 0 of 4 (+0.0078 -> -0.0065) | lower after: 2
+  laplace       nq 3 -> 0 of 4 (+0.0185 -> -0.0158) | hotpotqa 4 -> 4 of 4 (+0.0143 -> +0.0174) | triviaqa 0 -> 0 of 4 (+0.0004 -> +0.0003) | popqa 4 -> 4 of 4 (+0.0542 -> +0.0265) | lower after: 2
+  laplace_unit  nq 0 -> 0 of 4 (+0.0079 -> +0.0066) | hotpotqa 4 -> 4 of 4 (+0.0267 -> +0.0199) | triviaqa 0 -> 0 of 4 (-0.0004 -> -0.0008) | popqa 4 -> 4 of 4 (+0.0449 -> +0.0290) | lower after: 0
+minilm6: 10 conditions
+  public        nq 0 -> 0 of 10 (-0.0463 -> -0.0523) | hotpotqa 0 -> 0 of 10 (-0.0042 -> -0.0053) | triviaqa 0 -> 0 of 10 (-0.0097 -> +0.0019) | popqa 8 -> 3 of 10 (+0.0628 -> +0.0067) | lower after: 11
+  evid          nq 0 -> 0 of 10 (+0.0024 -> +0.0015) | hotpotqa 0 -> 0 of 10 (+0.0000 -> +0.0000) | triviaqa 0 -> 0 of 10 (-0.0012 -> -0.0003) | popqa 0 -> 0 of 10 (+0.0025 -> +0.0004) | lower after: 0
+  evid_vacuity  nq 0 -> 0 of 10 (+0.0028 -> +0.0017) | hotpotqa 0 -> 0 of 10 (+0.0002 -> +0.0001) | triviaqa 0 -> 0 of 10 (-0.0013 -> -0.0010) | popqa 0 -> 0 of 10 (+0.0034 -> +0.0000) | lower after: 0
+  laplace       nq 0 -> 0 of 10 (+0.0013 -> -0.0038) | hotpotqa 0 -> 0 of 10 (-0.0017 -> -0.0050) | triviaqa 3 -> 0 of 10 (+0.0068 -> -0.0141) | popqa 0 -> 0 of 10 (-0.0157 -> -0.0129) | lower after: 16
+  laplace_unit  nq 0 -> 0 of 10 (-0.0067 -> -0.0028) | hotpotqa 0 -> 0 of 10 (-0.0036 -> -0.0060) | triviaqa 0 -> 0 of 10 (+0.0020 -> +0.0007) | popqa 6 -> 6 of 10 (+0.0217 -> +0.0142) | lower after: 5
+
+largest changes:
+reranker    reader  k  test  source  old_delta old_reading  new_delta                        new_reading
+ minilm6    qwen7b 10 popqa  public    +0.1259      higher    +0.0057                         equivalent
+ minilm6    qwen7b  5 popqa  public    +0.1116      higher    +0.0090 difference smaller than the margin
+ minilm6  qwen7bmb 10 popqa  public    +0.0791      higher    -0.0032                         equivalent
+   bgem3     phi35 10    nq  public    -0.0475       lower    +0.0147                             higher
+ minilm6  qwen7bmb  5 popqa  public    +0.0643      higher    +0.0044                         equivalent
+   bgem3    qwen7b 10    nq  public    -0.0449       lower    +0.0118                             higher
+   bgem3     phi35 10    nq laplace    +0.0248      higher    -0.0304                              lower
+ minilm6     phi35 10 popqa  public    +0.0743      higher    +0.0217                             higher
+ minilm6 qwen14bmb  5 popqa  public    +0.0579      higher    +0.0144                             higher
+   bgem3    qwen7b 10    nq laplace    +0.0220      higher    -0.0208                              lower
+   bgem3    qwen7b  5 popqa  public    +0.0208      higher    -0.0183                              lower
+ minilm6     phi35  5 popqa  public    +0.0613      higher    +0.0226                             higher

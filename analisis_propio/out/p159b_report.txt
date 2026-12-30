@@ -1,0 +1,166 @@
+LABEL: the judge model says the answer is not correct. Reader Qwen2.5-7B. Evaluated on the 3,000 questions of each collection with the first stage named.
+FITTED ON: the other 3,000 questions of the collection (those of p143, BM25); 126 texts of PopQA are shared by the two sets, none of TriviaQA.
+DPR-multi was trained with the training questions of TriviaQA and not with PopQA: TriviaQA is the favourable case for the dense stage.
+
+== first stage: bm25 (p157, other 3,000 questions) ==
+  reading 1, five reader signals over the mean log-probability: higher in 8 of 8 (mean +0.0309); needs 6 of 8: HOLDS
+  reading 2, signals before generation add to those of the reader, popqa: higher in 4 of 4 (mean +0.1036); needs 3 of 4: HOLDS
+             triviaqa (no prediction): higher in 4 of 4 (mean +0.0280)
+  reading 3, dropout over the signals before generation: higher in 0 of 8 (mean +0.0009); needs at most 1 of 8: HOLDS
+             laplace (no prediction): higher in 0 of 8 (mean +0.0011)
+             laplace_unit (no prediction): higher in 0 of 8 (mean +0.0019)
+  reading 4, reference: confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 1; largest error 0.2467; needs 7 of 8: HOLDS
+  reading 4, reference: score + confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 0; largest error 0.2381; needs 7 of 8: HOLDS
+  reading 4, score filter, then confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 0; largest error 0.2487; needs 7 of 8: HOLDS
+  reading 4, score filter, then score + confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 0; largest error 0.2410; needs 7 of 8: HOLDS
+  reading 6, score filter, then score + confidence, triviaqa: useful in 3 of 4; calls avoided 0.100 to 0.103; correct over the reference 0.945 to 0.955; error 0.155 to 0.188 (no prediction)
+  reading 6, score filter, then score + confidence, popqa: useful in 4 of 4; calls avoided 0.488 to 0.501; correct over the reference 0.936 to 1.020; error 0.213 to 0.241 (no prediction)
+
+== first stage: dense ==
+  reading 1, five reader signals over the mean log-probability: higher in 8 of 8 (mean +0.0263); needs 6 of 8: HOLDS
+  reading 2, signals before generation add to those of the reader, popqa: higher in 4 of 4 (mean +0.0345); needs 3 of 4: HOLDS
+             triviaqa (no prediction): higher in 4 of 4 (mean +0.0316)
+  reading 3, dropout over the signals before generation: higher in 2 of 8 (mean +0.0045); needs at most 1 of 8: DOES NOT HOLD
+             laplace (no prediction): higher in 1 of 8 (mean +0.0037)
+             laplace_unit (no prediction): higher in 3 of 8 (mean +0.0066)
+  reading 4, reference: confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 1; largest error 0.2421; needs 7 of 8: HOLDS
+  reading 4, reference: score + confidence: error at most 0.3 or not significantly above in 4 of 8; delivers nothing in 0; largest error 0.4752; needs 7 of 8: DOES NOT HOLD
+  reading 4, score filter, then confidence: error at most 0.3 or not significantly above in 4 of 8; delivers nothing in 0; largest error 0.4555; needs 7 of 8: DOES NOT HOLD
+  reading 4, score filter, then score + confidence: error at most 0.3 or not significantly above in 4 of 8; delivers nothing in 0; largest error 0.4733; needs 7 of 8: DOES NOT HOLD
+  reading 6, score filter, then score + confidence, triviaqa: useful in 2 of 4; calls avoided 0.000 to 0.136; correct over the reference 0.938 to 1.000; error 0.148 to 0.241 (no prediction)
+  reading 6, score filter, then score + confidence, popqa: useful in 0 of 4; calls avoided 0.000 to 0.073; correct over the reference 0.999 to 1.024; error 0.401 to 0.473 (no prediction)
+
+== first stage: hybrid ==
+  reading 1, five reader signals over the mean log-probability: higher in 7 of 8 (mean +0.0289); needs 6 of 8: HOLDS
+  reading 2, signals before generation add to those of the reader, popqa: higher in 2 of 4 (mean +0.0262); needs 3 of 4: DOES NOT HOLD
+             triviaqa (no prediction): higher in 4 of 4 (mean +0.0305)
+  reading 3, dropout over the signals before generation: higher in 2 of 8 (mean +0.0049); needs at most 1 of 8: DOES NOT HOLD
+             laplace (no prediction): higher in 1 of 8 (mean +0.0047)
+             laplace_unit (no prediction): higher in 4 of 8 (mean +0.0089)
+  reading 4, reference: confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 1; largest error 0.2234; needs 7 of 8: HOLDS
+  reading 4, reference: score + confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 0; largest error 0.2237; needs 7 of 8: HOLDS
+  reading 4, score filter, then confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 2; largest error 0.2234; needs 7 of 8: HOLDS
+  reading 4, score filter, then score + confidence: error at most 0.3 or not significantly above in 8 of 8; delivers nothing in 1; largest error 0.2237; needs 7 of 8: HOLDS
+  reading 6, score filter, then score + confidence, triviaqa: useful in 1 of 4; calls avoided 0.000 to 0.115; correct over the reference 0.933 to 1.000; error 0.141 to 0.224 (no prediction)
+  reading 6, score filter, then score + confidence, popqa: useful in 1 of 4; calls avoided 0.884 to 1.000; correct over the reference 0.000 to 1.044; error 0.053 to 0.143; needs 3 of 4: DOES NOT HOLD
+
+== reading 5, described without a prediction ==
+  dense  triviaqa pool: {"collection": "triviaqa_dense", "index": "wikipedia-dpr-100w", "first_stage": "dense", "questions": "those of the pool of p110, same identifiers", "depth": 200, "queries_kept": 3000, "queries_with_an
+         bgem3    10 passages: wrong by the judge 0.2103; AUROC strong reader set 0.8135, strong set before generation 0.8056
+         bgem3     5 passages: wrong by the judge 0.2143; AUROC strong reader set 0.8129, strong set before generation 0.8149
+         minilm6  10 passages: wrong by the judge 0.2247; AUROC strong reader set 0.8157, strong set before generation 0.7494
+         minilm6   5 passages: wrong by the judge 0.2420; AUROC strong reader set 0.8033, strong set before generation 0.7593
+  dense  popqa    pool: {"collection": "popqa_dense", "index": "wikipedia-dpr-100w", "first_stage": "dense", "questions": "those of the pool of p110, same identifiers", "depth": 200, "queries_kept": 3000, "queries_with_an_an
+         bgem3    10 passages: wrong by the judge 0.4923; AUROC strong reader set 0.7528, strong set before generation 0.7632
+         bgem3     5 passages: wrong by the judge 0.4890; AUROC strong reader set 0.7324, strong set before generation 0.7603
+         minilm6  10 passages: wrong by the judge 0.5010; AUROC strong reader set 0.7769, strong set before generation 0.7130
+         minilm6   5 passages: wrong by the judge 0.5010; AUROC strong reader set 0.7557, strong set before generation 0.7184
+  hybrid triviaqa pool: {"collection": "triviaqa_hybrid", "index": "wikipedia-dpr-100w", "first_stage": "hybrid", "questions": "those of the pool of p110, same identifiers", "depth": 200, "queries_kept": 3000, "queries_with_
+         bgem3    10 passages: wrong by the judge 0.1853; AUROC strong reader set 0.8084, strong set before generation 0.7804
+         bgem3     5 passages: wrong by the judge 0.1897; AUROC strong reader set 0.8040, strong set before generation 0.7878
+         minilm6  10 passages: wrong by the judge 0.2073; AUROC strong reader set 0.7992, strong set before generation 0.7234
+         minilm6   5 passages: wrong by the judge 0.2237; AUROC strong reader set 0.7816, strong set before generation 0.7289
+  hybrid popqa    pool: {"collection": "popqa_hybrid", "index": "wikipedia-dpr-100w", "first_stage": "hybrid", "questions": "those of the pool of p110, same identifiers", "depth": 200, "queries_kept": 3000, "queries_with_an_
+         bgem3    10 passages: wrong by the judge 0.4537; AUROC strong reader set 0.7449, strong set before generation 0.7471
+         bgem3     5 passages: wrong by the judge 0.4620; AUROC strong reader set 0.7299, strong set before generation 0.7425
+         minilm6  10 passages: wrong by the judge 0.4747; AUROC strong reader set 0.7822, strong set before generation 0.6787
+         minilm6   5 passages: wrong by the judge 0.4773; AUROC strong reader set 0.7544, strong set before generation 0.6952
+
+Every condition:
+ stage     data reranker  k                                                           name   with  without   delta      lo      hi                            reading
+ dense    popqa    bgem3 10 claim 1: combined reader signals over the mean log-probability 0.7528   0.7169  0.0359  0.0257  0.0463                             higher
+ dense    popqa    bgem3 10  claim 2: strong reader set minus strong set before generation 0.7528   0.7632 -0.0105 -0.0324  0.0104             no difference detected
+ dense    popqa    bgem3 10          claim 3: both strong sets minus the strong reader set 0.8049   0.7528  0.0521  0.0398  0.0653                             higher
+ dense    popqa    bgem3 10          claim 4: public over the strong set before generation 0.7812   0.7722  0.0090  0.0058  0.0124 difference smaller than the margin
+ dense    popqa    bgem3 10         claim 4: laplace over the strong set before generation 0.7738   0.7630  0.0108  0.0070  0.0147                             higher
+ dense    popqa    bgem3 10    claim 4: laplace_unit over the strong set before generation 0.7799   0.7630  0.0169  0.0122  0.0217                             higher
+ dense    popqa    bgem3  5 claim 1: combined reader signals over the mean log-probability 0.7324   0.7013  0.0311  0.0210  0.0412                             higher
+ dense    popqa    bgem3  5  claim 2: strong reader set minus strong set before generation 0.7324   0.7603 -0.0278 -0.0498 -0.0076                              lower
+ dense    popqa    bgem3  5          claim 3: both strong sets minus the strong reader set 0.7891   0.7324  0.0566  0.0434  0.0709                             higher
+ dense    popqa    bgem3  5          claim 4: public over the strong set before generation 0.7730   0.7692  0.0039  0.0020  0.0057                         equivalent
+ dense    popqa    bgem3  5         claim 4: laplace over the strong set before generation 0.7659   0.7603  0.0056  0.0031  0.0083                         equivalent
+ dense    popqa    bgem3  5    claim 4: laplace_unit over the strong set before generation 0.7771   0.7603  0.0168  0.0129  0.0207                             higher
+ dense triviaqa    bgem3 10 claim 1: combined reader signals over the mean log-probability 0.8135   0.7919  0.0216  0.0155  0.0280                             higher
+ dense triviaqa    bgem3 10  claim 2: strong reader set minus strong set before generation 0.8135   0.8056  0.0079 -0.0132  0.0304             no difference detected
+ dense triviaqa    bgem3 10          claim 3: both strong sets minus the strong reader set 0.8463   0.8135  0.0328  0.0202  0.0452                             higher
+ dense triviaqa    bgem3 10          claim 4: public over the strong set before generation 0.8058   0.8061 -0.0003 -0.0011  0.0004                         equivalent
+ dense triviaqa    bgem3 10         claim 4: laplace over the strong set before generation 0.8053   0.8055 -0.0002 -0.0015  0.0010                         equivalent
+ dense triviaqa    bgem3 10    claim 4: laplace_unit over the strong set before generation 0.8056   0.8055  0.0000 -0.0011  0.0010                         equivalent
+ dense triviaqa    bgem3  5 claim 1: combined reader signals over the mean log-probability 0.8129   0.7977  0.0152  0.0098  0.0205                             higher
+ dense triviaqa    bgem3  5  claim 2: strong reader set minus strong set before generation 0.8129   0.8149 -0.0021 -0.0235  0.0204             no difference detected
+ dense triviaqa    bgem3  5          claim 3: both strong sets minus the strong reader set 0.8549   0.8129  0.0420  0.0300  0.0539                             higher
+ dense triviaqa    bgem3  5          claim 4: public over the strong set before generation 0.8161   0.8158  0.0003 -0.0003  0.0008                         equivalent
+ dense triviaqa    bgem3  5         claim 4: laplace over the strong set before generation 0.8148   0.8148  0.0000 -0.0005  0.0005                         equivalent
+ dense triviaqa    bgem3  5    claim 4: laplace_unit over the strong set before generation 0.8149   0.8148  0.0000 -0.0004  0.0004                         equivalent
+ dense    popqa  minilm6 10 claim 1: combined reader signals over the mean log-probability 0.7769   0.7370  0.0399  0.0291  0.0511                             higher
+ dense    popqa  minilm6 10  claim 2: strong reader set minus strong set before generation 0.7769   0.7130  0.0639  0.0396  0.0864                             higher
+ dense    popqa  minilm6 10          claim 3: both strong sets minus the strong reader set 0.7884   0.7769  0.0115  0.0009  0.0221                             higher
+ dense    popqa  minilm6 10          claim 4: public over the strong set before generation 0.7428   0.7325  0.0103  0.0055  0.0151                             higher
+ dense    popqa  minilm6 10         claim 4: laplace over the strong set before generation 0.7182   0.7128  0.0055  0.0026  0.0084                         equivalent
+ dense    popqa  minilm6 10    claim 4: laplace_unit over the strong set before generation 0.7258   0.7128  0.0131  0.0061  0.0197                             higher
+ dense    popqa  minilm6  5 claim 1: combined reader signals over the mean log-probability 0.7557   0.7204  0.0352  0.0229  0.0466                             higher
+ dense    popqa  minilm6  5  claim 2: strong reader set minus strong set before generation 0.7557   0.7184  0.0373  0.0148  0.0597                             higher
+ dense    popqa  minilm6  5          claim 3: both strong sets minus the strong reader set 0.7732   0.7557  0.0175  0.0056  0.0297                             higher
+ dense    popqa  minilm6  5          claim 4: public over the strong set before generation 0.7449   0.7347  0.0102  0.0069  0.0133                             higher
+ dense    popqa  minilm6  5         claim 4: laplace over the strong set before generation 0.7258   0.7184  0.0075  0.0038  0.0115 difference smaller than the margin
+ dense    popqa  minilm6  5    claim 4: laplace_unit over the strong set before generation 0.7247   0.7184  0.0063  0.0004  0.0123 difference smaller than the margin
+ dense triviaqa  minilm6 10 claim 1: combined reader signals over the mean log-probability 0.8157   0.7975  0.0182  0.0133  0.0232                             higher
+ dense triviaqa  minilm6 10  claim 2: strong reader set minus strong set before generation 0.8157   0.7494  0.0663  0.0418  0.0922                             higher
+ dense triviaqa  minilm6 10          claim 3: both strong sets minus the strong reader set 0.8365   0.8157  0.0209  0.0101  0.0314                             higher
+ dense triviaqa  minilm6 10          claim 4: public over the strong set before generation 0.7480   0.7476  0.0005 -0.0025  0.0035                         equivalent
+ dense triviaqa  minilm6 10         claim 4: laplace over the strong set before generation 0.7506   0.7497  0.0009 -0.0010  0.0028                         equivalent
+ dense triviaqa  minilm6 10    claim 4: laplace_unit over the strong set before generation 0.7496   0.7497 -0.0001 -0.0015  0.0013                         equivalent
+ dense triviaqa  minilm6  5 claim 1: combined reader signals over the mean log-probability 0.8033   0.7896  0.0136  0.0081  0.0190                             higher
+ dense triviaqa  minilm6  5  claim 2: strong reader set minus strong set before generation 0.8033   0.7593  0.0440  0.0207  0.0684                             higher
+ dense triviaqa  minilm6  5          claim 3: both strong sets minus the strong reader set 0.8339   0.8033  0.0306  0.0191  0.0417                             higher
+ dense triviaqa  minilm6  5          claim 4: public over the strong set before generation 0.7602   0.7583  0.0018 -0.0005  0.0043                         equivalent
+ dense triviaqa  minilm6  5         claim 4: laplace over the strong set before generation 0.7589   0.7593 -0.0005 -0.0008 -0.0001                         equivalent
+ dense triviaqa  minilm6  5    claim 4: laplace_unit over the strong set before generation 0.7591   0.7593 -0.0003 -0.0020  0.0015                         equivalent
+hybrid    popqa    bgem3 10 claim 1: combined reader signals over the mean log-probability 0.7449   0.7027  0.0422  0.0310  0.0534                             higher
+hybrid    popqa    bgem3 10  claim 2: strong reader set minus strong set before generation 0.7449   0.7471 -0.0023 -0.0244  0.0191             no difference detected
+hybrid    popqa    bgem3 10          claim 3: both strong sets minus the strong reader set 0.7908   0.7449  0.0459  0.0339  0.0578                             higher
+hybrid    popqa    bgem3 10          claim 4: public over the strong set before generation 0.7643   0.7584  0.0059  0.0021  0.0097                         equivalent
+hybrid    popqa    bgem3 10         claim 4: laplace over the strong set before generation 0.7625   0.7468  0.0157  0.0110  0.0209                             higher
+hybrid    popqa    bgem3 10    claim 4: laplace_unit over the strong set before generation 0.7702   0.7468  0.0234  0.0175  0.0296                             higher
+hybrid    popqa    bgem3  5 claim 1: combined reader signals over the mean log-probability 0.7299   0.6939  0.0360  0.0261  0.0458                             higher
+hybrid    popqa    bgem3  5  claim 2: strong reader set minus strong set before generation 0.7299   0.7425 -0.0126 -0.0343  0.0089             no difference detected
+hybrid    popqa    bgem3  5          claim 3: both strong sets minus the strong reader set 0.7817   0.7299  0.0518  0.0395  0.0643                             higher
+hybrid    popqa    bgem3  5          claim 4: public over the strong set before generation 0.7578   0.7548  0.0030  0.0007  0.0053                         equivalent
+hybrid    popqa    bgem3  5         claim 4: laplace over the strong set before generation 0.7513   0.7425  0.0088  0.0056  0.0122 difference smaller than the margin
+hybrid    popqa    bgem3  5    claim 4: laplace_unit over the strong set before generation 0.7612   0.7425  0.0187  0.0135  0.0241                             higher
+hybrid triviaqa    bgem3 10 claim 1: combined reader signals over the mean log-probability 0.8084   0.7832  0.0252  0.0187  0.0317                             higher
+hybrid triviaqa    bgem3 10  claim 2: strong reader set minus strong set before generation 0.8084   0.7804  0.0279  0.0032  0.0515                             higher
+hybrid triviaqa    bgem3 10          claim 3: both strong sets minus the strong reader set 0.8387   0.8084  0.0304  0.0184  0.0426                             higher
+hybrid triviaqa    bgem3 10          claim 4: public over the strong set before generation 0.7792   0.7800 -0.0007 -0.0017  0.0002                         equivalent
+hybrid triviaqa    bgem3 10         claim 4: laplace over the strong set before generation 0.7795   0.7803 -0.0008 -0.0025  0.0007                         equivalent
+hybrid triviaqa    bgem3 10    claim 4: laplace_unit over the strong set before generation 0.7796   0.7803 -0.0007 -0.0020  0.0007                         equivalent
+hybrid triviaqa    bgem3  5 claim 1: combined reader signals over the mean log-probability 0.8040   0.7871  0.0169  0.0113  0.0223                             higher
+hybrid triviaqa    bgem3  5  claim 2: strong reader set minus strong set before generation 0.8040   0.7878  0.0162 -0.0083  0.0394             no difference detected
+hybrid triviaqa    bgem3  5          claim 3: both strong sets minus the strong reader set 0.8392   0.8040  0.0352  0.0234  0.0471                             higher
+hybrid triviaqa    bgem3  5          claim 4: public over the strong set before generation 0.7879   0.7874  0.0005 -0.0002  0.0012                         equivalent
+hybrid triviaqa    bgem3  5         claim 4: laplace over the strong set before generation 0.7877   0.7879 -0.0002 -0.0008  0.0004                         equivalent
+hybrid triviaqa    bgem3  5    claim 4: laplace_unit over the strong set before generation 0.7877   0.7879 -0.0002 -0.0008  0.0003                         equivalent
+hybrid    popqa  minilm6 10 claim 1: combined reader signals over the mean log-probability 0.7822   0.7379  0.0443  0.0334  0.0551                             higher
+hybrid    popqa  minilm6 10  claim 2: strong reader set minus strong set before generation 0.7822   0.6787  0.1036  0.0811  0.1266                             higher
+hybrid    popqa  minilm6 10          claim 3: both strong sets minus the strong reader set 0.7821   0.7822 -0.0001 -0.0106  0.0105             no difference detected
+hybrid    popqa  minilm6 10          claim 4: public over the strong set before generation 0.7278   0.7121  0.0158  0.0110  0.0206                             higher
+hybrid    popqa  minilm6 10         claim 4: laplace over the strong set before generation 0.6812   0.6786  0.0026 -0.0005  0.0055                         equivalent
+hybrid    popqa  minilm6 10    claim 4: laplace_unit over the strong set before generation 0.6942   0.6786  0.0156  0.0086  0.0227                             higher
+hybrid    popqa  minilm6  5 claim 1: combined reader signals over the mean log-probability 0.7544   0.7134  0.0410  0.0295  0.0524                             higher
+hybrid    popqa  minilm6  5  claim 2: strong reader set minus strong set before generation 0.7544   0.6952  0.0592  0.0363  0.0820                             higher
+hybrid    popqa  minilm6  5          claim 3: both strong sets minus the strong reader set 0.7616   0.7544  0.0071 -0.0050  0.0192             no difference detected
+hybrid    popqa  minilm6  5          claim 4: public over the strong set before generation 0.7354   0.7226  0.0128  0.0095  0.0162                             higher
+hybrid    popqa  minilm6  5         claim 4: laplace over the strong set before generation 0.7037   0.6952  0.0084  0.0046  0.0121 difference smaller than the margin
+hybrid    popqa  minilm6  5    claim 4: laplace_unit over the strong set before generation 0.7084   0.6952  0.0132  0.0070  0.0194                             higher
+hybrid triviaqa  minilm6 10 claim 1: combined reader signals over the mean log-probability 0.7992   0.7822  0.0170  0.0119  0.0219                             higher
+hybrid triviaqa  minilm6 10  claim 2: strong reader set minus strong set before generation 0.7992   0.7234  0.0758  0.0483  0.1026                             higher
+hybrid triviaqa  minilm6 10          claim 3: both strong sets minus the strong reader set 0.8217   0.7992  0.0224  0.0124  0.0329                             higher
+hybrid triviaqa  minilm6 10          claim 4: public over the strong set before generation 0.7210   0.7201  0.0008 -0.0032  0.0047                         equivalent
+hybrid triviaqa  minilm6 10         claim 4: laplace over the strong set before generation 0.7266   0.7236  0.0030  0.0010  0.0051                         equivalent
+hybrid triviaqa  minilm6 10    claim 4: laplace_unit over the strong set before generation 0.7241   0.7236  0.0006 -0.0011  0.0022                         equivalent
+hybrid triviaqa  minilm6  5 claim 1: combined reader signals over the mean log-probability 0.7816   0.7732  0.0084  0.0030  0.0140 difference smaller than the margin
+hybrid triviaqa  minilm6  5  claim 2: strong reader set minus strong set before generation 0.7816   0.7289  0.0527  0.0266  0.0768                             higher
+hybrid triviaqa  minilm6  5          claim 3: both strong sets minus the strong reader set 0.8155   0.7816  0.0339  0.0236  0.0448                             higher
+hybrid triviaqa  minilm6  5          claim 4: public over the strong set before generation 0.7288   0.7277  0.0012 -0.0019  0.0041                         equivalent
+hybrid triviaqa  minilm6  5         claim 4: laplace over the strong set before generation 0.7287   0.7290 -0.0002 -0.0006  0.0001                         equivalent
+hybrid triviaqa  minilm6  5    claim 4: laplace_unit over the strong set before generation 0.7294   0.7290  0.0004 -0.0018  0.0025                         equivalent

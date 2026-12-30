@@ -1,0 +1,254 @@
+LABEL: the judge model says the answer is not correct.  The tables below are those of p139, p140 and p135 with that label.
+
+################ p139 ################
+56 conditions; largest difference between the mean log-probability read here and the confidence stored in p114: 0
+GATE PASSED
+
+AUROC for detecting wrong answers.  Per collection: conditions 'higher' / 'lower' after Holm at 0.05 inside the family, of the conditions, and mean difference.
+
+bgem3, first two readers
+  lowest log-probability of a token minus mean log-probability nq 0/0 of 4 (-0.0031) | hotpotqa 0/0 of 4 (+0.0038) | triviaqa 0/0 of 4 (-0.0022) | popqa 1/0 of 4 (+0.0081)
+  probability of the first token minus mean log-probability nq 0/1 of 4 (-0.0139) | hotpotqa 0/1 of 4 (-0.0018) | triviaqa 0/0 of 4 (+0.0052) | popqa 4/0 of 4 (+0.0254)
+  entropy of the first token minus mean log-probability    nq 0/0 of 4 (-0.0064) | hotpotqa 2/0 of 4 (+0.0074) | triviaqa 3/0 of 4 (+0.0141) | popqa 4/0 of 4 (+0.0356)
+  margin of the first token minus mean log-probability     nq 0/1 of 4 (-0.0180) | hotpotqa 0/2 of 4 (-0.0077) | triviaqa 0/0 of 4 (+0.0008) | popqa 4/0 of 4 (+0.0194)
+  number of tokens minus mean log-probability              nq 0/4 of 4 (-0.1702) | hotpotqa 0/4 of 4 (-0.1731) | triviaqa 0/4 of 4 (-0.2417) | popqa 0/4 of 4 (-0.1592)
+  five probability signals over mean log-probability       nq 2/0 of 4 (+0.0119) | hotpotqa 4/0 of 4 (+0.0309) | triviaqa 4/0 of 4 (+0.0290) | popqa 4/0 of 4 (+0.0597)
+  mean log-probability over length                         nq 4/0 of 4 (+0.1977) | hotpotqa 4/0 of 4 (+0.1711) | triviaqa 4/0 of 4 (+0.2272) | popqa 4/0 of 4 (+0.1741)
+  five + length over mean log-probability + length         nq 2/0 of 4 (+0.0123) | hotpotqa 4/0 of 4 (+0.0271) | triviaqa 4/0 of 4 (+0.0289) | popqa 4/0 of 4 (+0.0514)
+
+minilm6, first two readers
+  lowest log-probability of a token minus mean log-probability nq 0/0 of 4 (-0.0024) | hotpotqa 0/0 of 4 (+0.0018) | triviaqa 0/0 of 4 (-0.0015) | popqa 0/0 of 4 (+0.0082)
+  probability of the first token minus mean log-probability nq 0/1 of 4 (-0.0145) | hotpotqa 0/0 of 4 (-0.0023) | triviaqa 0/0 of 4 (-0.0002) | popqa 4/0 of 4 (+0.0221)
+  entropy of the first token minus mean log-probability    nq 0/0 of 4 (-0.0048) | hotpotqa 2/0 of 4 (+0.0076) | triviaqa 0/0 of 4 (+0.0082) | popqa 4/0 of 4 (+0.0328)
+  margin of the first token minus mean log-probability     nq 0/2 of 4 (-0.0193) | hotpotqa 0/2 of 4 (-0.0082) | triviaqa 0/0 of 4 (-0.0046) | popqa 4/0 of 4 (+0.0152)
+  number of tokens minus mean log-probability              nq 0/4 of 4 (-0.1707) | hotpotqa 0/4 of 4 (-0.1923) | triviaqa 0/4 of 4 (-0.2483) | popqa 0/4 of 4 (-0.1800)
+  five probability signals over mean log-probability       nq 3/0 of 4 (+0.0173) | hotpotqa 4/0 of 4 (+0.0282) | triviaqa 4/0 of 4 (+0.0246) | popqa 4/0 of 4 (+0.0530)
+  mean log-probability over length                         nq 4/0 of 4 (+0.1855) | hotpotqa 4/0 of 4 (+0.1683) | triviaqa 4/0 of 4 (+0.2174) | popqa 4/0 of 4 (+0.1964)
+  five + length over mean log-probability + length         nq 3/0 of 4 (+0.0182) | hotpotqa 4/0 of 4 (+0.0249) | triviaqa 4/0 of 4 (+0.0241) | popqa 4/0 of 4 (+0.0441)
+
+minilm6, later reader configurations
+  lowest log-probability of a token minus mean log-probability nq 0/0 of 6 (+0.0055) | hotpotqa 4/0 of 6 (+0.0110) | triviaqa 3/0 of 6 (+0.0120) | popqa 6/0 of 6 (+0.0178)
+  probability of the first token minus mean log-probability nq 0/0 of 6 (+0.0005) | hotpotqa 2/2 of 6 (-0.0002) | triviaqa 0/2 of 6 (-0.0073) | popqa 5/0 of 6 (+0.0157)
+  entropy of the first token minus mean log-probability    nq 2/0 of 6 (+0.0131) | hotpotqa 3/1 of 6 (+0.0118) | triviaqa 2/1 of 6 (+0.0060) | popqa 5/0 of 6 (+0.0306)
+  margin of the first token minus mean log-probability     nq 0/0 of 6 (-0.0051) | hotpotqa 0/2 of 6 (-0.0076) | triviaqa 0/2 of 6 (-0.0138) | popqa 2/0 of 6 (+0.0068)
+  number of tokens minus mean log-probability              nq 0/4 of 6 (-0.0822) | hotpotqa 0/6 of 6 (-0.1200) | triviaqa 0/6 of 6 (-0.1260) | popqa 0/6 of 6 (-0.0699)
+  five probability signals over mean log-probability       nq 3/0 of 6 (+0.0298) | hotpotqa 6/0 of 6 (+0.0354) | triviaqa 6/0 of 6 (+0.0351) | popqa 6/0 of 6 (+0.0622)
+  mean log-probability over length                         nq 6/0 of 6 (+0.0970) | hotpotqa 6/0 of 6 (+0.1352) | triviaqa 6/0 of 6 (+0.1421) | popqa 6/0 of 6 (+0.1055)
+  five + length over mean log-probability + length         nq 3/0 of 6 (+0.0190) | hotpotqa 6/0 of 6 (+0.0218) | triviaqa 6/0 of 6 (+0.0211) | popqa 6/0 of 6 (+0.0351)
+
+Token check (every token of the answer is the most probable one) and the comparison of confidence with the score predictor on the answers that pass it:
+  conditions with a share below 0.9: 2; sign of 'confidence minus score predictor' differs between all the answers and the checked ones in 1 conditions
+  minilm6  qwen14bmb  popqa     k5   share that passes 0.8893 | confidence exactly 0 in 0.0737 | all: confidence 0.7236, score 0.7213 | passing only: confidence 0.6818, score 0.7073
+  minilm6  qwen14bmb  popqa     k10  share that passes 0.8917 | confidence exactly 0 in 0.0693 | all: confidence 0.7268, score 0.7285 | passing only: confidence 0.7043, score 0.7236
+  minilm6  qwen14bmb  hotpotqa  k5   share that passes 0.9010 | confidence exactly 0 in 0.0705 | all: confidence 0.7453, score 0.5433 | passing only: confidence 0.7036, score 0.5360
+  minilm6  qwen14bmb  nq        k5   share that passes 0.9099 | confidence exactly 0 in 0.0831 | all: confidence 0.6840, score 0.6450 | passing only: confidence 0.6633, score 0.6461
+  minilm6  qwen14bmb  hotpotqa  k10  share that passes 0.9122 | confidence exactly 0 in 0.0673 | all: confidence 0.7372, score 0.4802 | passing only: confidence 0.7046, score 0.4716
+  minilm6  qwen14bmb  triviaqa  k5   share that passes 0.9217 | confidence exactly 0 in 0.0853 | all: confidence 0.7866, score 0.7218 | passing only: confidence 0.7566, score 0.6860
+  minilm6  qwen14bmb  nq        k10  share that passes 0.9217 | confidence exactly 0 in 0.0756 | all: confidence 0.7058, score 0.6254 | passing only: confidence 0.7066, score 0.6394
+  minilm6  qwen14bmb  triviaqa  k10  share that passes 0.9303 | confidence exactly 0 in 0.0843 | all: confidence 0.7776, score 0.7224 | passing only: confidence 0.7635, score 0.6917
+
+################ p140 ################
+A. Detection of wrong answers, 56 conditions.  Mean AUROC by collection:
+                   auroc before  auroc before strong  auroc after  auroc after strong  auroc both  auroc both strong
+reranker data                                                                                                       
+bgem3    hotpotqa        0.6038               0.6907       0.7012              0.7317      0.7134             0.7701
+         nq              0.6469               0.6297       0.7131              0.7220      0.7247             0.7183
+         popqa           0.7722               0.8555       0.7293              0.7910      0.7937             0.8820
+         triviaqa        0.7800               0.7968       0.7757              0.8037      0.8179             0.8438
+minilm6  hotpotqa        0.5551               0.6444       0.7303              0.7627      0.7338             0.7813
+         nq              0.6187               0.6059       0.6983              0.7209      0.7104             0.7198
+         popqa           0.7189               0.8415       0.7453              0.8090      0.7842             0.8878
+         triviaqa        0.7075               0.7391       0.7818              0.8121      0.8023             0.8358
+
+Per collection: conditions 'higher' / 'lower' after Holm at 0.05 inside the family, of the conditions, and mean difference.
+
+bgem3, first two readers
+  after minus before (p98b)            nq 3/0 of 4 (+0.0661) | hotpotqa 4/0 of 4 (+0.0974) | triviaqa 0/0 of 4 (-0.0043) | popqa 0/3 of 4 (-0.0429)
+  after strong minus before strong     nq 4/0 of 4 (+0.0923) | hotpotqa 4/0 of 4 (+0.0410) | triviaqa 0/0 of 4 (+0.0069) | popqa 0/4 of 4 (-0.0645)
+  before strong minus after (p98b)     nq 0/4 of 4 (-0.0833) | hotpotqa 0/0 of 4 (-0.0105) | triviaqa 2/0 of 4 (+0.0211) | popqa 4/0 of 4 (+0.1262)
+  both strong minus after strong       nq 0/0 of 4 (-0.0038) | hotpotqa 4/0 of 4 (+0.0384) | triviaqa 4/0 of 4 (+0.0401) | popqa 4/0 of 4 (+0.0909)
+  both strong minus both (p98b)        nq 0/0 of 4 (-0.0064) | hotpotqa 4/0 of 4 (+0.0567) | triviaqa 4/0 of 4 (+0.0259) | popqa 4/0 of 4 (+0.0883)
+
+minilm6, first two readers
+  after minus before (p98b)            nq 4/0 of 4 (+0.1026) | hotpotqa 4/0 of 4 (+0.1619) | triviaqa 4/0 of 4 (+0.0854) | popqa 3/0 of 4 (+0.0394)
+  after strong minus before strong     nq 4/0 of 4 (+0.1255) | hotpotqa 4/0 of 4 (+0.1023) | triviaqa 4/0 of 4 (+0.0793) | popqa 0/3 of 4 (-0.0330)
+  before strong minus after (p98b)     nq 0/4 of 4 (-0.1105) | hotpotqa 0/4 of 4 (-0.0743) | triviaqa 0/4 of 4 (-0.0553) | popqa 4/0 of 4 (+0.0890)
+  both strong minus after strong       nq 0/0 of 4 (-0.0019) | hotpotqa 4/0 of 4 (+0.0207) | triviaqa 4/0 of 4 (+0.0205) | popqa 4/0 of 4 (+0.0766)
+  both strong minus both (p98b)        nq 0/0 of 4 (+0.0057) | hotpotqa 4/0 of 4 (+0.0464) | triviaqa 4/0 of 4 (+0.0276) | popqa 4/0 of 4 (+0.0998)
+
+minilm6, later reader configurations
+  after minus before (p98b)            nq 5/0 of 6 (+0.0643) | hotpotqa 6/0 of 6 (+0.1841) | triviaqa 6/0 of 6 (+0.0670) | popqa 2/0 of 6 (+0.0178)
+  after strong minus before strong     nq 6/0 of 6 (+0.1080) | hotpotqa 6/0 of 6 (+0.1290) | triviaqa 6/0 of 6 (+0.0688) | popqa 2/4 of 6 (-0.0321)
+  before strong minus after (p98b)     nq 0/5 of 6 (-0.0804) | hotpotqa 0/6 of 6 (-0.0936) | triviaqa 0/2 of 6 (-0.0344) | popqa 6/0 of 6 (+0.1010)
+  both strong minus after strong       nq 0/0 of 6 (-0.0005) | hotpotqa 4/0 of 6 (+0.0171) | triviaqa 4/0 of 6 (+0.0259) | popqa 6/0 of 6 (+0.0803)
+  both strong minus both (p98b)        nq 1/0 of 6 (+0.0119) | hotpotqa 6/0 of 6 (+0.0482) | triviaqa 6/0 of 6 (+0.0374) | popqa 6/0 of 6 (+0.1062)
+
+B. Certified decision with the strong signals (protocol of p134):
+
+56 conditions.  useful = against the reference 'score + confidence' of the same rule: calls avoided >= 0.10, correct >= 0.93 of it, delivers in at least half of the splits.
+
+== certified rule, target 0.30, labels all the calibration group: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.697 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.695 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  score filter, then confidence            calls avoided median 0.064 | correct median 0.669 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00 | useful 5 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 32 | useful by collection: nq 0, hotpotqa 1, triviaqa 0, popqa 4
+  score filter, then score + confidence    calls avoided median 0.062 | correct median 0.668 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00 | useful 23 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 31 | useful by collection: nq 0, hotpotqa 9, triviaqa 0, popqa 14
+  random filter, then confidence           calls avoided median 0.065 | correct median 0.647 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  random filter, then score + confidence   calls avoided median 0.063 | correct median 0.650 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+
+== certified rule, target 0.30, labels 100: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 33 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.446 | empty splits median 0.15 | pooled error above the target in 0 | splits above the target median 0.00
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.397 | empty splits median 0.26 | pooled error above the target in 0 | splits above the target median 0.00
+  score filter, then confidence            calls avoided median 0.073 | correct median 0.284 | empty splits median 0.35 | pooled error above the target in 0 | splits above the target median 0.00 | useful 1 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 50 | useful by collection: nq 0, hotpotqa 0, triviaqa 1, popqa 0
+  score filter, then score + confidence    calls avoided median 0.065 | correct median 0.200 | empty splits median 0.58 | pooled error above the target in 0 | splits above the target median 0.00 | useful 0 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 45 | useful by collection: nq 0, hotpotqa 0, triviaqa 0, popqa 0
+  random filter, then confidence           calls avoided median 0.072 | correct median 0.204 | empty splits median 0.55 | pooled error above the target in 0 | splits above the target median 0.00
+  random filter, then score + confidence   calls avoided median 0.065 | correct median 0.112 | empty splits median 0.75 | pooled error above the target in 0 | splits above the target median 0.00
+
+== certified rule, target 0.30, labels 300: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.648 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.646 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  score filter, then confidence            calls avoided median 0.107 | correct median 0.603 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00 | useful 3 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 45 | useful by collection: nq 0, hotpotqa 0, triviaqa 3, popqa 0
+  score filter, then score + confidence    calls avoided median 0.099 | correct median 0.589 | empty splits median 0.01 | pooled error above the target in 0 | splits above the target median 0.00 | useful 3 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 45 | useful by collection: nq 0, hotpotqa 0, triviaqa 3, popqa 0
+  random filter, then confidence           calls avoided median 0.108 | correct median 0.581 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  random filter, then score + confidence   calls avoided median 0.100 | correct median 0.560 | empty splits median 0.04 | pooled error above the target in 0 | splits above the target median 0.00
+
+== certified rule, target 0.30, labels 1000: 14 conditions; reference 'score + confidence' delivers in at least half of the splits in 14 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.507 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.539 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  score filter, then confidence            calls avoided median 0.157 | correct median 0.483 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00 | useful 0 of 14; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 12 | useful by collection: nq 0, hotpotqa 0, triviaqa 0, popqa 0
+  score filter, then score + confidence    calls avoided median 0.118 | correct median 0.501 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00 | useful 5 of 14; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 11 | useful by collection: nq 0, hotpotqa 5, triviaqa 0, popqa 0
+  random filter, then confidence           calls avoided median 0.157 | correct median 0.380 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+  random filter, then score + confidence   calls avoided median 0.118 | correct median 0.451 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00
+
+== certified rule, target 0.20, labels all the calibration group: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.488 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.01
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.437 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.01
+  score filter, then confidence            calls avoided median 0.173 | correct median 0.434 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00 | useful 17 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 51 | useful by collection: nq 1, hotpotqa 3, triviaqa 10, popqa 3
+  score filter, then score + confidence    calls avoided median 0.166 | correct median 0.397 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00 | useful 11 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 55 | useful by collection: nq 0, hotpotqa 0, triviaqa 11, popqa 0
+  random filter, then confidence           calls avoided median 0.174 | correct median 0.401 | empty splits median 0.03 | pooled error above the target in 0 | splits above the target median 0.00
+  random filter, then score + confidence   calls avoided median 0.166 | correct median 0.301 | empty splits median 0.07 | pooled error above the target in 0 | splits above the target median 0.00
+
+== certified rule, target 0.20, labels 100: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 11 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.101 | empty splits median 0.76 | pooled error above the target in 0 | splits above the target median 0.00
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.047 | empty splits median 0.89 | pooled error above the target in 0 | splits above the target median 0.00
+  score filter, then confidence            calls avoided median 0.006 | correct median 0.031 | empty splits median 0.93 | pooled error above the target in 0 | splits above the target median 0.00 | useful 0 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 23 | useful by collection: nq 0, hotpotqa 0, triviaqa 0, popqa 0
+  score filter, then score + confidence    calls avoided median 0.007 | correct median 0.009 | empty splits median 0.97 | pooled error above the target in 0 | splits above the target median 0.00 | useful 0 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 22 | useful by collection: nq 0, hotpotqa 0, triviaqa 0, popqa 0
+  random filter, then confidence           calls avoided median 0.006 | correct median 0.013 | empty splits median 0.97 | pooled error above the target in 0 | splits above the target median 0.00
+  random filter, then score + confidence   calls avoided median 0.007 | correct median 0.002 | empty splits median 0.99 | pooled error above the target in 0 | splits above the target median 0.00
+
+== certified rule, target 0.20, labels 300: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 36 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.376 | empty splits median 0.10 | pooled error above the target in 0 | splits above the target median 0.00
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.246 | empty splits median 0.32 | pooled error above the target in 0 | splits above the target median 0.00
+  score filter, then confidence            calls avoided median 0.124 | correct median 0.288 | empty splits median 0.20 | pooled error above the target in 0 | splits above the target median 0.00 | useful 5 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 48 | useful by collection: nq 4, hotpotqa 0, triviaqa 1, popqa 0
+  score filter, then score + confidence    calls avoided median 0.109 | correct median 0.129 | empty splits median 0.59 | pooled error above the target in 0 | splits above the target median 0.00 | useful 7 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 45 | useful by collection: nq 0, hotpotqa 0, triviaqa 7, popqa 0
+  random filter, then confidence           calls avoided median 0.124 | correct median 0.211 | empty splits median 0.40 | pooled error above the target in 0 | splits above the target median 0.00
+  random filter, then score + confidence   calls avoided median 0.109 | correct median 0.067 | empty splits median 0.81 | pooled error above the target in 0 | splits above the target median 0.00
+
+== certified rule, target 0.20, labels 1000: 14 conditions; reference 'score + confidence' delivers in at least half of the splits in 14 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.179 | empty splits median 0.15 | pooled error above the target in 0 | splits above the target median 0.01
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.248 | empty splits median 0.07 | pooled error above the target in 0 | splits above the target median 0.00
+  score filter, then confidence            calls avoided median 0.188 | correct median 0.206 | empty splits median 0.10 | pooled error above the target in 0 | splits above the target median 0.00 | useful 2 of 14; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 13 | useful by collection: nq 0, hotpotqa 2, triviaqa 0, popqa 0
+  score filter, then score + confidence    calls avoided median 0.160 | correct median 0.167 | empty splits median 0.23 | pooled error above the target in 0 | splits above the target median 0.00 | useful 0 of 14; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 13 | useful by collection: nq 0, hotpotqa 0, triviaqa 0, popqa 0
+  random filter, then confidence           calls avoided median 0.188 | correct median 0.052 | empty splits median 0.65 | pooled error above the target in 0 | splits above the target median 0.00
+  random filter, then score + confidence   calls avoided median 0.160 | correct median 0.056 | empty splits median 0.65 | pooled error above the target in 0 | splits above the target median 0.00
+
+== observed rule, target 0.30, labels all the calibration group: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.708 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.08
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.708 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.10
+  score filter, then confidence            calls avoided median 0.051 | correct median 0.700 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.07 | useful 19 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 29 | useful by collection: nq 0, hotpotqa 5, triviaqa 0, popqa 14
+  score filter, then score + confidence    calls avoided median 0.052 | correct median 0.698 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.10 | useful 18 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 30 | useful by collection: nq 0, hotpotqa 4, triviaqa 0, popqa 14
+  random filter, then confidence           calls avoided median 0.053 | correct median 0.690 | empty splits median 0.00 | pooled error above the target in 2 | splits above the target median 0.08
+  random filter, then score + confidence   calls avoided median 0.054 | correct median 0.688 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.10
+
+== observed rule, target 0.30, labels 100: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.699 | empty splits median 0.00 | pooled error above the target in 17 | splits above the target median 0.12
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.698 | empty splits median 0.00 | pooled error above the target in 4 | splits above the target median 0.11
+  score filter, then confidence            calls avoided median 0.059 | correct median 0.683 | empty splits median 0.00 | pooled error above the target in 15 | splits above the target median 0.09 | useful 21 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 34 | useful by collection: nq 0, hotpotqa 7, triviaqa 0, popqa 14
+  score filter, then score + confidence    calls avoided median 0.060 | correct median 0.682 | empty splits median 0.00 | pooled error above the target in 5 | splits above the target median 0.11 | useful 19 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 33 | useful by collection: nq 0, hotpotqa 5, triviaqa 0, popqa 14
+  random filter, then confidence           calls avoided median 0.060 | correct median 0.666 | empty splits median 0.00 | pooled error above the target in 20 | splits above the target median 0.11
+  random filter, then score + confidence   calls avoided median 0.060 | correct median 0.666 | empty splits median 0.00 | pooled error above the target in 7 | splits above the target median 0.12
+
+== observed rule, target 0.30, labels 300: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.706 | empty splits median 0.00 | pooled error above the target in 2 | splits above the target median 0.15
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.706 | empty splits median 0.00 | pooled error above the target in 1 | splits above the target median 0.14
+  score filter, then confidence            calls avoided median 0.057 | correct median 0.692 | empty splits median 0.00 | pooled error above the target in 8 | splits above the target median 0.15 | useful 20 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 33 | useful by collection: nq 0, hotpotqa 6, triviaqa 0, popqa 14
+  score filter, then score + confidence    calls avoided median 0.057 | correct median 0.690 | empty splits median 0.00 | pooled error above the target in 3 | splits above the target median 0.14 | useful 18 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 33 | useful by collection: nq 0, hotpotqa 4, triviaqa 0, popqa 14
+  random filter, then confidence           calls avoided median 0.058 | correct median 0.677 | empty splits median 0.00 | pooled error above the target in 12 | splits above the target median 0.14
+  random filter, then score + confidence   calls avoided median 0.058 | correct median 0.674 | empty splits median 0.00 | pooled error above the target in 3 | splits above the target median 0.15
+
+== observed rule, target 0.30, labels 1000: 14 conditions; reference 'score + confidence' delivers in at least half of the splits in 14 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.590 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.33
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.603 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.33
+  score filter, then confidence            calls avoided median 0.096 | correct median 0.576 | empty splits median 0.00 | pooled error above the target in 2 | splits above the target median 0.39 | useful 6 of 14; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 10 | useful by collection: nq 0, hotpotqa 6, triviaqa 0, popqa 0
+  score filter, then score + confidence    calls avoided median 0.083 | correct median 0.587 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.39 | useful 4 of 14; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 10 | useful by collection: nq 0, hotpotqa 4, triviaqa 0, popqa 0
+  random filter, then confidence           calls avoided median 0.096 | correct median 0.538 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.35
+  random filter, then score + confidence   calls avoided median 0.083 | correct median 0.559 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.34
+
+== observed rule, target 0.20, labels all the calibration group: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.616 | empty splits median 0.00 | pooled error above the target in 1 | splits above the target median 0.34
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.612 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.31
+  score filter, then confidence            calls avoided median 0.105 | correct median 0.607 | empty splits median 0.00 | pooled error above the target in 21 | splits above the target median 0.44 | useful 26 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 44 | useful by collection: nq 0, hotpotqa 8, triviaqa 4, popqa 14
+  score filter, then score + confidence    calls avoided median 0.099 | correct median 0.602 | empty splits median 0.00 | pooled error above the target in 6 | splits above the target median 0.39 | useful 27 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 43 | useful by collection: nq 0, hotpotqa 11, triviaqa 2, popqa 14
+  random filter, then confidence           calls avoided median 0.106 | correct median 0.586 | empty splits median 0.00 | pooled error above the target in 10 | splits above the target median 0.37
+  random filter, then score + confidence   calls avoided median 0.100 | correct median 0.579 | empty splits median 0.00 | pooled error above the target in 1 | splits above the target median 0.34
+
+== observed rule, target 0.20, labels 100: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.620 | empty splits median 0.00 | pooled error above the target in 30 | splits above the target median 0.46
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.613 | empty splits median 0.00 | pooled error above the target in 27 | splits above the target median 0.40
+  score filter, then confidence            calls avoided median 0.115 | correct median 0.609 | empty splits median 0.00 | pooled error above the target in 32 | splits above the target median 0.54 | useful 30 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 46 | useful by collection: nq 0, hotpotqa 12, triviaqa 4, popqa 14
+  score filter, then score + confidence    calls avoided median 0.108 | correct median 0.600 | empty splits median 0.00 | pooled error above the target in 32 | splits above the target median 0.49 | useful 30 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 48 | useful by collection: nq 0, hotpotqa 12, triviaqa 4, popqa 14
+  random filter, then confidence           calls avoided median 0.117 | correct median 0.578 | empty splits median 0.00 | pooled error above the target in 30 | splits above the target median 0.50
+  random filter, then score + confidence   calls avoided median 0.110 | correct median 0.570 | empty splits median 0.00 | pooled error above the target in 32 | splits above the target median 0.44
+
+== observed rule, target 0.20, labels 300: 56 conditions; reference 'score + confidence' delivers in at least half of the splits in 56 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.617 | empty splits median 0.00 | pooled error above the target in 18 | splits above the target median 0.37
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.614 | empty splits median 0.00 | pooled error above the target in 10 | splits above the target median 0.35
+  score filter, then confidence            calls avoided median 0.112 | correct median 0.608 | empty splits median 0.00 | pooled error above the target in 30 | splits above the target median 0.49 | useful 31 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 45 | useful by collection: nq 0, hotpotqa 12, triviaqa 5, popqa 14
+  score filter, then score + confidence    calls avoided median 0.105 | correct median 0.603 | empty splits median 0.00 | pooled error above the target in 26 | splits above the target median 0.43 | useful 29 of 56; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 45 | useful by collection: nq 0, hotpotqa 12, triviaqa 3, popqa 14
+  random filter, then confidence           calls avoided median 0.114 | correct median 0.586 | empty splits median 0.00 | pooled error above the target in 27 | splits above the target median 0.44
+  random filter, then score + confidence   calls avoided median 0.105 | correct median 0.580 | empty splits median 0.00 | pooled error above the target in 19 | splits above the target median 0.41
+
+== observed rule, target 0.20, labels 1000: 14 conditions; reference 'score + confidence' delivers in at least half of the splits in 14 ==
+  reference: confidence                    calls avoided median 0.000 | correct median 0.388 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.36
+  reference: score + confidence            calls avoided median 0.000 | correct median 0.428 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.39
+  score filter, then confidence            calls avoided median 0.207 | correct median 0.405 | empty splits median 0.00 | pooled error above the target in 11 | splits above the target median 0.54 | useful 10 of 14; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 12 | useful by collection: nq 0, hotpotqa 10, triviaqa 0, popqa 0
+  score filter, then score + confidence    calls avoided median 0.156 | correct median 0.421 | empty splits median 0.00 | pooled error above the target in 9 | splits above the target median 0.48 | useful 11 of 14; delivers with 10 % avoided where the reference does not 0; more than 0.02 above its random filter 12 | useful by collection: nq 0, hotpotqa 11, triviaqa 0, popqa 0
+  random filter, then confidence           calls avoided median 0.206 | correct median 0.298 | empty splits median 0.00 | pooled error above the target in 2 | splits above the target median 0.42
+  random filter, then score + confidence   calls avoided median 0.156 | correct median 0.367 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.42
+
+################ p135, dispersion over the stronger control ################
+bgem3, first two readers
+  public        sigma over the stronger control, logistic            nq 0 of 4 (mean -0.0007) | hotpotqa 0 of 4 (mean +0.0002) | triviaqa 0 of 4 (mean -0.0002) | popqa 0 of 4 (mean +0.0027)
+  public        sigma over the stronger control, boosted trees       nq 0 of 4 (mean +0.0009) | hotpotqa 0 of 4 (mean +0.0020) | triviaqa 0 of 4 (mean -0.0003) | popqa 0 of 4 (mean +0.0025)
+  public        sigma over the stronger control, logistic, transfer  nq 0 of 4 (mean +0.0057) | hotpotqa 0 of 4 (mean -0.0052) | triviaqa 0 of 4 (mean -0.0079) | popqa 1 of 4 (mean +0.0069)
+  laplace       sigma over the stronger control, logistic            nq 0 of 4 (mean -0.0043) | hotpotqa 0 of 4 (mean +0.0004) | triviaqa 0 of 4 (mean -0.0006) | popqa 0 of 4 (mean +0.0050)
+  laplace       sigma over the stronger control, boosted trees       nq 0 of 4 (mean +0.0006) | hotpotqa 0 of 4 (mean +0.0007) | triviaqa 0 of 4 (mean +0.0001) | popqa 0 of 4 (mean +0.0059)
+  laplace       sigma over the stronger control, logistic, transfer  nq 0 of 4 (mean -0.0058) | hotpotqa 3 of 4 (mean +0.0125) | triviaqa 0 of 4 (mean +0.0037) | popqa 0 of 4 (mean +0.0012)
+  laplace_unit  stronger control over score + mean + statistics      nq 0 of 4 (mean -0.0195) | hotpotqa 4 of 4 (mean +0.0165) | triviaqa 4 of 4 (mean +0.0159) | popqa 4 of 4 (mean +0.0800)
+  laplace_unit  sigma over the stronger control, logistic            nq 0 of 4 (mean -0.0049) | hotpotqa 0 of 4 (mean +0.0007) | triviaqa 0 of 4 (mean -0.0006) | popqa 0 of 4 (mean +0.0066)
+  laplace_unit  sigma over the stronger control, boosted trees       nq 1 of 4 (mean +0.0032) | hotpotqa 0 of 4 (mean +0.0020) | triviaqa 0 of 4 (mean -0.0002) | popqa 0 of 4 (mean +0.0045)
+  laplace_unit  sigma over the stronger control, logistic, transfer  nq 0 of 4 (mean +0.0030) | hotpotqa 4 of 4 (mean +0.0179) | triviaqa 0 of 4 (mean +0.0013) | popqa 0 of 4 (mean +0.0053)
+
+minilm6, first two readers
+  public        sigma over the stronger control, logistic            nq 0 of 4 (mean -0.0003) | hotpotqa 0 of 4 (mean -0.0006) | triviaqa 0 of 4 (mean +0.0009) | popqa 0 of 4 (mean +0.0050)
+  public        sigma over the stronger control, boosted trees       nq 0 of 4 (mean +0.0054) | hotpotqa 0 of 4 (mean +0.0000) | triviaqa 0 of 4 (mean -0.0011) | popqa 0 of 4 (mean +0.0028)
+  public        sigma over the stronger control, logistic, transfer  nq 0 of 4 (mean -0.0017) | hotpotqa 0 of 4 (mean +0.0013) | triviaqa 0 of 4 (mean +0.0034) | popqa 3 of 4 (mean +0.0113)
+  laplace       sigma over the stronger control, logistic            nq 0 of 4 (mean -0.0011) | hotpotqa 0 of 4 (mean +0.0021) | triviaqa 0 of 4 (mean +0.0012) | popqa 0 of 4 (mean +0.0017)
+  laplace       sigma over the stronger control, boosted trees       nq 0 of 4 (mean -0.0061) | hotpotqa 0 of 4 (mean -0.0012) | triviaqa 0 of 4 (mean +0.0013) | popqa 0 of 4 (mean +0.0002)
+  laplace       sigma over the stronger control, logistic, transfer  nq 0 of 4 (mean +0.0037) | hotpotqa 0 of 4 (mean -0.0043) | triviaqa 0 of 4 (mean +0.0007) | popqa 0 of 4 (mean -0.0102)
+  laplace_unit  stronger control over score + mean + statistics      nq 0 of 4 (mean -0.0172) | hotpotqa 4 of 4 (mean +0.0360) | triviaqa 3 of 4 (mean +0.0222) | popqa 4 of 4 (mean +0.1173)
+  laplace_unit  sigma over the stronger control, logistic            nq 0 of 4 (mean -0.0024) | hotpotqa 1 of 4 (mean +0.0092) | triviaqa 0 of 4 (mean +0.0012) | popqa 0 of 4 (mean +0.0046)
+  laplace_unit  sigma over the stronger control, boosted trees       nq 0 of 4 (mean -0.0031) | hotpotqa 0 of 4 (mean +0.0033) | triviaqa 0 of 4 (mean +0.0038) | popqa 0 of 4 (mean +0.0039)
+  laplace_unit  sigma over the stronger control, logistic, transfer  nq 0 of 4 (mean -0.0001) | hotpotqa 0 of 4 (mean -0.0077) | triviaqa 0 of 4 (mean +0.0001) | popqa 0 of 4 (mean -0.0097)
+
+minilm6, later reader configurations
+  public        sigma over the stronger control, logistic            nq 0 of 6 (mean -0.0027) | hotpotqa 0 of 6 (mean -0.0006) | triviaqa 0 of 6 (mean +0.0005) | popqa 0 of 6 (mean +0.0031)
+  public        sigma over the stronger control, boosted trees       nq 0 of 6 (mean +0.0039) | hotpotqa 0 of 6 (mean +0.0015) | triviaqa 0 of 6 (mean +0.0008) | popqa 0 of 6 (mean +0.0027)
+  public        sigma over the stronger control, logistic, transfer  nq 0 of 6 (mean -0.0015) | hotpotqa 0 of 6 (mean +0.0016) | triviaqa 0 of 6 (mean +0.0025) | popqa 4 of 6 (mean +0.0104)
+  laplace       sigma over the stronger control, logistic            nq 0 of 6 (mean -0.0017) | hotpotqa 0 of 6 (mean +0.0010) | triviaqa 0 of 6 (mean +0.0018) | popqa 0 of 6 (mean +0.0027)
+  laplace       sigma over the stronger control, boosted trees       nq 0 of 6 (mean +0.0011) | hotpotqa 0 of 6 (mean +0.0009) | triviaqa 0 of 6 (mean +0.0038) | popqa 0 of 6 (mean +0.0012)
+  laplace       sigma over the stronger control, logistic, transfer  nq 0 of 6 (mean +0.0017) | hotpotqa 0 of 6 (mean -0.0037) | triviaqa 0 of 6 (mean +0.0010) | popqa 0 of 6 (mean -0.0057)
+  laplace_unit  stronger control over score + mean + statistics      nq 0 of 6 (mean -0.0202) | hotpotqa 6 of 6 (mean +0.0369) | triviaqa 6 of 6 (mean +0.0250) | popqa 6 of 6 (mean +0.1086)
+  laplace_unit  sigma over the stronger control, logistic            nq 0 of 6 (mean -0.0023) | hotpotqa 3 of 6 (mean +0.0101) | triviaqa 0 of 6 (mean +0.0008) | popqa 0 of 6 (mean +0.0046)
+  laplace_unit  sigma over the stronger control, boosted trees       nq 0 of 6 (mean +0.0020) | hotpotqa 0 of 6 (mean +0.0066) | triviaqa 1 of 6 (mean +0.0049) | popqa 0 of 6 (mean +0.0032)
+  laplace_unit  sigma over the stronger control, logistic, transfer  nq 0 of 6 (mean -0.0009) | hotpotqa 0 of 6 (mean -0.0054) | triviaqa 0 of 6 (mean +0.0001) | popqa 0 of 6 (mean -0.0130)
+

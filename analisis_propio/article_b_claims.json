@@ -1,0 +1,535 @@
+[
+ {
+  "id": "S1",
+  "part": "1 dispersion with controls",
+  "status": "supported",
+  "statement": "On six collections (TREC-COVID, TREC News, Robust04, DBpedia-Entity, MIRACL-English, SciDocs) with BERT-L2 and the preference mappings of Cohen et al., the published ERCE of the score with dispersion is higher than that of the deterministic score (median +0.0904); after one temperature the median difference is +0.0021 and five of six show no difference.",
+  "file": "out/p111_report.txt",
+  "script": "p111_calibration_before_and_after_temperature.py",
+  "quotes": [
+   "published: median ERCE deterministic 0.1773, sigma 0.2743, predicted sigma 0.2745; sigma - deterministic median +0.0904",
+   "temperature: median ERCE deterministic 0.0293, sigma 0.0257, predicted sigma 0.0250; sigma - deterministic median +0.0021, from -0.0131 to +0.0220; no difference detected 5, higher 1"
+  ]
+ },
+ {
+  "id": "S2",
+  "part": "1 dispersion with controls",
+  "status": "supported",
+  "statement": "Without the 24 rows of the evidential head (143 rows): the bound of 100 on the temperature affected 11 rows, all through the dispersion; removing it changes the reading of dispersion against deterministic in 3 rows.",
+  "file": "out/p171_report.txt",
+  "script": "p171_calibration_counts_143.py",
+  "quotes": [
+   "  rows with a median temperature at the first bound: 11, through the dispersion 11, through the deterministic score 0",
+   "  rows whose reading of dispersion against deterministic changes with the wider bound: 3"
+  ]
+ },
+ {
+  "id": "S3",
+  "part": "1 dispersion with controls",
+  "status": "supported, point values",
+  "statement": "One temperature is not always a sufficient control: on the 143 rows the isotonic regression lowers the held-out ERCE by 0.005 or more in 14 (deterministic) and 37 (dispersion) rows; Platt scaling in 0 and 13.",
+  "file": "out/p171_report.txt",
+  "script": "p171_calibration_counts_143.py",
+  "quotes": [
+   "  isotonic lowers the ERCE of the temperature by 0.005 or more: deterministic 14, dispersion 37",
+   "  platt lowers the ERCE of the temperature by 0.005 or more: deterministic 0, dispersion 13"
+  ]
+ },
+ {
+  "id": "S3b",
+  "part": "1 dispersion with controls",
+  "status": "supported",
+  "statement": "On the 143 rows, with intervals from resamples of queries, under the isotonic regression the dispersion is labelled lower (better) than the deterministic score in 0 rows, equivalent in 36, higher in 6, smaller than the margin in 5 and no difference is detected in 96; against the dispersion predicted from the mean it is equivalent in 96 and no difference is detected in 47. Brier score lower in 61 of 143 and logarithmic loss in 62, concentrated in whole-network dropout of BERT-L4 (23 of 23 and 20 of 23).",
+  "file": "out/p171_report.txt",
+  "script": "p171_calibration_counts_143.py",
+  "quotes": [
+   "  isotonic, dispersion minus deterministic: equivalent 36, higher 6, difference smaller than the margin 5, no difference detected 96; median +0.0006",
+   "  isotonic, dispersion minus predicted dispersion: equivalent 96, no difference detected 47; median +0.0002",
+   "  temperature, dispersion minus deterministic: equivalent 6, higher 18, lower 5, difference smaller than the margin 1, no difference detected 113; median +0.0028",
+   "  Brier score 61 of 143, median difference +0.00060; logarithmic loss 62 of 143, median difference +0.00172; ERCE 56 of 143, median difference +0.00063"
+  ]
+ },
+ {
+  "id": "S4",
+  "part": "1 dispersion with controls",
+  "status": "supported",
+  "statement": "After Holm and with the margin 0.01, the dropout dispersion adds to the mean in 4 of 56 conditions, to the predicted dispersion in 3 and to reader confidence plus mean in 0.",
+  "file": "out/p118b_holm_with_margin.txt",
+  "script": "p118b_holm_with_margin.py",
+  "quotes": [
+   "public sigma over mean positive after Holm 9 of 56 | with a gain of at least 0.01: 4",
+   "public sigma over predicted sigma positive after Holm 7 of 56 | with a gain of at least 0.01: 3",
+   "public sigma over reader confidence + mean positive after Holm 8 of 56 | with a gain of at least 0.01: 0"
+  ]
+ },
+ {
+  "id": "S5",
+  "part": "1 dispersion with controls",
+  "status": "supported",
+  "statement": "Under transfer, with the predicted dispersion fitted on the source collections only, the dropout dispersion of MiniLM-L6 is 'higher' on PopQA in 3 of 10 conditions (8 of 10 before the correction).",
+  "file": "out/p133_report.txt",
+  "script": "p133_transfer_source_fitted_sigma_hat.py",
+  "quotes": [
+   "popqa 8 -> 3 of 10 (+0.0628 -> +0.0067)"
+  ]
+ },
+ {
+  "id": "S6",
+  "part": "1 dispersion with controls",
+  "status": "supported, label of the judge",
+  "statement": "Over the stronger cheap control (sorted scores, BM25, lengths), no dispersion is 'higher' inside the collection for the dropout source in any group of conditions.",
+  "file": "out/p147_report.txt",
+  "script": "p147_judge_label.py",
+  "quotes": [
+   "public sigma over the stronger control, logistic nq 0 of 4 (mean -0.0007) | hotpotqa 0 of 4 (mean +0.0002) | triviaqa 0 of 4 (mean -0.0002) | popqa 0 of 4 (mean +0.0027)",
+   "public sigma over the stronger control, logistic nq 0 of 6 (mean -0.0027) | hotpotqa 0 of 6 (mean -0.0006) | triviaqa 0 of 6 (mean +0.0005) | popqa 0 of 6 (mean +0.0031)"
+  ]
+ },
+ {
+  "id": "S7",
+  "part": "1 dispersion with controls",
+  "status": "supported, label exact match",
+  "statement": "The unit-weight Laplace dispersion and the full Mahalanobis distance are redundant as predictors in this evaluation: each adds nothing over the control that already holds the other. This is predictive redundancy on these data, not a proof that the two are the same quantity (their regularization and centring differ).",
+  "file": "out/p151_report.txt",
+  "script": "p151_full_mahalanobis.py",
+  "quotes": [
+   "unit Laplace dispersion over B2 + full Mahalanobis distance nq 0 of 4 (mean -0.0001) | hotpotqa 0 of 4 (mean +0.0000) | triviaqa 0 of 4 (mean +0.0000) | popqa 0 of 4 (mean +0.0001)",
+   "full Mahalanobis distance over B2 + unit Laplace dispersion nq 0 of 6 (mean -0.0010) | hotpotqa 0 of 6 (mean +0.0001) | triviaqa 0 of 6 (mean -0.0006) | popqa 0 of 6 (mean -0.0002)"
+  ]
+ },
+ {
+  "id": "S8",
+  "part": "1 dispersion with controls",
+  "status": "confirmed on new questions, both labels",
+  "statement": "On 3,000 new questions per collection the dropout dispersion adds nothing: higher in 0 of 8 conditions in TriviaQA and in PopQA, with exact match and with the judge.",
+  "file": "out/p157_report.txt",
+  "script": "p157_confirmation_with_the_judge.py",
+  "quotes": [
+   "claim 4, dropout, triviaqa: higher in 0 of 8 (mean +0.0009); needs at most 1 of 8: CONFIRMED",
+   "claim 4, dropout, popqa: higher in 0 of 8 (mean +0.0007); needs at most 1 of 8: CONFIRMED"
+  ]
+ },
+ {
+  "id": "S8b",
+  "part": "1 dispersion with controls",
+  "status": "confirmed on new questions, both labels",
+  "statement": "The same with exact match.",
+  "file": "out/p143_report.txt",
+  "script": "p143_confirmation.py",
+  "quotes": [
+   "claim 4, dropout, triviaqa: higher in 0 of 8 (mean +0.0011); needs at most 1 of 8: CONFIRMED",
+   "claim 4, dropout, popqa: higher in 0 of 8 (mean +0.0004); needs at most 1 of 8: CONFIRMED"
+  ]
+ },
+ {
+  "id": "S9",
+  "part": "1 dispersion with controls",
+  "status": "NOT CONFIRMED, withdrawn",
+  "statement": "The Laplace dispersion of bge-reranker-v2-m3 does not add on PopQA on new questions: higher in 0 of 4 (judge) and 1 of 4 (exact match), 3 of 4 needed.",
+  "file": "out/p157_report.txt",
+  "script": "p157_confirmation_with_the_judge.py",
+  "quotes": [
+   "claim 4, laplace, bgem3, popqa: higher in 0 of 4 (mean +0.0023); needs 3 of 4: NOT CONFIRMED",
+   "claim 4, laplace_unit, bgem3, popqa: higher in 0 of 4 (mean +0.0045); needs 3 of 4: NOT CONFIRMED"
+  ]
+ },
+ {
+  "id": "C1",
+  "part": "cost",
+  "status": "supported, measured",
+  "statement": "Dropout with 150 passes on the delivered passages costs 9.73 times the re-ranking of the 200 candidates with MiniLM-L6 (1.44 calls to Qwen2.5-7B) and 8.78 times with bge (22.5 calls); the last-layer Laplace costs 0.06 and 0.05 of the re-ranking.",
+  "file": "out/p131b_report.txt",
+  "script": "p131b_cost.py",
+  "quotes": [
+   "dropout, 150 passes on the first passages 230.66 ms | 9.73 of the re-ranking of the 200 candidates | 1.442 of one call to Qwen2.5-7B with 5 passages",
+   "dropout, 150 passes on the first passages 3602.68 ms | 8.78 of the re-ranking of the 200 candidates | 22.525 of one call to Qwen2.5-7B with 5 passages",
+   "last-layer Laplace on the first passages 1.41 ms | 0.06 of the re-ranking of the 200 candidates"
+  ]
+ },
+ {
+  "id": "C2",
+  "part": "cost",
+  "status": "supported, measured",
+  "statement": "The reader confidence read from the logits of the generation itself costs 1.03 and 0.99 of a generation with Qwen2.5-7B (a second pass costs 0.96 and 0.94 more).",
+  "file": "out/p131b_report.txt",
+  "script": "p131b_cost.py",
+  "quotes": [
+   "qwen7b, 5 passages: generation 159.94 ms | confidence by a second pass 154.14 ms (0.964 of a generation) | generation that returns the logits 164.62 ms (1.029)",
+   "qwen7b, 10 passages: generation 306.92 ms | confidence by a second pass 288.02 ms (0.938 of a generation) | generation that returns the logits 304.08 ms (0.991)"
+  ]
+ },
+ {
+  "id": "C3",
+  "part": "2 which signal detects errors",
+  "status": "supported",
+  "statement": "In PopQA (MiniLM-L6, 5 passages, judge) the five reader signals read from the logits of the generation detect wrong answers as well as those of the second pass: for Phi-3.5 the combined AUROC is 0.8146 against 0.8141 (difference +0.0005, interval from -0.0009 to +0.0021) and 0.8138 with the tokens that decode to text; for Qwen2.5-7B 0.7681 against 0.7681. The regenerated answer is the stored one in 3,000 of 3,000 for both readers (lines NATIVE_DONE of the server logs).",
+  "file": "out/p164b_report.txt",
+  "script": "p164b_native_against_second_pass.py",
+  "gate": "{py} p164b_native_against_second_pass.py gate",
+  "quotes": [
+   "five signals combined                generation 0.8146  second pass 0.8141  difference +0.0005 [-0.0009, +0.0021]",
+   "five signals combined                generation 0.8138  second pass 0.8141  difference -0.0003 [-0.0009, +0.0003]",
+   "five signals combined                generation 0.7681  second pass 0.7681  difference -0.0000 [-0.0004, +0.0004]",
+   "mean log-probability                 generation 0.7279  second pass 0.7530  difference -0.0251 [-0.0335, -0.0170]"
+  ]
+ },
+ {
+  "id": "L1",
+  "part": "label",
+  "status": "supported",
+  "statement": "Against 98 answers annotated by the author, the judge agrees in 0.975 [0.936, 0.998] (kappa 0.944), F1>=0.5 in 0.873 and exact match in 0.773.",
+  "file": "out/p146_validation.txt",
+  "script": "p146_validation.py",
+  "quotes": [
+   "exact match 0.436 0.773 [0.689, 0.846] 0.563 [0.414, 0.699]",
+   "F1>=0.5 0.570 0.873 [0.795, 0.943] 0.733 [0.550, 0.882]",
+   "judge 0.642 0.975 [0.936, 0.998] 0.944 [0.854, 0.994]",
+   "criterion of the note (agreement of at least 0.90 and above that of F1): MET, the judge becomes the main label"
+  ]
+ },
+ {
+  "id": "L2",
+  "part": "label",
+  "status": "supported",
+  "statement": "Of 74 answers accepted by the judge the annotator rejects 1 (0.0135; exact upper bound at 95 % 0.0625). This is a count on the annotated sample; it is not a bound on the error among the answers that a delivery policy selects, and it does not turn the guarantee with the judge into a guarantee with a human label.",
+  "file": "out/p156_label_error.txt",
+  "script": "p156_label_error_in_the_bound.py",
+  "quotes": [
+   "answers used 98; accepted by the judge 74; of them rejected by the annotator 1: share 0.0135, exact upper bound at 95 % 0.0625"
+  ]
+ },
+ {
+  "id": "D1",
+  "part": "2 which signal detects wrong answers",
+  "status": "confirmed on new questions, both labels",
+  "statement": "The combined signals of the reader (five probability signals and the number of tokens of the answer) detect wrong answers better than its mean log-probability: higher in 8 of 8 conditions in TriviaQA (+0.0206) and PopQA (+0.0535) on new questions with the judge. The number of tokens is part of the combination; the five probabilities alone were not the object of the confirmation.",
+  "file": "out/p157_report.txt",
+  "script": "p157_confirmation_with_the_judge.py",
+  "quotes": [
+   "claim 1, triviaqa: higher in 8 of 8 (mean +0.0206); needs 6 of 8: CONFIRMED",
+   "claim 1, popqa: higher in 8 of 8 (mean +0.0535); needs 6 of 8: CONFIRMED"
+  ]
+ },
+ {
+  "id": "D2",
+  "part": "2 which signal detects wrong answers",
+  "status": "NOT CONFIRMED with the judge (confirmed with exact match)",
+  "statement": "The reader side is better than the side before generation in TriviaQA: 4 of 8 with the judge (6 needed), 8 of 8 with exact match. In PopQA the side before generation is better.",
+  "file": "out/p157_report.txt",
+  "script": "p157_confirmation_with_the_judge.py",
+  "quotes": [
+   "claim 2, triviaqa: higher in 4 of 8 (mean +0.0388); needs 6 of 8: NOT CONFIRMED",
+   "popqa (no prediction): higher in 0 of 8 (mean -0.0525)"
+  ]
+ },
+ {
+  "id": "D3",
+  "part": "2 which signal detects wrong answers",
+  "status": "confirmed on new questions, both labels",
+  "statement": "In PopQA the signals before generation add to those of the reader: higher in 8 of 8 (+0.0849 with the judge, +0.0443 with exact match).",
+  "file": "out/p157_report.txt",
+  "script": "p157_confirmation_with_the_judge.py",
+  "quotes": [
+   "claim 3, popqa: higher in 8 of 8 (mean +0.0849); needs 6 of 8: CONFIRMED"
+  ]
+ },
+ {
+  "id": "D4",
+  "part": "2 which signal detects wrong answers",
+  "status": "supported, label of the judge, 56 conditions",
+  "statement": "With the strong signals of each side, the reader side is better in NQ and HotpotQA in every group of conditions, and the side before generation is better in PopQA.",
+  "file": "out/p147_report.txt",
+  "script": "p147_judge_label.py",
+  "quotes": [
+   "after strong minus before strong nq 4/0 of 4 (+0.0923) | hotpotqa 4/0 of 4 (+0.0410) | triviaqa 0/0 of 4 (+0.0069) | popqa 0/4 of 4 (-0.0645)",
+   "after strong minus before strong nq 6/0 of 6 (+0.1080) | hotpotqa 6/0 of 6 (+0.1290) | triviaqa 6/0 of 6 (+0.0688) | popqa 2/4 of 6 (-0.0321)"
+  ]
+ },
+ {
+  "id": "U1",
+  "part": "2 which signal detects errors",
+  "status": "supported, with a failed reading",
+  "statement": "On DeclineCraft (300 unanswerable of 1,000 questions, Qwen2.5-7B) the reader answers instead of declining in 0.9967 to 1.0000 of the unanswerable questions; the best score of bge-reranker-v2-m3 separates them with AUROC 0.8928 and that of MiniLM-L6 with 0.6064, against 0.6147 to 0.6520 for the reader confidence; the certified first cut stops 0.39 of the unanswerable with bge and 0.03 with MiniLM-L6, so the reading 'the filter serves in both re-rankers' is not met; no dispersion is labelled higher than the stronger control.",
+  "file": "out/p152_report.txt",
+  "script": "p152_unanswerable.py",
+  "quotes": [
+   "[filter    ] unanswerable questions stopped before the reader                       0.3912",
+   "[filter    ] unanswerable questions stopped before the reader                       0.0325",
+   "[reader    ] share of unanswerable questions with an answer that does not decline   0.9967",
+   "reading of the note: the filter serves (stops at least a quarter of the unanswerable in both re-rankers): False | AUROC of the best score below 0.6 somewhere: False"
+  ]
+ },
+ {
+  "id": "I1",
+  "part": "2 which signal detects errors",
+  "status": "partial, as fixed in the plan",
+  "statement": "When the only delivered passage that contains the answer is replaced (MiniLM-L6, Qwen2.5-7B, 5 passages), the share of wrong answers rises to 0.7602 in PopQA and 0.6525 in TriviaQA against 0.1041 and 0.0656 when another passage is replaced. In the answers that become wrong the reader confidence falls from 0.9748 to 0.9001 in PopQA (mean drop +0.0748) and from 0.9721 to 0.8804 in TriviaQA (+0.0917): between the limits fixed for 'does not notice' (below 0.05) and 'notices' (above 0.15), so the reading is partial.",
+  "file": "out/p162b_report.txt",
+  "script": "p162b_intervention_report.py",
+  "quotes": [
+   "reading 1, share of wrong answers: original 0.0000, control 0.1041, without the evidence 0.7602; rise over the control +0.6561 [+0.5882, +0.7195]; the intervention is VALID (needs at least +0.30)",
+   "become wrong reader confidence        original 0.9748  intervened 0.9001  mean drop +0.0748 [+0.0515, +0.1003]  -> reading 2: PARTIAL (below 0.05 / above 0.15)",
+   "become wrong reader confidence        original 0.9721  intervened 0.8804  mean drop +0.0917 [+0.0672, +0.1178]  -> reading 2: PARTIAL (below 0.05 / above 0.15)"
+  ]
+ },
+ {
+  "id": "R1",
+  "part": "3 decision with a bound on the error",
+  "status": "supported, label of the judge, 56 conditions",
+  "statement": "With the certified rule at target 0.30 the pooled error is above the target in 0 of 56 conditions for every policy; the two-step decision is useful in 23 of 56 (score filter, then score + confidence).",
+  "file": "out/p147_report.txt",
+  "script": "p147_judge_label.py",
+  "quotes": [
+   "score filter, then score + confidence calls avoided median 0.062 | correct median 0.668 | empty splits median 0.00 | pooled error above the target in 0 | splits above the target median 0.00 | useful 23 of 56",
+   "reference: score + confidence calls avoided median 0.000 | correct median 0.695 | empty splits median 0.00 | pooled error above the target in 0"
+  ]
+ },
+ {
+  "id": "R2",
+  "part": "3 decision with a bound on the error",
+  "status": "confirmed on new questions, both labels",
+  "statement": "On new questions the certified decision keeps the error at most 0.30 or not significantly above in 16 of 16 conditions for the four policies; largest error 0.2794.",
+  "file": "out/p157_report.txt",
+  "script": "p157_confirmation_with_the_judge.py",
+  "quotes": [
+   "claim 5, reference: confidence: error at most 0.3 or not significantly above in 16 of 16; delivers nothing in 1; largest error 0.2794; needs 14 of 16: CONFIRMED",
+   "claim 5, score filter, then score + confidence: error at most 0.3 or not significantly above in 16 of 16; delivers nothing in 0; largest error 0.2446; needs 14 of 16: CONFIRMED"
+  ]
+ },
+ {
+  "id": "R3",
+  "part": "3 decision with a bound on the error",
+  "status": "confirmed (above random) and NOT CONFIRMED (useful in PopQA)",
+  "statement": "The score filter is above its random filter in 8 of 8 conditions in both collections; it is 'useful' in PopQA in only 3 of 8 (6 needed).",
+  "file": "out/p157_report.txt",
+  "script": "p157_confirmation_with_the_judge.py",
+  "quotes": [
+   "claim 6, score filter, then confidence, popqa: useful in 3 of 8 (median calls avoided 0.548, correct 0.3075 against 0.3410); needs 6 of 8: NOT CONFIRMED | claim 7, above its random filter in 8; needs 6 of 8: CONFIRMED"
+  ]
+ },
+ {
+  "id": "R4",
+  "part": "3 decision with a bound on the error",
+  "status": "supported, exact match; replaces the column of p114",
+  "statement": "Counting apart the splits that answer nothing, at error 0.30 a rule 'answers within the target' in 8 of 56 conditions with the score signals, 34 with the reader confidence and 41 with both; the old convention gave 56 of 56 for all.",
+  "file": "out/p114b_report.txt",
+  "script": "p114b_empty_decisions_apart.py",
+  "gate": "{py} p114b_empty_decisions_apart.py gate",
+  "quotes": [
+   "error<=0.30 score signals old convention 56 of 56 | empty decisions apart 8 of 56",
+   "error<=0.30 single: reader confidence (low = wrong) old convention 56 of 56 | empty decisions apart 34 of 56",
+   "error<=0.30 score signals + reader confidence old convention 56 of 56 | empty decisions apart 41 of 56"
+  ]
+ },
+ {
+  "id": "R5",
+  "part": "3 decision with a bound on the error",
+  "status": "supported, partial help",
+  "statement": "When the cut is transferred, adapting one parameter with n local labels is enough in 44 of 112 cells; some rule is enough in 63 of 112.",
+  "file": "out/p153_report.txt",
+  "script": "p153_one_parameter_adaptation.py",
+  "quotes": [
+   "cells (configuration, collection, target) where some rule is enough: 63 of 112",
+   "shift (one parameter) enough in 44 cells; smallest sufficient n: 100 in 11, 300 in 25, 1000 in 8"
+  ]
+ },
+ {
+  "id": "X1",
+  "part": "confirmation",
+  "status": "supported; no verdict changes",
+  "statement": "149 of the 3,000 new records of PopQA have a question text that was already in the old sample (126 texts; none in TriviaQA). Without them, and without repetitions inside the new sample (2,786 records left), the seven claims keep their verdicts: reader signals 8 of 8 (+0.0511), signals before generation add 8 of 8 (+0.0803), dropout 0 of 8, decision within the target 16 of 16 (largest error 0.2641), filter useful in PopQA 3 of 8.",
+  "file": "out/p160_report.txt",
+  "script": "p160_confirmation_without_repeated_texts.py",
+  "gate": "{py} p160_confirmation_without_repeated_texts.py gate",
+  "quotes": [
+   "16 conditions; old questions [3000], new questions [2786, 3000]",
+   "claim 1, popqa: higher in 8 of 8 (mean +0.0511); needs 6 of 8: CONFIRMED",
+   "claim 3, popqa: higher in 8 of 8 (mean +0.0803); needs 6 of 8: CONFIRMED",
+   "claim 4, dropout, popqa: higher in 0 of 8 (mean +0.0008); needs at most 1 of 8: CONFIRMED",
+   "claim 5, reference: confidence: error at most 0.3 or not significantly above in 16 of 16; delivers nothing in 1; largest error 0.2641; needs 14 of 16: CONFIRMED",
+   "claim 6, score filter, then confidence, popqa: useful in 3 of 8 (median calls avoided 0.529, correct 0.3216 against 0.3562); needs 6 of 8: NOT CONFIRMED"
+  ]
+ },
+ {
+  "id": "R3b",
+  "part": "3 decision with a bound on the error",
+  "status": "observed on the new questions, NOT pre-specified",
+  "statement": "The other filter policy, 'score filter, then score + confidence', meets the usefulness criterion in 8 of 8 conditions of PopQA on the new questions with the judge (calls avoided 0.309 to 0.501, correct answers 0.936 to 1.020 of the reference, error 0.213 to 0.245). It was singled out after the pre-specified policy failed (R3), so it is an observation and not a confirmation. In TriviaQA neither policy reaches the criterion in more than 4 of 8.",
+  "file": "out/p157b_report.txt",
+  "script": "p157b_second_filter_policy.py",
+  "quotes": [
+   "p157, judge | score filter, then score + confidence | popqa useful in 8 of 8 | calls avoided 0.309 to 0.501 | correct over the reference 0.936 to 1.020 | error 0.213 to 0.245",
+   "p157, judge | score filter, then confidence | popqa useful in 3 of 8"
+  ]
+ },
+ {
+  "id": "F1",
+  "part": "robustness to the first stage",
+  "status": "mixed, planned",
+  "statement": "With everything fitted on questions retrieved with BM25 and evaluated on questions retrieved with a dense (DPR) or a hybrid first stage, the readings that use only the reader hold (five reader signals over the mean log-probability higher in 8 of 8 and 7 of 8; the rule with the reader confidence within the error target in 8 of 8 and 8 of 8), and those that use the scores of the search do not carry over: with the dense stage the rules that use the scores stay within the target in 4 of 8 (largest error 0.4752), dropout is labelled higher in 2 of 8 in both stages, and the filter that keeps the scores is useful in 1 of 4 PopQA conditions with the hybrid stage (needed 3 of 4).",
+  "file": "out/p159b_report.txt",
+  "script": "p159b_confirmation_other_first_stage.py",
+  "quotes": [
+   "reading 4, reference: score + confidence: error at most 0.3 or not significantly above in 4 of 8; delivers nothing in 0; largest error 0.4752; needs 7 of 8: DOES NOT HOLD",
+   "reading 3, dropout over the signals before generation: higher in 2 of 8 (mean +0.0045); needs at most 1 of 8: DOES NOT HOLD",
+   "reading 1, five reader signals over the mean log-probability: higher in 7 of 8 (mean +0.0289); needs 6 of 8: HOLDS",
+   "error 0.053 to 0.143; needs 3 of 4: DOES NOT HOLD"
+  ]
+ },
+ {
+  "id": "F2",
+  "part": "robustness to the first stage",
+  "status": "supported, not planned (chosen after F1)",
+  "statement": "With everything fitted inside the 3,000 questions of each first stage, dropout dispersion is labelled equivalent to the strong set before generation in 16 of 16 conditions (dense and hybrid, means from -0.0007 to +0.0022); the reader set improves on the mean log-probability in 15 of 16; the two sets together improve on the reader set in 16 of 16 (mean +0.0721 in PopQA dense, +0.0653 in PopQA hybrid); in PopQA the set before generation is better than the reader set in 3 of 4 with both stages; and the certified rules keep the pooled error at most 0.30 in every condition (largest 0.2390).",
+  "file": "out/p159c_report.txt",
+  "script": "p159c_within_first_stage.py",
+  "gate": "{py} p159c_within_first_stage.py gate",
+  "quotes": [
+   "public over the set before generation        popqa    higher in 0 of 4, lower in 0 (mean +0.0009); areas 0.8002 -> 0.8011",
+   "public over the set before generation        popqa    higher in 0 of 4, lower in 0 (mean +0.0022); areas 0.7850 -> 0.7871",
+   "both sets over the reader set                popqa    higher in 4 of 4, lower in 0 (mean +0.0721); areas 0.7524 -> 0.8246",
+   "reader set minus set before generation       popqa    higher in 0 of 4, lower in 3 (mean -0.0440); areas 0.7964 -> 0.7524",
+   "NOT PLANNED (chosen after reading out/p159b_report.txt)"
+  ]
+ },
+ {
+  "id": "L3",
+  "part": "labels",
+  "status": "supported; the bound of the plan is not met",
+  "statement": "On 100 delivered records per collection drawn from the answers that the certified rule releases on the new questions, the share of wrong answers with the label of the author is 0.2300 in TriviaQA and 0.2323 in PopQA (judge 0.2000 and 0.2222 on the same records; agreement 0.9300 and 0.9697). The exact upper bounds at 95 % are 0.3098 and 0.3128, above 0.30, so the statement 'at most 0.30 also with a human label' is not made. Of the answers accepted by the judge the annotator rejects 5 of 80 and 2 of 77.",
+  "file": "out/p163c_report.txt",
+  "script": "p163c_human_labels_on_delivered.py",
+  "quotes": [
+   "  1. wrong by the annotator 23 of 100 = 0.2300; upper bound at 95 % 0.3098; at most 0.3: NO",
+   "  1. wrong by the annotator 23 of 99 = 0.2323; upper bound at 95 % 0.3128; at most 0.3: NO",
+   "  2. wrong by the judge 20 of 100 = 0.2000; agreement 93 of 100 = 0.9300",
+   "  3. accepted by the judge 77; of them rejected by the annotator 2 = 0.0260; upper bound at 95 % 0.0795"
+  ]
+ },
+ {
+  "id": "M1",
+  "part": "sensitivity",
+  "status": "supported, post hoc",
+  "statement": "With half and twice the margin of 0.01 the readings of the confirmation keep their sense, with two exceptions: at 0.005 the unit-weight Laplace dispersion on PopQA passes from equivalent in 8 of 8 conditions to higher in 2; at 0.02 the reader set over the mean log-probability on TriviaQA passes from higher in 8 of 8 to higher in 5. Dropout over the strong control is equivalent in 8 of 8 conditions of each collection at 0.01.",
+  "file": "out/p165_report.txt",
+  "script": "p165_margin_sensitivity.py",
+  "quotes": [
+   "rows: 96; gate (margin 0.01 reproduces the stored reading): 96 of 96: PASSED",
+   "  margin 0.005: difference smaller than the margin 5, higher 2, no difference detected 1",
+   "  margin 0.020: equivalent 3, higher 5",
+   "  margin 0.010: equivalent 8"
+  ]
+ },
+ {
+  "id": "R6",
+  "part": "decision",
+  "status": "supported; target 0.10 post hoc",
+  "statement": "Medians over the 14 exploratory conditions of each collection of the correct answers delivered per question by the certified rule without a filter: at target 0.20 the reader signals give 0.667 in Natural Questions, 0.257 in HotpotQA, 0.705 in TriviaQA and 0.008 in PopQA; adding the retrieval signals gives 0.645, 0.323, 0.729 and 0.231. In PopQA at 0.30 the medians are 0.179 and 0.336, and in TriviaQA at 0.10 they are 0.304 and 0.450.",
+  "file": "out/p167_report.txt",
+  "script": "p167_figure_error_targets.py",
+  "quotes": [
+   "Natural Questions Reader signals ['0.099', '0.667', '0.803']",
+   "PopQA Reader signals ['0.000', '0.008', '0.179']",
+   "PopQA Reader and retrieval signals ['0.012', '0.231', '0.336']",
+   "TriviaQA Reader and retrieval signals ['0.450', '0.729', '0.778']"
+  ]
+ },
+ {
+  "id": "L4",
+  "part": "labels",
+  "status": "supported, post hoc",
+  "statement": "Two further judges with the prompt of the study agree with the annotator: on the first sample phi-4 0.955 and Qwen2.5-14B 0.944 (weighted; judge of the study 0.975); on the delivered records phi-4 0.9200 and 0.9899, Qwen2.5-14B 0.9200 and 0.9495 (TriviaQA, PopQA). Pairs of judges agree in 0.9033 to 0.9300 of the 300 answers. Share of delivered answers called wrong: phi-4 0.1700 and 0.2222, Qwen2.5-14B 0.2700 and 0.2828.",
+  "file": "out/p166b_report.txt",
+  "script": "p166b_three_judges.py",
+  "quotes": [
+   "  gemma and qwen14: agree in 271 of 300 = 0.9033",
+   "    phi4    wrong 0.1700; agreement with the annotator 0.9200 (at least 0.90)",
+   "    qwen14  wrong 0.2828; agreement with the annotator 0.9495 (at least 0.90)",
+   "    phi4    wrong 0.2222; agreement with the annotator 0.9899 (at least 0.90)"
+  ]
+ },
+ {
+  "id": "S10",
+  "part": "sigma",
+  "status": "supported, found after the fact",
+  "statement": "Under transfer between collections, with the judge label and the strong control, dropout dispersion gives a qualifying gain in 8 of 14 exploratory conditions of PopQA (for example +0.0129 [+0.0088, +0.0172] for MiniLM-L6, Phi-3.5, 10 passages); this serves as a positive control of the procedure.",
+  "file": "out/p172_report.txt",
+  "script": "p172_dropout_gain_under_transfer.py",
+  "quotes": [
+   "popqa: dropout over the strong control under transfer, higher in 8 of 14 conditions",
+   "  minilm6 phi35 k=10: +0.0129 [+0.0088, +0.0172]"
+  ]
+ },
+ {
+  "id": "S11",
+  "part": "sigma",
+  "status": "supported, found after the fact",
+  "statement": "On the six collections with the small BERT re-rankers (standard relevance), the unscaled ERCE of the probability with dispersion is higher than the deterministic one in 21 of 21 rows with dropout in the head alone (median +0.0621) and lower in 13 of 23 rows with dropout in the whole network (median -0.0133, higher in 6); with one temperature the medians are +0.0054 and +0.0011, with no difference detected in 14 of 21 and 15 of 23 rows.",
+  "file": "out/p173_report.txt",
+  "script": "p173_sign_by_place_of_dropout.py",
+  "quotes": [
+   "  no recalibration: median difference +0.0621; negative in 0 of 21; labels {'higher': 21}",
+   "  no recalibration: median difference -0.0133; negative in 17 of 23; labels {'lower': 13, 'no difference detected': 4, 'higher': 6}",
+   "  temperature:      median difference +0.0011; negative in 10 of 23; labels {'no difference detected': 15, 'equivalent': 3, 'lower': 5}",
+   "  temperature:      median difference +0.0054; negative in 8 of 21; labels {'no difference detected': 14, 'higher': 7}"
+  ]
+ },
+ {
+  "id": "D5",
+  "part": "detection",
+  "status": "supported (readings of p145 with the judge, p170)",
+  "statement": "With Gemma-2 9B (MiniLM-L6, exploratory questions, judge label) the reader set is higher than the mean log-probability in 8 of 8 conditions and higher than the strong set before generation in NQ, HotpotQA and TriviaQA at both depths; in PopQA it is lower (-0.0271 and -0.0236) and both sets are higher than the reader set (+0.0727 and +0.0675).",
+  "file": "out/p170b_report.txt",
+  "script": "p170b_gemma_readings.py",
+  "quotes": [
+   "  gemma2  judge        2. reader set minus mean log-probability           popqa     higher, higher",
+   "  gemma2  judge        3. reader set minus strong set before generation   popqa     lower, lower",
+   "  gemma2  judge        3. reader set minus strong set before generation   triviaqa  higher, higher",
+   "  3. reader set minus strong set before generation: -0.0271 [-0.0445, -0.0079] lower",
+   "     both sets minus reader set: +0.0727 [+0.0606, +0.0843] higher"
+  ]
+ },
+ {
+  "id": "S12",
+  "part": "sigma",
+  "status": "descriptive, post hoc",
+  "statement": "Qwen2.5-7B, five passages, exact match, literal presence of a reference string in the delivered passages: of the wrong answers, a string is present in 0.7549 and 0.8556 (NQ), 0.4785 and 0.5711 (HotpotQA), 0.4168 and 0.4562 (TriviaQA), 0.2711 and 0.3146 (PopQA); inside those questions the dropout dispersion has AUROC 0.42 to 0.54 for a wrong answer; for 'no string delivered' the first score is above the dispersion in 6 of 8 cases.",
+  "file": "out/p174b_report.txt",
+  "script": "p174b_literal_presence.py",
+  "quotes": [
+   "minilm6  hotpotqa  questions 6285, wrong 3787; stored flag differs in 2249; of the wrong answers, with a reference string in the delivered passages 0.4785",
+   "bgem3    nq        questions 1865, wrong 845; stored flag differs in 208; of the wrong answers, with a reference string in the delivered passages 0.8556",
+   "GATE PASSED: the stored flag of TriviaQA and PopQA is reproduced in every question"
+  ]
+ },
+ {
+  "id": "S13",
+  "part": "reader",
+  "status": "sensitivity, post hoc",
+  "statement": "Gemma-2 9B, MiniLM, four collections, 5 and 10 passages, exact match and judge: without the 54 answers that have no token, none of the 64 labelled contrasts of p170b changes its label.",
+  "file": "out/p170c_report.txt",
+  "script": "p170c_gemma_without_empty_answers.py",
+  "quotes": [
+   "records without a token over the 8 conditions: 54",
+   "contrasts whose label changes: 0",
+   "lines of the computation on all records compared with out/p170b_report.txt: 80, not found: 0",
+   "GATE PASSED"
+  ]
+ },
+ {
+  "id": "R7",
+  "part": "retrievers",
+  "status": "sensitivity, post hoc",
+  "statement": "Inside each first stage, PopQA without the 71 records that repeat a question text: reader set lower than the retrieval set in 3 of 4 (dense) and 2 of 4 (hybrid, was 3); unit-weight Laplace higher in 0 of 4 with the hybrid stage (was 1); dropout equivalent in 4 of 4 with both; both sets higher than the reader set in 4 of 4 with both; pooled error of the four policies above 0.30 in 0 of 4, largest 0.2414.",
+  "file": "out/p159d_report.txt",
+  "script": "p159d_within_first_stage_without_repeated_texts.py",
+  "quotes": [
+   "TriviaQA (no repeated text): largest absolute difference with the rows of p159c 0 over 80 rows",
+   "GATE PASSED",
+   "reader set minus set before generation higher 0, lower 3, equivalent 0 of 4 (mean -0.0281) -> higher 0, lower 2, equivalent 0 of 4 (mean -0.0271)",
+   "laplace_unit over the set before generation higher 1, lower 0, equivalent 2 of 4 (mean +0.0050) -> higher 0, lower 0, equivalent 3 of 4 (mean +0.0040)",
+   "decision, reference: confidence pooled error above 0.3 in 0 of 4 (largest 0.2390) -> 0 of 4 (largest 0.2414)",
+   "detection rows of PopQA whose label changes: 4 of 48"
+  ]
+ }
+]

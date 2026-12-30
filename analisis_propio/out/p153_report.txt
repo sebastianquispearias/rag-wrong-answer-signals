@@ -1,0 +1,23 @@
+14 configurations, signal 'score + reader confidence' fitted on the other three collections; 200 draws per size
+
+target 0.30: mean over configurations and collections of answered / error among the answered / share of the answering draws within the target / share of draws that answer nothing
+  certified rule on n labels         n=10: 0.000 / nan / nan / 1.00 | n=30: 0.010 / 0.214 / 0.85 / 0.98 | n=100: 0.082 / 0.194 / 0.88 / 0.80 | n=300: 0.174 / 0.203 / 0.91 / 0.62 | n=1000: 0.262 / 0.236 / 1.00 / 0.48
+  observed rule on n labels          n=10: 0.407 / 0.326 / 0.43 / 0.17 | n=30: 0.418 / 0.325 / 0.38 / 0.14 | n=100: 0.399 / 0.302 / 0.46 / 0.10 | n=300: 0.387 / 0.295 / 0.54 / 0.10 | n=1000: 0.356 / 0.299 / 0.46 / 0.15
+  shift (one parameter)              n=10: 0.431 / 0.323 / 0.42 / 0.10 | n=30: 0.422 / 0.302 / 0.46 / 0.04 | n=100: 0.410 / 0.289 / 0.54 / 0.01 | n=300: 0.415 / 0.289 / 0.58 / 0.00 | n=1000: 0.406 / 0.300 / 0.50 / 0.00
+  shift and slope (two parameters)   n=10: 0.458 / 0.376 / 0.29 / 0.18 | n=30: 0.416 / 0.323 / 0.38 / 0.13 | n=100: 0.397 / 0.295 / 0.48 / 0.05 | n=300: 0.401 / 0.292 / 0.50 / 0.01 | n=1000: 0.385 / 0.306 / 0.37 / 0.00
+  per collection, share within the target at n = 100: nq: certified rule 0.99, observed rule 0.69, shift 0.78, shift and slope 0.71 | hotpotqa: certified rule 0.29, observed rule 0.16, shift 0.07, shift and slope 0.28 | triviaqa: certified rule 1.00, observed rule 0.61, shift 0.56, shift and slope 0.50 | popqa: certified rule 0.99, observed rule 0.40, shift 0.76, shift and slope 0.43
+
+target 0.20: mean over configurations and collections of answered / error among the answered / share of the answering draws within the target / share of draws that answer nothing
+  certified rule on n labels         n=10: 0.000 / nan / nan / 1.00 | n=30: 0.000 / 0.232 / 0.38 / 1.00 | n=100: 0.018 / 0.158 / 0.70 / 0.95 | n=300: 0.073 / 0.139 / 0.88 / 0.79 | n=1000: 0.158 / 0.157 / 1.00 / 0.65
+  observed rule on n labels          n=10: 0.311 / 0.276 / 0.31 / 0.18 | n=30: 0.283 / 0.262 / 0.29 / 0.23 | n=100: 0.264 / 0.236 / 0.34 / 0.17 | n=300: 0.231 / 0.217 / 0.43 / 0.25 | n=1000: 0.225 / 0.224 / 0.35 / 0.42
+  shift (one parameter)              n=10: 0.250 / 0.251 / 0.40 / 0.24 | n=30: 0.217 / 0.211 / 0.52 / 0.20 | n=100: 0.207 / 0.203 / 0.61 / 0.17 | n=300: 0.201 / 0.201 / 0.68 / 0.18 | n=1000: 0.204 / 0.239 / 0.55 / 0.24
+  shift and slope (two parameters)   n=10: 0.330 / 0.321 / 0.21 / 0.27 | n=30: 0.255 / 0.253 / 0.33 / 0.26 | n=100: 0.228 / 0.217 / 0.46 / 0.20 | n=300: 0.214 / 0.198 / 0.58 / 0.15 | n=1000: 0.209 / 0.216 / 0.50 / 0.14
+  per collection, share within the target at n = 100: nq: certified rule 0.33, observed rule 0.59, shift 0.86, shift and slope 0.71 | hotpotqa: certified rule nan, observed rule 0.03, shift 0.04, shift and slope 0.20 | triviaqa: certified rule 0.99, observed rule 0.48, shift 0.76, shift and slope 0.48 | popqa: certified rule 0.10, observed rule 0.26, shift 0.76, shift and slope 0.43
+
+cells (configuration, collection, target) where some rule is enough: 63 of 112
+  certified rule on n labels         enough in 34 cells; smallest sufficient n: 300 in 19, 1000 in 15
+  observed rule on n labels          enough in 22 cells; smallest sufficient n: 300 in 12, 1000 in 10
+  shift (one parameter)              enough in 44 cells; smallest sufficient n: 100 in 11, 300 in 25, 1000 in 8
+  shift and slope (two parameters)   enough in 24 cells; smallest sufficient n: 300 in 16, 1000 in 8
+  shift (one parameter): smallest sufficient n below that of both rules on n labels in 32 of 63 cells, equal in 13, above or never enough in 18
+  shift and slope (two parameters): smallest sufficient n below that of both rules on n labels in 11 of 63 cells, equal in 17, above or never enough in 35

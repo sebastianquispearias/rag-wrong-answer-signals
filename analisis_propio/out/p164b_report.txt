@@ -1,0 +1,40 @@
+largest difference with the areas stored by p147: 0.00e+00
+GATE PASSED
+
+PopQA, MiniLM-L6, 5 passages, label of the judge; difference = generation minus second pass; intervals from 2000 resamples of questions; margin 0.01.
+
+== phi35: 3000 questions, 1739 wrong by the judge ==
+  version: all generated tokens that are not special
+    mean log-probability                 generation 0.7279  second pass 0.7530  difference -0.0251 [-0.0335, -0.0170]  correlation 0.9092  within 0.01 in 0.622
+    lowest log-probability of a token    generation 0.7375  second pass 0.7597  difference -0.0222 [-0.0298, -0.0148]  correlation 0.9543  within 0.01 in 0.724
+    probability of the first token       generation 0.7796  second pass 0.7799  difference -0.0002 [-0.0005, +0.0000]  correlation 0.9997  within 0.01 in 0.944
+    entropy of the first token           generation 0.7936  second pass 0.7938  difference -0.0002 [-0.0004, -0.0000]  correlation 0.9999  within 0.01 in 0.859
+    margin of the first token            generation 0.7719  second pass 0.7722  difference -0.0002 [-0.0005, +0.0000]  correlation 0.9996  within 0.01 in 0.865
+    five signals combined                generation 0.8146  second pass 0.8141  difference +0.0005 [-0.0009, +0.0021]  correlation 0.9978  within 0.01 in 0.114
+    reading 3: the lower end -0.0009 is above -0.01: 'cost nothing extra' KEPT for this version
+  version: tokens that decode to some text
+    mean log-probability                 generation 0.7526  second pass 0.7530  difference -0.0005 [-0.0012, -0.0000]  correlation 0.9947  within 0.01 in 0.980
+    lowest log-probability of a token    generation 0.7592  second pass 0.7597  difference -0.0005 [-0.0012, +0.0000]  correlation 0.9941  within 0.01 in 0.844
+    probability of the first token       generation 0.7794  second pass 0.7799  difference -0.0005 [-0.0011, -0.0000]  correlation 0.9967  within 0.01 in 0.943
+    entropy of the first token           generation 0.7933  second pass 0.7938  difference -0.0004 [-0.0011, -0.0001]  correlation 0.9937  within 0.01 in 0.859
+    margin of the first token            generation 0.7717  second pass 0.7722  difference -0.0005 [-0.0012, -0.0000]  correlation 0.9980  within 0.01 in 0.865
+    five signals combined                generation 0.8138  second pass 0.8141  difference -0.0003 [-0.0009, +0.0003]  correlation 0.9992  within 0.01 in 0.426
+    reading 3: the lower end -0.0009 is above -0.01: 'cost nothing extra' KEPT for this version
+
+== qwen7b: 3000 questions, 1693 wrong by the judge ==
+  version: all generated tokens that are not special
+    mean log-probability                 generation 0.7288  second pass 0.7288  difference +0.0000 [-0.0002, +0.0002]  correlation 0.8341  within 0.01 in 0.969
+    lowest log-probability of a token    generation 0.7371  second pass 0.7370  difference +0.0001 [-0.0002, +0.0003]  correlation 0.7910  within 0.01 in 0.903
+    probability of the first token       generation 0.7441  second pass 0.7441  difference +0.0001 [-0.0002, +0.0003]  correlation 0.9991  within 0.01 in 0.948
+    entropy of the first token           generation 0.7490  second pass 0.7490  difference +0.0000 [-0.0002, +0.0002]  correlation 0.9998  within 0.01 in 0.908
+    margin of the first token            generation 0.7405  second pass 0.7405  difference +0.0000 [-0.0002, +0.0002]  correlation 0.9994  within 0.01 in 0.898
+    five signals combined                generation 0.7681  second pass 0.7681  difference -0.0000 [-0.0004, +0.0004]  correlation 0.9997  within 0.01 in 0.431
+    reading 3: the lower end -0.0004 is above -0.01: 'cost nothing extra' KEPT for this version
+  version: tokens that decode to some text
+    mean log-probability                 generation 0.7288  second pass 0.7288  difference +0.0000 [-0.0002, +0.0002]  correlation 0.8341  within 0.01 in 0.969
+    lowest log-probability of a token    generation 0.7371  second pass 0.7370  difference +0.0001 [-0.0002, +0.0003]  correlation 0.7910  within 0.01 in 0.903
+    probability of the first token       generation 0.7441  second pass 0.7441  difference +0.0001 [-0.0002, +0.0003]  correlation 0.9991  within 0.01 in 0.948
+    entropy of the first token           generation 0.7490  second pass 0.7490  difference +0.0000 [-0.0002, +0.0002]  correlation 0.9998  within 0.01 in 0.908
+    margin of the first token            generation 0.7405  second pass 0.7405  difference +0.0000 [-0.0002, +0.0002]  correlation 0.9994  within 0.01 in 0.898
+    five signals combined                generation 0.7681  second pass 0.7681  difference -0.0000 [-0.0004, +0.0004]  correlation 0.9997  within 0.01 in 0.431
+    reading 3: the lower end -0.0004 is above -0.01: 'cost nothing extra' KEPT for this version

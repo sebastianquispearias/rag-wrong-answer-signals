@@ -1,0 +1,9 @@
+Natural Questions Reader signals ['0.099', '0.667', '0.803']
+Natural Questions Reader and retrieval signals ['0.037', '0.645', '0.802']
+HotpotQA Reader signals ['0.001', '0.257', '0.538']
+HotpotQA Reader and retrieval signals ['0.006', '0.323', '0.563']
+TriviaQA Reader signals ['0.304', '0.705', '0.778']
+TriviaQA Reader and retrieval signals ['0.450', '0.729', '0.778']
+PopQA Reader signals ['0.000', '0.008', '0.179']
+PopQA Reader and retrieval signals ['0.012', '0.231', '0.336']
+ceiling {'hotpotqa': 0.643, 'nq': 0.803, 'popqa': 0.439, 'triviaqa': 0.777}

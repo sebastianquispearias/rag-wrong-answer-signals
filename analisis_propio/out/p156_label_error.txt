@@ -1,0 +1,6 @@
+answers used 98; accepted by the judge 74; of them rejected by the annotator 1: share 0.0135, exact upper bound at 95 % 0.0625
+  stratum A: accepted 25, rejected by the annotator 0, upper bound 0.1129
+  stratum B: accepted 43, rejected by the annotator 1, upper bound 0.1056
+  stratum C: accepted 6, rejected by the annotator 0, upper bound 0.3930
+weighted to the population: share of the accepted answers that the annotator rejects 0.0032; 95th percentile over resamples inside the strata 0.0094
+the resampling cannot give a bound above zero for a stratum with no rejected answer; the exact unweighted bound is the conservative figure

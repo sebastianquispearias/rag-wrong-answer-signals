@@ -1,0 +1,1596 @@
+{
+ "unit": "delivered record",
+ "records": {
+  "triviaqa": 23979,
+  "popqa": 10398
+ },
+ "policy": "reference: score + confidence",
+ "seed": 163,
+ "drawn_per_collection": 100,
+ "items": [
+  {
+   "id": 1,
+   "hash": "3ca348fc4500bec1",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 2,
+   "hash": "2c31821afc1309b3",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 3,
+   "hash": "d3225c4390cfdd5e",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 4,
+   "hash": "08f6e76f04083abe",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 5,
+   "hash": "d190148e66c4513a",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 6,
+   "hash": "669f748c6ed35fa8",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 7,
+   "hash": "650ca954d6f922f6",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 8,
+   "hash": "d572f830348fb88e",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 9,
+   "hash": "1a6ea194332c0107",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 10,
+   "hash": "6bf634f1d9f54275",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 11,
+   "hash": "58011085d3b93c3e",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 12,
+   "hash": "e957effff23ea11e",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 13,
+   "hash": "c76a6d79f999992c",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 14,
+   "hash": "9579e440a1e37fc1",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 15,
+   "hash": "3874de6a571d893f",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 16,
+   "hash": "069f8b3812f3559d",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 17,
+   "hash": "10ccde9af0e276d5",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 18,
+   "hash": "4cddf2bffe3623fb",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 19,
+   "hash": "9473dccc89479eac",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 20,
+   "hash": "15797b576aaebfda",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 21,
+   "hash": "f4b2db1481410683",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 22,
+   "hash": "56092c904c911fba",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 23,
+   "hash": "9ea37a07b2288b7c",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 24,
+   "hash": "ec406513b6d622c6",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 25,
+   "hash": "bd930dd2826c3f8f",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 26,
+   "hash": "a7674ed25b370642",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 27,
+   "hash": "aa6d7e8a315ce1b0",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 28,
+   "hash": "d78b1995280b6fa1",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 29,
+   "hash": "3685ab48115cb51f",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 30,
+   "hash": "5cd8f601fdebf53f",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 31,
+   "hash": "700e913df81e1de4",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 32,
+   "hash": "99461f3508bc1a6c",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 33,
+   "hash": "c86d666cad7f845b",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 34,
+   "hash": "c7c2c13029c7aac4",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 35,
+   "hash": "109b6542b856383f",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 36,
+   "hash": "534dd0556ca5ac1f",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 37,
+   "hash": "782258791f9f6bcf",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 38,
+   "hash": "1a18e27ff1a12ecb",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 39,
+   "hash": "413fb96cc02cca6b",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 40,
+   "hash": "d80a969a1c2dd288",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 41,
+   "hash": "475812f95734d20a",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 42,
+   "hash": "b044cac9dca9606a",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 43,
+   "hash": "b43c7c3090af8a55",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 44,
+   "hash": "91e4a6caf95cee38",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 45,
+   "hash": "e548786afb68e7bd",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 46,
+   "hash": "785eb4c8ba5694f7",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 47,
+   "hash": "57d6b741dbdabeb3",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 48,
+   "hash": "6c7a3f7723eaeac8",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 49,
+   "hash": "cea275589fe43ddf",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 50,
+   "hash": "9cf7adbd1e0e3fc3",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 51,
+   "hash": "9aa87b486df07d2b",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 52,
+   "hash": "278cec7d0de219d2",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 53,
+   "hash": "af77b233556cffd2",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 54,
+   "hash": "c84eb4d55de69801",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 55,
+   "hash": "a66122f4f2218aec",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 56,
+   "hash": "b33cfdb696f27ac2",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 57,
+   "hash": "60d7a27b74c0be03",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 58,
+   "hash": "b7de14a47b449ef4",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 59,
+   "hash": "b6855d47859c3ac2",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 60,
+   "hash": "16e6a5a8f6c72c11",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 61,
+   "hash": "183a3bfe141f7bea",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 62,
+   "hash": "5a9d19552308566e",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 63,
+   "hash": "63c5cd9b4f52b3fa",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 64,
+   "hash": "1073d0e697e9d935",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 65,
+   "hash": "0a05f0da9a2ae2aa",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 66,
+   "hash": "740db6b3f7532314",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 67,
+   "hash": "7f51d8b317e0d0ac",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 68,
+   "hash": "9dba27b1b167e7ee",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 69,
+   "hash": "f512a0400d887c4a",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 70,
+   "hash": "d1c5d5a4c6d8a948",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 71,
+   "hash": "3aa99391cc070673",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 72,
+   "hash": "6869c9d2ed42abf1",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 73,
+   "hash": "da1c3886cbaa761c",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 74,
+   "hash": "db77de5387c650b3",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 75,
+   "hash": "925d5f843a30aa29",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 76,
+   "hash": "d2cd33cc7e4ff3b3",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 77,
+   "hash": "0cd57cc0736acc53",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 78,
+   "hash": "027c08749bf85744",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 79,
+   "hash": "c7e303188358881c",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 80,
+   "hash": "f07a5c70fe117cfd",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 81,
+   "hash": "38c88911312913cb",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 82,
+   "hash": "1308a512fe83a51c",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 83,
+   "hash": "8fba597a88f88218",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 84,
+   "hash": "7139b7b65d9c4ae3",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 85,
+   "hash": "27db158795027f7d",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 86,
+   "hash": "53fdbcdf1ccffedf",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 87,
+   "hash": "dfb18732a3ec42d8",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 88,
+   "hash": "cfcf4801a489937a",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 89,
+   "hash": "2bedf9887599146e",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 90,
+   "hash": "1d0f2c59363867b7",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 91,
+   "hash": "61ad125aded2c45e",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 92,
+   "hash": "7d42d3f0fee847c3",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 93,
+   "hash": "747197fdfe66c3e5",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 94,
+   "hash": "5507c6084b044a71",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 95,
+   "hash": "d9bcb2d8ceb6ddae",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 96,
+   "hash": "222ffcd455af81a3",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 97,
+   "hash": "d38cbb65d9e35c9e",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 98,
+   "hash": "e51fdfd47d147bfe",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 99,
+   "hash": "5523b0713171643a",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 100,
+   "hash": "140fb73985d363b0",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 101,
+   "hash": "eac59695a967fb66",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 102,
+   "hash": "00a30153db3fcf97",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 103,
+   "hash": "89aaf97ce074d205",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 104,
+   "hash": "3585eb343d274e3e",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 105,
+   "hash": "d9637a06d1b88c34",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 106,
+   "hash": "03e9b09ba9859026",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 107,
+   "hash": "5162ea768889b7f5",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 108,
+   "hash": "65555a3521286463",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 109,
+   "hash": "d953792f369be53b",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 110,
+   "hash": "bcc146699f45faf2",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 111,
+   "hash": "b772aa51b933df6c",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 112,
+   "hash": "9dee2216bbcfbe67",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 113,
+   "hash": "7b457030ff528ecf",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 114,
+   "hash": "e3cafd51efb6d89f",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 115,
+   "hash": "063ab88ed54ec503",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 116,
+   "hash": "e0fe411447bc68bc",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 117,
+   "hash": "230afdd45396f356",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 118,
+   "hash": "dc21cd58e113aeda",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 119,
+   "hash": "15627b8d5311054f",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 120,
+   "hash": "6dcc327fa4136dc5",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 121,
+   "hash": "cae75bc63625b1e3",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 122,
+   "hash": "818bef4586b24e14",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 123,
+   "hash": "c3c2149f9d3452a1",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 124,
+   "hash": "e5ba28bffaa59071",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 125,
+   "hash": "25e69cb57fbbb1b2",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 126,
+   "hash": "ef2602d3451b63fd",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 127,
+   "hash": "5b9bfd8a8df423dd",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 128,
+   "hash": "155bf4285063efe8",
+   "data": "triviaqa",
+   "times_drawn": 2,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 129,
+   "hash": "c2be741f23930235",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 130,
+   "hash": "56686f95c47f8945",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 131,
+   "hash": "3ff39d891e46bdfa",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 132,
+   "hash": "ce9cd25b497790d4",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 133,
+   "hash": "164d06a1460723be",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 134,
+   "hash": "32c788c63ddaa347",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 135,
+   "hash": "7edf2296ca71104b",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 136,
+   "hash": "c5be25c7936da9fe",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 137,
+   "hash": "34aca2353087b790",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 138,
+   "hash": "47904033a126e76b",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 139,
+   "hash": "f24715a59d0f4145",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 140,
+   "hash": "fbc2d09b781010e5",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 141,
+   "hash": "e326bd85df0de77c",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 142,
+   "hash": "2944376a2b50dcdf",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 143,
+   "hash": "550a3760a68bc280",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 144,
+   "hash": "51c8b5f8f07a9fe2",
+   "data": "triviaqa",
+   "times_drawn": 2,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 145,
+   "hash": "bceeb56e8fc13527",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 146,
+   "hash": "88987c728585cf4a",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 147,
+   "hash": "f91810ef699ebb9f",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 148,
+   "hash": "936b3dc695b01af0",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 149,
+   "hash": "b301db97dd38b29c",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 150,
+   "hash": "a866f2ce997cd348",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 151,
+   "hash": "fdf49480188bd06b",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 152,
+   "hash": "cc4e908ae131f98f",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 153,
+   "hash": "001c125530607e17",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 154,
+   "hash": "29d6b2b690135ba0",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 155,
+   "hash": "480f0025de832468",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 156,
+   "hash": "46487361c3b087f2",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 157,
+   "hash": "7fce746df4636b05",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 158,
+   "hash": "135aff066c3e64f9",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 159,
+   "hash": "c3d3ad40463d6317",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 160,
+   "hash": "2e264aea89945462",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 161,
+   "hash": "b14261e6a7a15085",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 162,
+   "hash": "c394728b6c43d311",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 163,
+   "hash": "45968d94145f9955",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 164,
+   "hash": "c96c2afca8f3e8e7",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 165,
+   "hash": "deff8f98c9c67ad9",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 166,
+   "hash": "a152a80f8c8bc214",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 167,
+   "hash": "ecc35a0de3c2f010",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 168,
+   "hash": "850cf06fb0bab018",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 169,
+   "hash": "fa10c84092c96669",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 170,
+   "hash": "7dd3911f22f3867f",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 171,
+   "hash": "7d1698c42c962573",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 172,
+   "hash": "9870160050528398",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 173,
+   "hash": "52274d936268303b",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 174,
+   "hash": "02ad386f2e1d4b47",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 175,
+   "hash": "4c9f7e81294512c0",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 176,
+   "hash": "02167733b52320ce",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 177,
+   "hash": "c8e45b7eaa378890",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 178,
+   "hash": "9533cd22fc0829e7",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 179,
+   "hash": "8576fa465c01ff45",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 180,
+   "hash": "de1bdb127422eb95",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 181,
+   "hash": "dc744a3fd92255cd",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 182,
+   "hash": "a5750826186b21e4",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 183,
+   "hash": "f3462fda5ca7d87b",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 184,
+   "hash": "1ce9e61d3322c492",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 185,
+   "hash": "1fbe8cf0ce8b3dc9",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 186,
+   "hash": "7c24fc8332e2713a",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 187,
+   "hash": "344d7bf176457d9d",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 188,
+   "hash": "e9fa23bd180fee3e",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 189,
+   "hash": "2975935d81bfdcb8",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 190,
+   "hash": "f73d6ec62bbed939",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 191,
+   "hash": "b27e1a351ab94307",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 192,
+   "hash": "0d92163f85f0d872",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 193,
+   "hash": "c93612cf426d94d6",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 194,
+   "hash": "e4c277510f78bdcf",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 195,
+   "hash": "eb25f0b53779b0f5",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 196,
+   "hash": "4354e92488f77700",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": true,
+   "wrong_by_exact_match": true
+  },
+  {
+   "id": 197,
+   "hash": "b2fef00c96caea4e",
+   "data": "triviaqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  },
+  {
+   "id": 198,
+   "hash": "4e2b7f97efcc956f",
+   "data": "popqa",
+   "times_drawn": 1,
+   "wrong_by_judge": false,
+   "wrong_by_exact_match": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+Not pre-specified.  useful = calls avoided >= 0.10, correct >= 0.93 of the reference 'score + confidence', some answer delivered.  Strong signals, target 0.30.
+
+p143, exact match                        | score filter, then confidence          | triviaqa useful in 2 of 8 | calls avoided 0.094 to 0.219 | correct over the reference 0.890 to 1.007 | error 0.227 to 0.247
+p143, exact match                        | score filter, then confidence          | popqa    useful in 4 of 8 | calls avoided 0.389 to 0.607 | correct over the reference 0.883 to 1.117 | error 0.174 to 0.263
+p143, exact match                        | score filter, then score + confidence  | triviaqa useful in 4 of 8 | calls avoided 0.094 to 0.214 | correct over the reference 0.922 to 0.977 | error 0.225 to 0.252
+p143, exact match                        | score filter, then score + confidence  | popqa    useful in 5 of 8 | calls avoided 0.497 to 0.604 | correct over the reference 0.827 to 0.976 | error 0.171 to 0.226
+
+p157, judge                              | score filter, then confidence          | triviaqa useful in 4 of 8 | calls avoided 0.096 to 0.106 | correct over the reference 0.945 to 0.962 | error 0.155 to 0.209
+p157, judge                              | score filter, then confidence          | popqa    useful in 3 of 8 | calls avoided 0.487 to 0.606 | correct over the reference 0.880 to 0.969 | error 0.213 to 0.249
+p157, judge                              | score filter, then score + confidence  | triviaqa useful in 4 of 8 | calls avoided 0.096 to 0.106 | correct over the reference 0.945 to 0.962 | error 0.155 to 0.209
+p157, judge                              | score filter, then score + confidence  | popqa    useful in 8 of 8 | calls avoided 0.309 to 0.501 | correct over the reference 0.936 to 1.020 | error 0.213 to 0.245
+
+p160, judge, without the repeated texts  | score filter, then confidence          | triviaqa useful in 4 of 8 | calls avoided 0.096 to 0.106 | correct over the reference 0.945 to 0.962 | error 0.155 to 0.209
+p160, judge, without the repeated texts  | score filter, then confidence          | popqa    useful in 3 of 8 | calls avoided 0.470 to 0.589 | correct over the reference 0.875 to 0.967 | error 0.209 to 0.243
+p160, judge, without the repeated texts  | score filter, then score + confidence  | triviaqa useful in 4 of 8 | calls avoided 0.096 to 0.106 | correct over the reference 0.945 to 0.962 | error 0.155 to 0.209
+p160, judge, without the repeated texts  | score filter, then score + confidence  | popqa    useful in 8 of 8 | calls avoided 0.294 to 0.482 | correct over the reference 0.937 to 1.021 | error 0.211 to 0.243
+

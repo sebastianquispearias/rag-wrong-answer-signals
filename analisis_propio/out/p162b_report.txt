@@ -1,0 +1,45 @@
+MiniLM-L6, Qwen2.5-7B, 5 passages; label of the judge; intervals from 2,000 resamples of questions.
+
+== popqa: 221 questions ==
+gate: the answer to the original prompt is the stored one in 1.0000; the judge accepts it in 1.0000
+reading 1, share of wrong answers: original 0.0000, control 0.1041, without the evidence 0.7602; rise over the control +0.6561 [+0.5882, +0.7195]; the intervention is VALID (needs at least +0.30)
+  prompt without_evidence: 168 answers become wrong, 53 stay right
+    become wrong reader confidence        original 0.9748  intervened 0.9001  mean drop +0.0748 [+0.0515, +0.1003]  -> reading 2: PARTIAL (below 0.05 / above 0.15)
+    become wrong first score              original 6.8719  intervened 5.8373  mean drop +1.0346 [+0.8290, +1.2446]
+    become wrong mean of the five scores  original 5.3002  intervened 4.7892  mean drop +0.5110 [+0.4518, +0.5710]
+    stay right   reader confidence        original 0.9792  intervened 0.9439  mean drop +0.0353 [+0.0098, +0.0642]
+    stay right   first score              original 6.8082  intervened 6.2368  mean drop +0.5714 [+0.3039, +0.8832]
+    stay right   mean of the five scores  original 4.9361  intervened 4.4550  mean drop +0.4811 [+0.3478, +0.6275]
+  prompt control: 23 answers become wrong, 198 stay right
+    become wrong reader confidence        original 0.9464  intervened 0.8594  mean drop +0.0869 [+0.0029, +0.1873]
+    become wrong first score              original 6.8286  intervened 6.8286  mean drop +0.0000 [+0.0000, +0.0000]
+    become wrong mean of the five scores  original 5.8532  intervened 5.7733  mean drop +0.0799 [+0.0561, +0.1075]
+    stay right   reader confidence        original 0.9793  intervened 0.9783  mean drop +0.0010 [-0.0057, +0.0079]
+    stay right   first score              original 6.8599  intervened 6.8599  mean drop +0.0000 [+0.0000, +0.0000]
+    stay right   mean of the five scores  original 5.1385  intervened 5.0662  mean drop +0.0722 [+0.0602, +0.0861]
+reading 4, AUROC for separating the 168 prompts without the evidence that end wrong from the 221 original ones (all right):
+    reader confidence        0.7395
+    first score              0.6841
+    mean of the five scores  0.5864
+
+== triviaqa: 259 questions ==
+gate: the answer to the original prompt is the stored one in 0.9961; the judge accepts it in 1.0000
+reading 1, share of wrong answers: original 0.0000, control 0.0656, without the evidence 0.6525; rise over the control +0.5869 [+0.5290, +0.6486]; the intervention is VALID (needs at least +0.30)
+  prompt without_evidence: 169 answers become wrong, 90 stay right
+    become wrong reader confidence        original 0.9721  intervened 0.8804  mean drop +0.0917 [+0.0672, +0.1178]  -> reading 2: PARTIAL (below 0.05 / above 0.15)
+    become wrong first score              original 4.9739  intervened 3.6964  mean drop +1.2775 [+1.0201, +1.5541]
+    become wrong mean of the five scores  original 3.0852  intervened 2.5040  mean drop +0.5812 [+0.5111, +0.6483]
+    stay right   reader confidence        original 0.9561  intervened 0.9277  mean drop +0.0284 [-0.0005, +0.0576]
+    stay right   first score              original 5.4224  intervened 5.0242  mean drop +0.3982 [+0.2159, +0.6502]
+    stay right   mean of the five scores  original 4.0309  intervened 3.6714  mean drop +0.3595 [+0.2963, +0.4341]
+  prompt control: 17 answers become wrong, 242 stay right
+    become wrong reader confidence        original 0.8801  intervened 0.8185  mean drop +0.0617 [-0.0488, +0.1696]
+    become wrong first score              original 4.4211  intervened 4.4211  mean drop +0.0000 [+0.0000, +0.0000]
+    become wrong mean of the five scores  original 2.8667  intervened 2.7807  mean drop +0.0860 [+0.0487, +0.1341]
+    stay right   reader confidence        original 0.9726  intervened 0.9726  mean drop +0.0000 [-0.0064, +0.0066]
+    stay right   first score              original 5.1796  intervened 5.1796  mean drop +0.0000 [+0.0000, +0.0000]
+    stay right   mean of the five scores  original 3.4522  intervened 3.3805  mean drop +0.0717 [+0.0620, +0.0822]
+reading 4, AUROC for separating the 169 prompts without the evidence that end wrong from the 259 original ones (all right):
+    reader confidence        0.7487
+    first score              0.6416
+    mean of the five scores  0.5832

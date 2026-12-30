@@ -1,0 +1,55 @@
+
+== all 167 rows (gate: the counts quoted before) ==
+  rows: 167
+  temperature, dispersion minus deterministic: equivalent 18, higher 25, lower 5, difference smaller than the margin 1, no difference detected 118; median +0.0028
+  temperature, dispersion minus predicted dispersion: equivalent 91, higher 8, difference smaller than the margin 3, no difference detected 65; median +0.0008
+  isotonic, dispersion minus deterministic: equivalent 57, higher 6, difference smaller than the margin 5, no difference detected 99; median +0.0004
+  isotonic, dispersion minus predicted dispersion: equivalent 116, no difference detected 51; median +0.0002
+  platt lowers the ERCE of the temperature by 0.005 or more: deterministic 0, dispersion 17
+  isotonic lowers the ERCE of the temperature by 0.005 or more: deterministic 38, dispersion 61
+  rows with a median temperature at the first bound: 11, through the dispersion 11, through the deterministic score 0
+  rows whose reading of dispersion against deterministic changes with the wider bound: 5
+
+== 143 rows, without the evidential head ==
+  rows: 143
+  temperature, dispersion minus deterministic: equivalent 6, higher 18, lower 5, difference smaller than the margin 1, no difference detected 113; median +0.0028
+  temperature, dispersion minus predicted dispersion: equivalent 72, higher 6, difference smaller than the margin 3, no difference detected 62; median +0.0011
+  isotonic, dispersion minus deterministic: equivalent 36, higher 6, difference smaller than the margin 5, no difference detected 96; median +0.0006
+  isotonic, dispersion minus predicted dispersion: equivalent 96, no difference detected 47; median +0.0002
+  platt lowers the ERCE of the temperature by 0.005 or more: deterministic 0, dispersion 13
+  isotonic lowers the ERCE of the temperature by 0.005 or more: deterministic 14, dispersion 37
+  rows with a median temperature at the first bound: 11, through the dispersion 11, through the deterministic score 0
+  rows whose reading of dispersion against deterministic changes with the wider bound: 3
+
+== isotonic regression, 143 rows: rows where the dispersion is lower (better) than the deterministic score ==
+  Brier score 61 of 143, median difference +0.00060; logarithmic loss 62 of 143, median difference +0.00172; ERCE 56 of 143, median difference +0.00063
+  BERT-L2              ens                rows  6: Brier lower in  5 (median -0.00217), logarithmic loss lower in  4 (median -0.00422)
+  BERT-L2              full_B             rows  6: Brier lower in  5 (median -0.00101), logarithmic loss lower in  4 (median -0.00270)
+  BERT-L2              full_D             rows  6: Brier lower in  4 (median -0.00122), logarithmic loss lower in  3 (median -0.00125)
+  BERT-L2              head               rows 16: Brier lower in  3 (median +0.00256), logarithmic loss lower in  5 (median +0.00396)
+  BERT-L4              full_B             rows 12: Brier lower in 12 (median -0.00275), logarithmic loss lower in 10 (median -0.00717)
+  BERT-L4              full_D             rows 11: Brier lower in 11 (median -0.00357), logarithmic loss lower in 10 (median -0.00938)
+  BERT-L4              head               rows 17: Brier lower in  3 (median +0.00422), logarithmic loss lower in  6 (median +0.00632)
+  MiniLM-L6            dropout            rows 12: Brier lower in  5 (median +0.00222), logarithmic loss lower in  6 (median +0.00007)
+  MiniLM-L6            laplace-bernoulli  rows 12: Brier lower in  0 (median +0.00650), logarithmic loss lower in  0 (median +0.02936)
+  MiniLM-L6            laplace-unit       rows 12: Brier lower in  6 (median -0.00011), logarithmic loss lower in  7 (median -0.00033)
+  bge-reranker-v2-m3   dropout            rows  9: Brier lower in  2 (median +0.00131), logarithmic loss lower in  3 (median +0.00495)
+  bge-reranker-v2-m3   laplace-bernoulli  rows 12: Brier lower in  2 (median +0.00140), logarithmic loss lower in  2 (median +0.00526)
+  bge-reranker-v2-m3   laplace-unit       rows 12: Brier lower in  3 (median +0.00066), logarithmic loss lower in  2 (median +0.00302)
+
+composition of the 143 rows:
+model               method           
+BERT-L2             ens                   6
+                    full_B                6
+                    full_D                6
+                    head                 16
+BERT-L4             full_B               12
+                    full_D               11
+                    head                 17
+MiniLM-L6           dropout              12
+                    laplace-bernoulli    12
+                    laplace-unit         12
+bge-reranker-v2-m3  dropout               9
+                    laplace-bernoulli    12
+                    laplace-unit         12
+collections: ['dbpedia-entity', 'miracl-en', 'robust04-all', 'scidocs', 'trec-covid', 'trec-news-all', 'trecdl19', 'trecdl20'] | readings: {'standard': 93, 'strict': 50}

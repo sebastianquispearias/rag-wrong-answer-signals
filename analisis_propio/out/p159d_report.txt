@@ -1,0 +1,35 @@
+conditions: 16 with all records, 16 with first texts; TriviaQA (no repeated text): largest absolute difference with the rows of p159c 0 over 80 rows
+GATE PASSED
+
+NOT PLANNED. PopQA, everything fitted inside each first stage, all records -> records that are the first occurrence of their question text. Reader Qwen2.5-7B, label of the judge.
+
+== first stage: dense ==
+  reader set over the mean log-probability     higher 4, lower 0, equivalent 0 of 4 (mean +0.0335)  ->  higher 4, lower 0, equivalent 0 of 4 (mean +0.0322)
+  reader set minus set before generation       higher 0, lower 3, equivalent 0 of 4 (mean -0.0440)  ->  higher 0, lower 3, equivalent 0 of 4 (mean -0.0432)
+  both sets over the reader set                higher 4, lower 0, equivalent 0 of 4 (mean +0.0721)  ->  higher 4, lower 0, equivalent 0 of 4 (mean +0.0712)
+  public over the set before generation        higher 0, lower 0, equivalent 4 of 4 (mean +0.0009)  ->  higher 0, lower 0, equivalent 4 of 4 (mean +0.0010)
+  laplace over the set before generation       higher 0, lower 0, equivalent 4 of 4 (mean +0.0032)  ->  higher 0, lower 0, equivalent 4 of 4 (mean +0.0029)
+  laplace_unit over the set before generation  higher 0, lower 0, equivalent 2 of 4 (mean +0.0039)  ->  higher 0, lower 0, equivalent 3 of 4 (mean +0.0033)
+  decision, reference: confidence                    pooled error above 0.3 in 0 of 4 (largest 0.2363)  ->  0 of 4 (largest 0.2317); calls avoided 0.000 -> 0.000; correct 0.153 -> 0.166; splits above the target, largest share 0.02 -> 0.02
+  decision, reference: score + confidence            pooled error above 0.3 in 0 of 4 (largest 0.2265)  ->  0 of 4 (largest 0.2296); calls avoided 0.000 -> 0.000; correct 0.342 -> 0.351; splits above the target, largest share 0.01 -> 0.01
+  decision, score filter, then confidence            pooled error above 0.3 in 0 of 4 (largest 0.2259)  ->  0 of 4 (largest 0.2238); calls avoided 0.505 -> 0.501; correct 0.323 -> 0.330; splits above the target, largest share 0.01 -> 0.01
+  decision, score filter, then score + confidence    pooled error above 0.3 in 0 of 4 (largest 0.2225)  ->  0 of 4 (largest 0.2196); calls avoided 0.494 -> 0.480; correct 0.324 -> 0.332; splits above the target, largest share 0.00 -> 0.01
+
+== first stage: hybrid ==
+  reader set over the mean log-probability     higher 4, lower 0, equivalent 0 of 4 (mean +0.0403)  ->  higher 4, lower 0, equivalent 0 of 4 (mean +0.0389)
+  reader set minus set before generation       higher 0, lower 3, equivalent 0 of 4 (mean -0.0281)  ->  higher 0, lower 2, equivalent 0 of 4 (mean -0.0271)
+  both sets over the reader set                higher 4, lower 0, equivalent 0 of 4 (mean +0.0653)  ->  higher 4, lower 0, equivalent 0 of 4 (mean +0.0650)
+  public over the set before generation        higher 0, lower 0, equivalent 4 of 4 (mean +0.0022)  ->  higher 0, lower 0, equivalent 4 of 4 (mean +0.0023)
+  laplace over the set before generation       higher 0, lower 0, equivalent 3 of 4 (mean +0.0033)  ->  higher 0, lower 0, equivalent 3 of 4 (mean +0.0028)
+  laplace_unit over the set before generation  higher 1, lower 0, equivalent 2 of 4 (mean +0.0050)  ->  higher 0, lower 0, equivalent 3 of 4 (mean +0.0040)
+  decision, reference: confidence                    pooled error above 0.3 in 0 of 4 (largest 0.2390)  ->  0 of 4 (largest 0.2414); calls avoided 0.000 -> 0.000; correct 0.224 -> 0.244; splits above the target, largest share 0.04 -> 0.02
+  decision, reference: score + confidence            pooled error above 0.3 in 0 of 4 (largest 0.2300)  ->  0 of 4 (largest 0.2301); calls avoided 0.000 -> 0.000; correct 0.377 -> 0.387; splits above the target, largest share 0.02 -> 0.01
+  decision, score filter, then confidence            pooled error above 0.3 in 0 of 4 (largest 0.2241)  ->  0 of 4 (largest 0.2247); calls avoided 0.462 -> 0.454; correct 0.352 -> 0.362; splits above the target, largest share 0.01 -> 0.01
+  decision, score filter, then score + confidence    pooled error above 0.3 in 0 of 4 (largest 0.2215)  ->  0 of 4 (largest 0.2231); calls avoided 0.434 -> 0.426; correct 0.360 -> 0.368; splits above the target, largest share 0.01 -> 0.01
+
+detection rows of PopQA whose label changes: 4 of 48
+ stage reranker  k                                        name   delta      lo      hi                            reading  delta_first  lo_first  hi_first                      reading_first
+ dense    bgem3 10 laplace_unit over the set before generation  0.0066  0.0029  0.0103 difference smaller than the margin       0.0052    0.0018    0.0085                         equivalent
+hybrid    bgem3 10 laplace_unit over the set before generation  0.0114  0.0065  0.0165                             higher       0.0093    0.0046    0.0141 difference smaller than the margin
+hybrid    bgem3  5 laplace_unit over the set before generation  0.0063  0.0028  0.0101 difference smaller than the margin       0.0045    0.0011    0.0081                         equivalent
+hybrid  minilm6  5      reader set minus set before generation -0.0232 -0.0439 -0.0007                              lower      -0.0212   -0.0446    0.0010             no difference detected

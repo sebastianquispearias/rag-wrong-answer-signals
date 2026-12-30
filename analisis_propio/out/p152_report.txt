@@ -1,0 +1,107 @@
+DeclineCraft, reader Qwen2.5-7B; label: the question is unanswerable (300 of 1,000)
+
+bgem3, first 5 passages
+  [auroc     ] best score (low = unanswerable)                                        0.8928
+  [auroc     ] three score signals                                                    0.8919
+  [auroc     ] stronger control                                                       0.8957
+  [auroc     ] reader confidence (low = unanswerable)                                 0.6520
+  [auroc     ] five reader signals                                                    0.6880
+  [auroc     ] stronger control + five reader signals                                 0.9122
+  [auroc     ] public: control                                                        0.8949
+  [auroc     ] public: control + dispersion                                           0.8936
+  [auroc     ] laplace: control                                                       0.8956
+  [auroc     ] laplace: control + dispersion                                          0.8990
+  [auroc     ] laplace_unit: control                                                  0.8956
+  [auroc     ] laplace_unit: control + dispersion                                     0.8980
+  [difference] stronger control over the three score signals                          +0.0038 [-0.0075, +0.0155] no difference detected
+  [difference] five reader signals over the stronger control                          -0.2077 [-0.2480, -0.1683] lower
+  [difference] stronger control + reader signals over the reader signals              +0.2242 [+0.1910, +0.2586] higher
+  [difference] dispersion of public over the stronger control                         -0.0014 [-0.0031, +0.0003] equivalent
+  [difference] dispersion of laplace over the stronger control                        +0.0034 [-0.0023, +0.0093] equivalent
+  [difference] dispersion of laplace_unit over the stronger control                   +0.0024 [-0.0033, +0.0082] equivalent
+  [reader    ] share of unanswerable questions with an answer that does not decline   0.9967
+  [reader    ] share of answerable questions with an answer that declines             0.0000
+  [filter    ] unanswerable questions stopped before the reader                       0.3912
+  [filter    ] answerable questions stopped (bound 0.10)                              0.0327
+  [filter    ] splits where a cut passes                                              1.0000
+  [filter    ] splits where more than 0.10 of the answerable are stopped              0.0000
+
+bgem3, first 10 passages
+  [auroc     ] best score (low = unanswerable)                                        0.8928
+  [auroc     ] three score signals                                                    0.8921
+  [auroc     ] stronger control                                                       0.8935
+  [auroc     ] reader confidence (low = unanswerable)                                 0.6200
+  [auroc     ] five reader signals                                                    0.6751
+  [auroc     ] stronger control + five reader signals                                 0.9088
+  [auroc     ] public: control                                                        0.8936
+  [auroc     ] public: control + dispersion                                           0.8930
+  [auroc     ] laplace: control                                                       0.8935
+  [auroc     ] laplace: control + dispersion                                          0.8977
+  [auroc     ] laplace_unit: control                                                  0.8935
+  [auroc     ] laplace_unit: control + dispersion                                     0.8978
+  [difference] stronger control over the three score signals                          +0.0013 [-0.0105, +0.0131] no difference detected
+  [difference] five reader signals over the stronger control                          -0.2183 [-0.2602, -0.1767] lower
+  [difference] stronger control + reader signals over the reader signals              +0.2337 [+0.1973, +0.2700] higher
+  [difference] dispersion of public over the stronger control                         -0.0006 [-0.0028, +0.0018] equivalent
+  [difference] dispersion of laplace over the stronger control                        +0.0042 [-0.0014, +0.0101] no difference detected
+  [difference] dispersion of laplace_unit over the stronger control                   +0.0043 [-0.0013, +0.0100] no difference detected
+  [reader    ] share of unanswerable questions with an answer that does not decline   1.0000
+  [reader    ] share of answerable questions with an answer that declines             0.0000
+  [filter    ] unanswerable questions stopped before the reader                       0.3948
+  [filter    ] answerable questions stopped (bound 0.10)                              0.0331
+  [filter    ] splits where a cut passes                                              1.0000
+  [filter    ] splits where more than 0.10 of the answerable are stopped              0.0000
+
+minilm6, first 5 passages
+  [auroc     ] best score (low = unanswerable)                                        0.6064
+  [auroc     ] three score signals                                                    0.6091
+  [auroc     ] stronger control                                                       0.7104
+  [auroc     ] reader confidence (low = unanswerable)                                 0.6193
+  [auroc     ] five reader signals                                                    0.6648
+  [auroc     ] stronger control + five reader signals                                 0.7608
+  [auroc     ] public: control                                                        0.7112
+  [auroc     ] public: control + dispersion                                           0.7167
+  [auroc     ] laplace: control                                                       0.7102
+  [auroc     ] laplace: control + dispersion                                          0.7082
+  [auroc     ] laplace_unit: control                                                  0.7102
+  [auroc     ] laplace_unit: control + dispersion                                     0.7074
+  [difference] stronger control over the three score signals                          +0.1013 [+0.0637, +0.1405] higher
+  [difference] five reader signals over the stronger control                          -0.0456 [-0.0949, +0.0037] no difference detected
+  [difference] stronger control + reader signals over the reader signals              +0.0960 [+0.0610, +0.1306] higher
+  [difference] dispersion of public over the stronger control                         +0.0055 [-0.0013, +0.0121] no difference detected
+  [difference] dispersion of laplace over the stronger control                        -0.0020 [-0.0054, +0.0012] equivalent
+  [difference] dispersion of laplace_unit over the stronger control                   -0.0029 [-0.0077, +0.0017] equivalent
+  [reader    ] share of unanswerable questions with an answer that does not decline   1.0000
+  [reader    ] share of answerable questions with an answer that declines             0.0000
+  [filter    ] unanswerable questions stopped before the reader                       0.0325
+  [filter    ] answerable questions stopped (bound 0.10)                              0.0125
+  [filter    ] splits where a cut passes                                              0.1900
+  [filter    ] splits where more than 0.10 of the answerable are stopped              0.0100
+
+minilm6, first 10 passages
+  [auroc     ] best score (low = unanswerable)                                        0.6064
+  [auroc     ] three score signals                                                    0.6088
+  [auroc     ] stronger control                                                       0.7077
+  [auroc     ] reader confidence (low = unanswerable)                                 0.6147
+  [auroc     ] five reader signals                                                    0.6756
+  [auroc     ] stronger control + five reader signals                                 0.7569
+  [auroc     ] public: control                                                        0.7063
+  [auroc     ] public: control + dispersion                                           0.7142
+  [auroc     ] laplace: control                                                       0.7075
+  [auroc     ] laplace: control + dispersion                                          0.7056
+  [auroc     ] laplace_unit: control                                                  0.7075
+  [auroc     ] laplace_unit: control + dispersion                                     0.7050
+  [difference] stronger control over the three score signals                          +0.0989 [+0.0590, +0.1384] higher
+  [difference] five reader signals over the stronger control                          -0.0322 [-0.0800, +0.0164] no difference detected
+  [difference] stronger control + reader signals over the reader signals              +0.0813 [+0.0469, +0.1141] higher
+  [difference] dispersion of public over the stronger control                         +0.0079 [+0.0004, +0.0153] difference smaller than the margin
+  [difference] dispersion of laplace over the stronger control                        -0.0019 [-0.0054, +0.0015] equivalent
+  [difference] dispersion of laplace_unit over the stronger control                   -0.0025 [-0.0091, +0.0037] equivalent
+  [reader    ] share of unanswerable questions with an answer that does not decline   1.0000
+  [reader    ] share of answerable questions with an answer that declines             0.0000
+  [filter    ] unanswerable questions stopped before the reader                       0.0352
+  [filter    ] answerable questions stopped (bound 0.10)                              0.0132
+  [filter    ] splits where a cut passes                                              0.2100
+  [filter    ] splits where more than 0.10 of the answerable are stopped              0.0000
+
+reading of the note: the filter serves (stops at least a quarter of the unanswerable in both re-rankers): False | AUROC of the best score below 0.6 somewhere: False

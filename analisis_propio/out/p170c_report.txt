@@ -1,0 +1,160 @@
+
+gemma2 nq k=5 label exact match: 1865 questions, wrong 0.4660; AUROC conf 0.7364, score 0.6180, reader 0.7500, before 0.6045, both 0.7461
+  without the 2 empty answers: 1863 questions, wrong 0.4654; AUROC conf 0.7381, score 0.6173, reader 0.7548, before 0.6044, both 0.7499
+  1. mean log-probability minus score signals: +0.1184 [+0.0889, +0.1474] higher  |  without empty +0.1208 [+0.0908, +0.1498] higher
+  2. reader set minus mean log-probability: +0.0136 [+0.0041, +0.0227] higher  |  without empty +0.0167 [+0.0067, +0.0269] higher
+  3. reader set minus strong set before generation: +0.1454 [+0.1144, +0.1756] higher  |  without empty +0.1504 [+0.1193, +0.1810] higher
+     both sets minus reader set: -0.0039 [-0.0146, +0.0067] no difference detected  |  without empty -0.0049 [-0.0151, +0.0051] no difference detected
+
+gemma2 nq k=5 label judge: 1865 questions, wrong 0.1845; AUROC conf 0.6996, score 0.6450, reader 0.7269, before 0.6257, both 0.7173
+  without the 2 empty answers: 1863 questions, wrong 0.1846; AUROC conf 0.6992, score 0.6458, reader 0.7265, before 0.6266, both 0.7168
+  empty answers accepted by the judge: 2 of 2
+  1. mean log-probability minus score signals: +0.0546 [+0.0176, +0.0924] higher  |  without empty +0.0534 [+0.0162, +0.0907] higher
+  2. reader set minus mean log-probability: +0.0273 [+0.0110, +0.0440] higher  |  without empty +0.0273 [+0.0117, +0.0427] higher
+  3. reader set minus strong set before generation: +0.1012 [+0.0610, +0.1408] higher  |  without empty +0.0999 [+0.0598, +0.1391] higher
+     both sets minus reader set: -0.0095 [-0.0297, +0.0117] no difference detected  |  without empty -0.0097 [-0.0298, +0.0106] no difference detected
+
+gemma2 nq k=10 label exact match: 1865 questions, wrong 0.4665; AUROC conf 0.7421, score 0.6025, reader 0.7629, before 0.6041, both 0.7587
+  without the 0 empty answers: 1865 questions, wrong 0.4665; AUROC conf 0.7421, score 0.6025, reader 0.7629, before 0.6041, both 0.7587
+  1. mean log-probability minus score signals: +0.1396 [+0.1112, +0.1679] higher  |  without empty +0.1396 [+0.1097, +0.1682] higher
+  2. reader set minus mean log-probability: +0.0209 [+0.0105, +0.0315] higher  |  without empty +0.0209 [+0.0094, +0.0317] higher
+  3. reader set minus strong set before generation: +0.1588 [+0.1267, +0.1891] higher  |  without empty +0.1588 [+0.1248, +0.1902] higher
+     both sets minus reader set: -0.0042 [-0.0141, +0.0061] no difference detected  |  without empty -0.0042 [-0.0144, +0.0065] no difference detected
+
+gemma2 nq k=10 label judge: 1865 questions, wrong 0.1780; AUROC conf 0.7010, score 0.6445, reader 0.7506, before 0.6459, both 0.7524
+  without the 0 empty answers: 1865 questions, wrong 0.1780; AUROC conf 0.7010, score 0.6445, reader 0.7506, before 0.6459, both 0.7524
+  empty answers accepted by the judge: 0 of 0
+  1. mean log-probability minus score signals: +0.0565 [+0.0180, +0.0931] higher  |  without empty +0.0565 [+0.0185, +0.0938] higher
+  2. reader set minus mean log-probability: +0.0497 [+0.0294, +0.0693] higher  |  without empty +0.0497 [+0.0294, +0.0691] higher
+  3. reader set minus strong set before generation: +0.1047 [+0.0653, +0.1421] higher  |  without empty +0.1047 [+0.0671, +0.1426] higher
+     both sets minus reader set: +0.0018 [-0.0152, +0.0196] no difference detected  |  without empty +0.0018 [-0.0158, +0.0192] no difference detected
+
+gemma2 hotpotqa k=5 label exact match: 6285 questions, wrong 0.5636; AUROC conf 0.6649, score 0.5386, reader 0.7171, before 0.5897, both 0.7197
+  without the 29 empty answers: 6256 questions, wrong 0.5615; AUROC conf 0.6704, score 0.5384, reader 0.7286, before 0.5888, both 0.7306
+  1. mean log-probability minus score signals: +0.1263 [+0.1071, +0.1456] higher  |  without empty +0.1319 [+0.1118, +0.1502] higher
+  2. reader set minus mean log-probability: +0.0522 [+0.0427, +0.0617] higher  |  without empty +0.0583 [+0.0481, +0.0690] higher
+  3. reader set minus strong set before generation: +0.1274 [+0.1092, +0.1452] higher  |  without empty +0.1399 [+0.1218, +0.1570] higher
+     both sets minus reader set: +0.0026 [-0.0038, +0.0086] equivalent  |  without empty +0.0020 [-0.0031, +0.0072] equivalent
+
+gemma2 hotpotqa k=5 label judge: 6285 questions, wrong 0.3096; AUROC conf 0.7062, score 0.5531, reader 0.7741, before 0.6263, both 0.7820
+  without the 29 empty answers: 6256 questions, wrong 0.3090; AUROC conf 0.7098, score 0.5528, reader 0.7873, before 0.6253, both 0.7929
+  empty answers accepted by the judge: 16 of 29
+  1. mean log-probability minus score signals: +0.1531 [+0.1336, +0.1718] higher  |  without empty +0.1571 [+0.1378, +0.1765] higher
+  2. reader set minus mean log-probability: +0.0679 [+0.0586, +0.0768] higher  |  without empty +0.0775 [+0.0680, +0.0876] higher
+  3. reader set minus strong set before generation: +0.1478 [+0.1296, +0.1666] higher  |  without empty +0.1619 [+0.1440, +0.1795] higher
+     both sets minus reader set: +0.0079 [+0.0020, +0.0135] difference smaller than the margin  |  without empty +0.0056 [+0.0006, +0.0108] difference smaller than the margin
+
+gemma2 hotpotqa k=10 label exact match: 6285 questions, wrong 0.5583; AUROC conf 0.6718, score 0.5065, reader 0.7288, before 0.5868, both 0.7319
+  without the 6 empty answers: 6279 questions, wrong 0.5579; AUROC conf 0.6730, score 0.5067, reader 0.7309, before 0.5869, both 0.7355
+  1. mean log-probability minus score signals: +0.1653 [+0.1467, +0.1836] higher  |  without empty +0.1663 [+0.1473, +0.1850] higher
+  2. reader set minus mean log-probability: +0.0570 [+0.0475, +0.0666] higher  |  without empty +0.0580 [+0.0477, +0.0685] higher
+  3. reader set minus strong set before generation: +0.1419 [+0.1251, +0.1591] higher  |  without empty +0.1440 [+0.1266, +0.1617] higher
+     both sets minus reader set: +0.0031 [-0.0023, +0.0086] equivalent  |  without empty +0.0046 [-0.0007, +0.0096] equivalent
+
+gemma2 hotpotqa k=10 label judge: 6285 questions, wrong 0.3069; AUROC conf 0.7102, score 0.5355, reader 0.7907, before 0.6225, both 0.7949
+  without the 6 empty answers: 6279 questions, wrong 0.3069; AUROC conf 0.7107, score 0.5359, reader 0.7917, before 0.6227, both 0.7963
+  empty answers accepted by the judge: 4 of 6
+  1. mean log-probability minus score signals: +0.1747 [+0.1550, +0.1939] higher  |  without empty +0.1748 [+0.1567, +0.1946] higher
+  2. reader set minus mean log-probability: +0.0804 [+0.0703, +0.0910] higher  |  without empty +0.0810 [+0.0708, +0.0909] higher
+  3. reader set minus strong set before generation: +0.1682 [+0.1502, +0.1855] higher  |  without empty +0.1690 [+0.1496, +0.1866] higher
+     both sets minus reader set: +0.0043 [-0.0008, +0.0095] equivalent  |  without empty +0.0046 [-0.0005, +0.0098] equivalent
+
+gemma2 triviaqa k=5 label exact match: 3000 questions, wrong 0.3367; AUROC conf 0.7617, score 0.6482, reader 0.8099, before 0.6508, both 0.8088
+  without the 10 empty answers: 2990 questions, wrong 0.3344; AUROC conf 0.7693, score 0.6454, reader 0.8226, before 0.6477, both 0.8193
+  1. mean log-probability minus score signals: +0.1134 [+0.0895, +0.1383] higher  |  without empty +0.1239 [+0.0992, +0.1481] higher
+  2. reader set minus mean log-probability: +0.0483 [+0.0377, +0.0592] higher  |  without empty +0.0533 [+0.0424, +0.0648] higher
+  3. reader set minus strong set before generation: +0.1592 [+0.1355, +0.1829] higher  |  without empty +0.1750 [+0.1516, +0.1990] higher
+     both sets minus reader set: -0.0012 [-0.0078, +0.0053] equivalent  |  without empty -0.0034 [-0.0086, +0.0018] equivalent
+
+gemma2 triviaqa k=5 label judge: 3000 questions, wrong 0.2040; AUROC conf 0.7580, score 0.6924, reader 0.8133, before 0.7268, both 0.8309
+  without the 10 empty answers: 2990 questions, wrong 0.2037; AUROC conf 0.7611, score 0.6926, reader 0.8217, before 0.7273, both 0.8376
+  empty answers accepted by the judge: 7 of 10
+  1. mean log-probability minus score signals: +0.0657 [+0.0395, +0.0934] higher  |  without empty +0.0685 [+0.0426, +0.0943] higher
+  2. reader set minus mean log-probability: +0.0552 [+0.0433, +0.0679] higher  |  without empty +0.0606 [+0.0476, +0.0740] higher
+  3. reader set minus strong set before generation: +0.0865 [+0.0617, +0.1114] higher  |  without empty +0.0944 [+0.0694, +0.1194] higher
+     both sets minus reader set: +0.0176 [+0.0067, +0.0280] higher  |  without empty +0.0159 [+0.0058, +0.0258] higher
+
+gemma2 triviaqa k=10 label exact match: 3000 questions, wrong 0.3230; AUROC conf 0.7611, score 0.6361, reader 0.8151, before 0.6340, both 0.8076
+  without the 3 empty answers: 2997 questions, wrong 0.3223; AUROC conf 0.7635, score 0.6352, reader 0.8202, before 0.6329, both 0.8129
+  1. mean log-probability minus score signals: +0.1250 [+0.0997, +0.1497] higher  |  without empty +0.1282 [+0.1043, +0.1542] higher
+  2. reader set minus mean log-probability: +0.0540 [+0.0432, +0.0653] higher  |  without empty +0.0567 [+0.0455, +0.0689] higher
+  3. reader set minus strong set before generation: +0.1811 [+0.1556, +0.2065] higher  |  without empty +0.1873 [+0.1632, +0.2116] higher
+     both sets minus reader set: -0.0075 [-0.0133, -0.0019] difference smaller than the margin  |  without empty -0.0072 [-0.0125, -0.0022] difference smaller than the margin
+
+gemma2 triviaqa k=10 label judge: 3000 questions, wrong 0.1890; AUROC conf 0.7545, score 0.6874, reader 0.8117, before 0.7147, both 0.8226
+  without the 3 empty answers: 2997 questions, wrong 0.1885; AUROC conf 0.7571, score 0.6869, reader 0.8168, before 0.7142, both 0.8275
+  empty answers accepted by the judge: 1 of 3
+  1. mean log-probability minus score signals: +0.0671 [+0.0397, +0.0940] higher  |  without empty +0.0701 [+0.0426, +0.0984] higher
+  2. reader set minus mean log-probability: +0.0572 [+0.0440, +0.0696] higher  |  without empty +0.0597 [+0.0462, +0.0733] higher
+  3. reader set minus strong set before generation: +0.0970 [+0.0709, +0.1239] higher  |  without empty +0.1026 [+0.0750, +0.1307] higher
+     both sets minus reader set: +0.0109 [+0.0006, +0.0218] higher  |  without empty +0.0108 [+0.0002, +0.0216] higher
+
+gemma2 popqa k=5 label exact match: 3000 questions, wrong 0.6117; AUROC conf 0.7169, score 0.7063, reader 0.8185, before 0.8061, both 0.8710
+  without the 2 empty answers: 2998 questions, wrong 0.6114; AUROC conf 0.7177, score 0.7060, reader 0.8216, before 0.8060, both 0.8730
+  1. mean log-probability minus score signals: +0.0106 [-0.0131, +0.0346] no difference detected  |  without empty +0.0117 [-0.0125, +0.0372] no difference detected
+  2. reader set minus mean log-probability: +0.1016 [+0.0845, +0.1186] higher  |  without empty +0.1039 [+0.0870, +0.1211] higher
+  3. reader set minus strong set before generation: +0.0124 [-0.0061, +0.0315] no difference detected  |  without empty +0.0156 [-0.0036, +0.0345] no difference detected
+     both sets minus reader set: +0.0526 [+0.0419, +0.0633] higher  |  without empty +0.0515 [+0.0410, +0.0621] higher
+
+gemma2 popqa k=5 label judge: 3000 questions, wrong 0.5433; AUROC conf 0.6706, score 0.7102, reader 0.8141, before 0.8412, both 0.8868
+  without the 2 empty answers: 2998 questions, wrong 0.5434; AUROC conf 0.6708, score 0.7103, reader 0.8161, before 0.8411, both 0.8884
+  empty answers accepted by the judge: 1 of 2
+  1. mean log-probability minus score signals: -0.0395 [-0.0620, -0.0145] lower  |  without empty -0.0395 [-0.0644, -0.0151] lower
+  2. reader set minus mean log-probability: +0.1435 [+0.1251, +0.1626] higher  |  without empty +0.1453 [+0.1262, +0.1637] higher
+  3. reader set minus strong set before generation: -0.0271 [-0.0445, -0.0079] lower  |  without empty -0.0250 [-0.0436, -0.0064] lower
+     both sets minus reader set: +0.0727 [+0.0606, +0.0843] higher  |  without empty +0.0722 [+0.0606, +0.0838] higher
+
+gemma2 popqa k=10 label exact match: 3000 questions, wrong 0.5990; AUROC conf 0.7133, score 0.7087, reader 0.8194, before 0.8055, both 0.8657
+  without the 2 empty answers: 2998 questions, wrong 0.5987; AUROC conf 0.7141, score 0.7085, reader 0.8219, before 0.8058, both 0.8682
+  1. mean log-probability minus score signals: +0.0045 [-0.0192, +0.0281] no difference detected  |  without empty +0.0056 [-0.0190, +0.0301] no difference detected
+  2. reader set minus mean log-probability: +0.1061 [+0.0888, +0.1223] higher  |  without empty +0.1078 [+0.0904, +0.1244] higher
+  3. reader set minus strong set before generation: +0.0138 [-0.0050, +0.0325] no difference detected  |  without empty +0.0161 [-0.0030, +0.0351] no difference detected
+     both sets minus reader set: +0.0463 [+0.0360, +0.0571] higher  |  without empty +0.0463 [+0.0359, +0.0572] higher
+
+gemma2 popqa k=10 label judge: 3000 questions, wrong 0.5307; AUROC conf 0.6715, score 0.7128, reader 0.8181, before 0.8417, both 0.8856
+  without the 2 empty answers: 2998 questions, wrong 0.5307; AUROC conf 0.6717, score 0.7130, reader 0.8192, before 0.8422, both 0.8866
+  empty answers accepted by the judge: 1 of 2
+  1. mean log-probability minus score signals: -0.0413 [-0.0650, -0.0177] lower  |  without empty -0.0413 [-0.0656, -0.0174] lower
+  2. reader set minus mean log-probability: +0.1466 [+0.1279, +0.1650] higher  |  without empty +0.1475 [+0.1291, +0.1657] higher
+  3. reader set minus strong set before generation: -0.0236 [-0.0423, -0.0063] lower  |  without empty -0.0229 [-0.0420, -0.0044] lower
+     both sets minus reader set: +0.0675 [+0.0566, +0.0791] higher  |  without empty +0.0673 [+0.0557, +0.0797] higher
+
+== per label, contrast and collection: label with all records -> without empty answers, at 5 and 10 passages ==
+  exact match  1. mean log-probability minus score signals        nq        higher -> higher; higher -> higher
+  exact match  2. reader set minus mean log-probability           nq        higher -> higher; higher -> higher
+  exact match  3. reader set minus strong set before generation   nq        higher -> higher; higher -> higher
+  exact match  both sets minus reader set                         nq        no difference detected -> no difference detected; no difference detected -> no difference detected
+  judge        1. mean log-probability minus score signals        nq        higher -> higher; higher -> higher
+  judge        2. reader set minus mean log-probability           nq        higher -> higher; higher -> higher
+  judge        3. reader set minus strong set before generation   nq        higher -> higher; higher -> higher
+  judge        both sets minus reader set                         nq        no difference detected -> no difference detected; no difference detected -> no difference detected
+  exact match  1. mean log-probability minus score signals        hotpotqa  higher -> higher; higher -> higher
+  exact match  2. reader set minus mean log-probability           hotpotqa  higher -> higher; higher -> higher
+  exact match  3. reader set minus strong set before generation   hotpotqa  higher -> higher; higher -> higher
+  exact match  both sets minus reader set                         hotpotqa  equivalent -> equivalent; equivalent -> equivalent
+  judge        1. mean log-probability minus score signals        hotpotqa  higher -> higher; higher -> higher
+  judge        2. reader set minus mean log-probability           hotpotqa  higher -> higher; higher -> higher
+  judge        3. reader set minus strong set before generation   hotpotqa  higher -> higher; higher -> higher
+  judge        both sets minus reader set                         hotpotqa  difference smaller than the margin -> difference smaller than the margin; equivalent -> equivalent
+  exact match  1. mean log-probability minus score signals        triviaqa  higher -> higher; higher -> higher
+  exact match  2. reader set minus mean log-probability           triviaqa  higher -> higher; higher -> higher
+  exact match  3. reader set minus strong set before generation   triviaqa  higher -> higher; higher -> higher
+  exact match  both sets minus reader set                         triviaqa  equivalent -> equivalent; difference smaller than the margin -> difference smaller than the margin
+  judge        1. mean log-probability minus score signals        triviaqa  higher -> higher; higher -> higher
+  judge        2. reader set minus mean log-probability           triviaqa  higher -> higher; higher -> higher
+  judge        3. reader set minus strong set before generation   triviaqa  higher -> higher; higher -> higher
+  judge        both sets minus reader set                         triviaqa  higher -> higher; higher -> higher
+  exact match  1. mean log-probability minus score signals        popqa     no difference detected -> no difference detected; no difference detected -> no difference detected
+  exact match  2. reader set minus mean log-probability           popqa     higher -> higher; higher -> higher
+  exact match  3. reader set minus strong set before generation   popqa     no difference detected -> no difference detected; no difference detected -> no difference detected
+  exact match  both sets minus reader set                         popqa     higher -> higher; higher -> higher
+  judge        1. mean log-probability minus score signals        popqa     lower -> lower; lower -> lower
+  judge        2. reader set minus mean log-probability           popqa     higher -> higher; higher -> higher
+  judge        3. reader set minus strong set before generation   popqa     lower -> lower; lower -> lower
+  judge        both sets minus reader set                         popqa     higher -> higher; higher -> higher
+
+records without a token over the 8 conditions: 54
+contrasts whose label changes: 0
+
+lines of the computation on all records compared with out/p170b_report.txt: 80, not found: 0
+GATE PASSED

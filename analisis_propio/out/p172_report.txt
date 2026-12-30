@@ -1,0 +1,12 @@
+nq: dropout over the strong control under transfer, higher in 0 of 14 conditions
+hotpotqa: dropout over the strong control under transfer, higher in 0 of 14 conditions
+triviaqa: dropout over the strong control under transfer, higher in 0 of 14 conditions
+popqa: dropout over the strong control under transfer, higher in 8 of 14 conditions
+  bgem3 phi35 k=10: +0.0112 [+0.0082, +0.0142]
+  minilm6 phi35 k=10: +0.0129 [+0.0088, +0.0172]
+  minilm6 phi35 k=5: +0.0127 [+0.0088, +0.0166]
+  minilm6 phi4 k=5: +0.0106 [+0.0073, +0.0138]
+  minilm6 qwen14bmb k=10: +0.0102 [+0.0070, +0.0133]
+  minilm6 qwen7b k=5: +0.0118 [+0.0085, +0.0153]
+  minilm6 qwen7bmb k=10: +0.0108 [+0.0078, +0.0136]
+  minilm6 qwen7bmb k=5: +0.0109 [+0.0076, +0.0143]

@@ -1,0 +1,23 @@
+answers used: 98 of the first hundred (the rest are 'undecided'); cells without an answer: none
+gate: next token among the four words in 1.0000 of the 300 judged answers
+
+weighted to the population; the annotator calls correct 0.664
+label        says correct              agreement                kappa  wrong->correct answer  correct->wrong answer
+exact match         0.436    0.773 [0.689, 0.846]  0.563 [0.414, 0.699]                  0.227                  0.000
+F1>=0.5             0.570    0.873 [0.795, 0.943]  0.733 [0.550, 0.882]                  0.111                  0.017
+judge               0.642    0.975 [0.936, 0.998]  0.944 [0.854, 0.994]                  0.023                  0.002
+
+judge minus F1>=0.5 in agreement: +0.102 [+0.037, +0.176]
+criterion of the note (agreement of at least 0.90 and above that of F1): MET, the judge becomes the main label
+
+unweighted, per stratum (A exact match; B the two automatic labels disagree; C wrong by both)
+  A:  25 answers; agree with the annotator: exact match 25, F1>=0.5 25, judge 25
+  B:  50 answers; agree with the annotator: exact match 5, F1>=0.5 45, judge 46
+  C:  23 answers; agree with the annotator: exact match 16, F1>=0.5 16, judge 22
+
+answers where the judge and the annotator differ
+  id  34 B human yes judge no  margin -20.62 | Q: In what country is Ector? | ref: United States of America | the United Stat | answer: Canada and the United States.
+  id  39 B human yes judge no  margin -0.50 | Q: Who was the producer of The Visitor? | ref: Michael London | answer: Michael London and Mary Jane Skalski
+  id  59 B human no  judge yes margin +10.50 | Q: today gestalt psychology ideas are part of which branch of psy | ref: Berlin School of experimental psychology | | answer: Psychology
+  id  85 B human yes judge no  margin -19.00 | Q: Which  French ace pilot and adventurer fly L'Oiseau Blanc | ref: Charles Eugène | answer: Charles Nungesser
+  id  96 C human yes judge no  margin -20.00 | Q: who were the three elves who got rings | ref: Círdan | Gil-galad | Galadriel | answer: Gil-galad, Elrond, and Galadriel

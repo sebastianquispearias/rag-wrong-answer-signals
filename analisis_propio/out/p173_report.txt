@@ -1,0 +1,6 @@
+dropout in the head alone: 21 rows (BERT-L2 head first 4, BERT-L2 head s1 6, BERT-L4 head first 4, BERT-L4 head r2s1 4, BERT-L4 head s1 3)
+  no recalibration: median difference +0.0621; negative in 0 of 21; labels {'higher': 21}
+  temperature:      median difference +0.0054; negative in 8 of 21; labels {'no difference detected': 14, 'higher': 7}
+dropout in the whole network: 23 rows (BERT-L2 full_B first 4, BERT-L2 full_D first 4, BERT-L4 full_B first 4, BERT-L4 full_B r2s1 4, BERT-L4 full_D first 4, BERT-L4 full_D r2s1 3)
+  no recalibration: median difference -0.0133; negative in 17 of 23; labels {'lower': 13, 'no difference detected': 4, 'higher': 6}
+  temperature:      median difference +0.0011; negative in 10 of 23; labels {'no difference detected': 15, 'equivalent': 3, 'lower': 5}

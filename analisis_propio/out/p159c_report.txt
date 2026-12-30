@@ -1,0 +1,147 @@
+largest difference with the differences stored by p147: 0.00e+00
+GATE PASSED
+
+NOT PLANNED (chosen after reading out/p159b_report.txt). Everything fitted inside the 3,000 questions of each first stage: detection out of fold, decision on 100 splits. Reader Qwen2.5-7B, label of the judge.
+
+== first stage: dense ==
+  reader set over the mean log-probability     triviaqa higher in 4 of 4, lower in 0 (mean +0.0167); areas 0.7942 -> 0.8109
+  reader set over the mean log-probability     popqa    higher in 4 of 4, lower in 0 (mean +0.0335); areas 0.7189 -> 0.7524
+  reader set minus set before generation       triviaqa higher in 2 of 4, lower in 0 (mean +0.0261); areas 0.7848 -> 0.8109
+  reader set minus set before generation       popqa    higher in 0 of 4, lower in 3 (mean -0.0440); areas 0.7964 -> 0.7524
+  both sets over the reader set                triviaqa higher in 4 of 4, lower in 0 (mean +0.0357); areas 0.8109 -> 0.8466
+  both sets over the reader set                popqa    higher in 4 of 4, lower in 0 (mean +0.0721); areas 0.7524 -> 0.8246
+  public over the set before generation        triviaqa higher in 0 of 4, lower in 0 (mean -0.0007); areas 0.7841 -> 0.7834
+  public over the set before generation        popqa    higher in 0 of 4, lower in 0 (mean +0.0009); areas 0.8002 -> 0.8011
+  laplace over the set before generation       triviaqa higher in 0 of 4, lower in 0 (mean +0.0004); areas 0.7847 -> 0.7851
+  laplace over the set before generation       popqa    higher in 0 of 4, lower in 0 (mean +0.0032); areas 0.7964 -> 0.7995
+  laplace_unit over the set before generation  triviaqa higher in 0 of 4, lower in 0 (mean -0.0005); areas 0.7847 -> 0.7842
+  laplace_unit over the set before generation  popqa    higher in 0 of 4, lower in 0 (mean +0.0039); areas 0.7964 -> 0.8003
+  decision, reference: confidence                    triviaqa pooled error above 0.3 in 0 of 4 (largest 0.2377); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.000; correct 0.778
+  decision, reference: confidence                    popqa    pooled error above 0.3 in 0 of 4 (largest 0.2363); splits above the target: largest share 0.02; splits that deliver nothing 0.23; calls avoided 0.000; correct 0.153
+  decision, reference: score + confidence            triviaqa pooled error above 0.3 in 0 of 4 (largest 0.2371); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.000; correct 0.779
+  decision, reference: score + confidence            popqa    pooled error above 0.3 in 0 of 4 (largest 0.2265); splits above the target: largest share 0.01; splits that deliver nothing 0.00; calls avoided 0.000; correct 0.342
+  decision, score filter, then confidence            triviaqa pooled error above 0.3 in 0 of 4 (largest 0.2007); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.082; correct 0.753
+  decision, score filter, then confidence            popqa    pooled error above 0.3 in 0 of 4 (largest 0.2259); splits above the target: largest share 0.01; splits that deliver nothing 0.00; calls avoided 0.505; correct 0.323
+  decision, score filter, then score + confidence    triviaqa pooled error above 0.3 in 0 of 4 (largest 0.1998); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.082; correct 0.753
+  decision, score filter, then score + confidence    popqa    pooled error above 0.3 in 0 of 4 (largest 0.2225); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.494; correct 0.324
+
+== first stage: hybrid ==
+  reader set over the mean log-probability     triviaqa higher in 3 of 4, lower in 0 (mean +0.0162); areas 0.7814 -> 0.7976
+  reader set over the mean log-probability     popqa    higher in 4 of 4, lower in 0 (mean +0.0403); areas 0.7120 -> 0.7522
+  reader set minus set before generation       triviaqa higher in 3 of 4, lower in 0 (mean +0.0416); areas 0.7561 -> 0.7976
+  reader set minus set before generation       popqa    higher in 0 of 4, lower in 3 (mean -0.0281); areas 0.7803 -> 0.7522
+  both sets over the reader set                triviaqa higher in 4 of 4, lower in 0 (mean +0.0320); areas 0.7976 -> 0.8296
+  both sets over the reader set                popqa    higher in 4 of 4, lower in 0 (mean +0.0653); areas 0.7522 -> 0.8175
+  public over the set before generation        triviaqa higher in 0 of 4, lower in 0 (mean -0.0004); areas 0.7554 -> 0.7550
+  public over the set before generation        popqa    higher in 0 of 4, lower in 0 (mean +0.0022); areas 0.7850 -> 0.7871
+  laplace over the set before generation       triviaqa higher in 0 of 4, lower in 0 (mean +0.0006); areas 0.7561 -> 0.7567
+  laplace over the set before generation       popqa    higher in 0 of 4, lower in 0 (mean +0.0033); areas 0.7803 -> 0.7836
+  laplace_unit over the set before generation  triviaqa higher in 0 of 4, lower in 0 (mean -0.0006); areas 0.7561 -> 0.7554
+  laplace_unit over the set before generation  popqa    higher in 1 of 4, lower in 0 (mean +0.0050); areas 0.7803 -> 0.7853
+  decision, reference: confidence                    triviaqa pooled error above 0.3 in 0 of 4 (largest 0.2212); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.000; correct 0.800
+  decision, reference: confidence                    popqa    pooled error above 0.3 in 0 of 4 (largest 0.2390); splits above the target: largest share 0.04; splits that deliver nothing 0.14; calls avoided 0.000; correct 0.224
+  decision, reference: score + confidence            triviaqa pooled error above 0.3 in 0 of 4 (largest 0.2212); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.000; correct 0.800
+  decision, reference: score + confidence            popqa    pooled error above 0.3 in 0 of 4 (largest 0.2300); splits above the target: largest share 0.02; splits that deliver nothing 0.00; calls avoided 0.000; correct 0.377
+  decision, score filter, then confidence            triviaqa pooled error above 0.3 in 0 of 4 (largest 0.2081); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.038; correct 0.784
+  decision, score filter, then confidence            popqa    pooled error above 0.3 in 0 of 4 (largest 0.2241); splits above the target: largest share 0.01; splits that deliver nothing 0.00; calls avoided 0.462; correct 0.352
+  decision, score filter, then score + confidence    triviaqa pooled error above 0.3 in 0 of 4 (largest 0.2079); splits above the target: largest share 0.00; splits that deliver nothing 0.00; calls avoided 0.037; correct 0.784
+  decision, score filter, then score + confidence    popqa    pooled error above 0.3 in 0 of 4 (largest 0.2215); splits above the target: largest share 0.01; splits that deliver nothing 0.00; calls avoided 0.434; correct 0.360
+
+Every condition:
+ stage     data reranker  k                                        name   with  without   delta      lo      hi                            reading
+ dense    popqa    bgem3 10    reader set over the mean log-probability 0.7506   0.7169  0.0337  0.0244  0.0426                             higher
+ dense    popqa    bgem3 10      reader set minus set before generation 0.7506   0.7979 -0.0473 -0.0664 -0.0268                              lower
+ dense    popqa    bgem3 10               both sets over the reader set 0.8213   0.7506  0.0707  0.0562  0.0844                             higher
+ dense    popqa    bgem3 10       public over the set before generation 0.8037   0.8011  0.0026 -0.0004  0.0058                         equivalent
+ dense    popqa    bgem3 10      laplace over the set before generation 0.8022   0.7978  0.0045  0.0009  0.0079                         equivalent
+ dense    popqa    bgem3 10 laplace_unit over the set before generation 0.8044   0.7978  0.0066  0.0029  0.0103 difference smaller than the margin
+ dense    popqa    bgem3  5    reader set over the mean log-probability 0.7306   0.7013  0.0293  0.0202  0.0378                             higher
+ dense    popqa    bgem3  5      reader set minus set before generation 0.7306   0.8022 -0.0716 -0.0907 -0.0518                              lower
+ dense    popqa    bgem3  5               both sets over the reader set 0.8214   0.7306  0.0908  0.0758  0.1053                             higher
+ dense    popqa    bgem3  5       public over the set before generation 0.8047   0.8049 -0.0002 -0.0022  0.0018                         equivalent
+ dense    popqa    bgem3  5      laplace over the set before generation 0.8061   0.8022  0.0039  0.0011  0.0070                         equivalent
+ dense    popqa    bgem3  5 laplace_unit over the set before generation 0.8107   0.8022  0.0085  0.0043  0.0128 difference smaller than the margin
+ dense triviaqa    bgem3 10    reader set over the mean log-probability 0.8127   0.7919  0.0208  0.0137  0.0277                             higher
+ dense triviaqa    bgem3 10      reader set minus set before generation 0.8127   0.8090  0.0037 -0.0193  0.0262             no difference detected
+ dense triviaqa    bgem3 10               both sets over the reader set 0.8536   0.8127  0.0409  0.0280  0.0547                             higher
+ dense triviaqa    bgem3 10       public over the set before generation 0.8064   0.8083 -0.0019 -0.0029 -0.0010                         equivalent
+ dense triviaqa    bgem3 10      laplace over the set before generation 0.8078   0.8087 -0.0009 -0.0026  0.0009                         equivalent
+ dense triviaqa    bgem3 10 laplace_unit over the set before generation 0.8081   0.8087 -0.0005 -0.0022  0.0011                         equivalent
+ dense triviaqa    bgem3  5    reader set over the mean log-probability 0.8127   0.7977  0.0150  0.0088  0.0211                             higher
+ dense triviaqa    bgem3  5      reader set minus set before generation 0.8127   0.8174 -0.0047 -0.0265  0.0171             no difference detected
+ dense triviaqa    bgem3  5               both sets over the reader set 0.8594   0.8127  0.0467  0.0330  0.0603                             higher
+ dense triviaqa    bgem3  5       public over the set before generation 0.8161   0.8168 -0.0007 -0.0019  0.0005                         equivalent
+ dense triviaqa    bgem3  5      laplace over the set before generation 0.8167   0.8174 -0.0006 -0.0015  0.0003                         equivalent
+ dense triviaqa    bgem3  5 laplace_unit over the set before generation 0.8171   0.8174 -0.0003 -0.0010  0.0004                         equivalent
+ dense    popqa  minilm6 10    reader set over the mean log-probability 0.7743   0.7370  0.0373  0.0279  0.0463                             higher
+ dense    popqa  minilm6 10      reader set minus set before generation 0.7743   0.7856 -0.0113 -0.0306  0.0091             no difference detected
+ dense    popqa  minilm6 10               both sets over the reader set 0.8267   0.7743  0.0524  0.0394  0.0643                             higher
+ dense    popqa  minilm6 10       public over the set before generation 0.7927   0.7924  0.0003 -0.0013  0.0019                         equivalent
+ dense    popqa  minilm6 10      laplace over the set before generation 0.7879   0.7855  0.0024  0.0005  0.0045                         equivalent
+ dense    popqa  minilm6 10 laplace_unit over the set before generation 0.7861   0.7855  0.0006 -0.0008  0.0018                         equivalent
+ dense    popqa  minilm6  5    reader set over the mean log-probability 0.7542   0.7204  0.0338  0.0245  0.0424                             higher
+ dense    popqa  minilm6  5      reader set minus set before generation 0.7542   0.8000 -0.0458 -0.0658 -0.0254                              lower
+ dense    popqa  minilm6  5               both sets over the reader set 0.8288   0.7542  0.0745  0.0601  0.0880                             higher
+ dense    popqa  minilm6  5       public over the set before generation 0.8035   0.8025  0.0011 -0.0009  0.0032                         equivalent
+ dense    popqa  minilm6  5      laplace over the set before generation 0.8019   0.8000  0.0019 -0.0000  0.0038                         equivalent
+ dense    popqa  minilm6  5 laplace_unit over the set before generation 0.8001   0.8000  0.0000 -0.0008  0.0008                         equivalent
+ dense triviaqa  minilm6 10    reader set over the mean log-probability 0.8147   0.7975  0.0172  0.0106  0.0234                             higher
+ dense triviaqa  minilm6 10      reader set minus set before generation 0.8147   0.7530  0.0617  0.0371  0.0854                             higher
+ dense triviaqa  minilm6 10               both sets over the reader set 0.8407   0.8147  0.0260  0.0149  0.0374                             higher
+ dense triviaqa  minilm6 10       public over the set before generation 0.7516   0.7521 -0.0005 -0.0021  0.0009                         equivalent
+ dense triviaqa  minilm6 10      laplace over the set before generation 0.7548   0.7529  0.0019 -0.0005  0.0043                         equivalent
+ dense triviaqa  minilm6 10 laplace_unit over the set before generation 0.7522   0.7529 -0.0008 -0.0016  0.0001                         equivalent
+ dense triviaqa  minilm6  5    reader set over the mean log-probability 0.8035   0.7896  0.0139  0.0074  0.0199                             higher
+ dense triviaqa  minilm6  5      reader set minus set before generation 0.8035   0.7598  0.0437  0.0200  0.0676                             higher
+ dense triviaqa  minilm6  5               both sets over the reader set 0.8329   0.8035  0.0294  0.0175  0.0418                             higher
+ dense triviaqa  minilm6  5       public over the set before generation 0.7595   0.7593  0.0002 -0.0021  0.0024                         equivalent
+ dense triviaqa  minilm6  5      laplace over the set before generation 0.7609   0.7597  0.0011 -0.0003  0.0025                         equivalent
+ dense triviaqa  minilm6  5 laplace_unit over the set before generation 0.7593   0.7597 -0.0005 -0.0023  0.0015                         equivalent
+hybrid    popqa    bgem3 10    reader set over the mean log-probability 0.7442   0.7027  0.0415  0.0311  0.0518                             higher
+hybrid    popqa    bgem3 10      reader set minus set before generation 0.7442   0.7791 -0.0349 -0.0560 -0.0140                              lower
+hybrid    popqa    bgem3 10               both sets over the reader set 0.8108   0.7442  0.0667  0.0523  0.0809                             higher
+hybrid    popqa    bgem3 10       public over the set before generation 0.7872   0.7847  0.0025  0.0001  0.0049                         equivalent
+hybrid    popqa    bgem3 10      laplace over the set before generation 0.7868   0.7790  0.0078  0.0036  0.0122 difference smaller than the margin
+hybrid    popqa    bgem3 10 laplace_unit over the set before generation 0.7904   0.7790  0.0114  0.0065  0.0165                             higher
+hybrid    popqa    bgem3  5    reader set over the mean log-probability 0.7286   0.6939  0.0347  0.0245  0.0449                             higher
+hybrid    popqa    bgem3  5      reader set minus set before generation 0.7286   0.7899 -0.0613 -0.0822 -0.0390                              lower
+hybrid    popqa    bgem3  5               both sets over the reader set 0.8134   0.7286  0.0848  0.0690  0.0999                             higher
+hybrid    popqa    bgem3  5       public over the set before generation 0.7960   0.7955  0.0004 -0.0013  0.0022                         equivalent
+hybrid    popqa    bgem3  5      laplace over the set before generation 0.7923   0.7900  0.0022 -0.0001  0.0046                         equivalent
+hybrid    popqa    bgem3  5 laplace_unit over the set before generation 0.7963   0.7900  0.0063  0.0028  0.0101 difference smaller than the margin
+hybrid triviaqa    bgem3 10    reader set over the mean log-probability 0.8058   0.7832  0.0226  0.0151  0.0302                             higher
+hybrid triviaqa    bgem3 10      reader set minus set before generation 0.8058   0.7791  0.0267  0.0021  0.0524                             higher
+hybrid triviaqa    bgem3 10               both sets over the reader set 0.8401   0.8058  0.0343  0.0209  0.0475                             higher
+hybrid triviaqa    bgem3 10       public over the set before generation 0.7791   0.7790  0.0001 -0.0011  0.0012                         equivalent
+hybrid triviaqa    bgem3 10      laplace over the set before generation 0.7780   0.7792 -0.0012 -0.0028  0.0007                         equivalent
+hybrid triviaqa    bgem3 10 laplace_unit over the set before generation 0.7787   0.7792 -0.0005 -0.0019  0.0011                         equivalent
+hybrid triviaqa    bgem3  5    reader set over the mean log-probability 0.8036   0.7871  0.0165  0.0097  0.0235                             higher
+hybrid triviaqa    bgem3  5      reader set minus set before generation 0.8036   0.7874  0.0162 -0.0079  0.0402             no difference detected
+hybrid triviaqa    bgem3  5               both sets over the reader set 0.8403   0.8036  0.0367  0.0230  0.0505                             higher
+hybrid triviaqa    bgem3  5       public over the set before generation 0.7867   0.7859  0.0008 -0.0008  0.0024                         equivalent
+hybrid triviaqa    bgem3  5      laplace over the set before generation 0.7860   0.7874 -0.0013 -0.0027  0.0001                         equivalent
+hybrid triviaqa    bgem3  5 laplace_unit over the set before generation 0.7865   0.7874 -0.0008 -0.0017  0.0001                         equivalent
+hybrid    popqa  minilm6 10    reader set over the mean log-probability 0.7823   0.7379  0.0444  0.0346  0.0539                             higher
+hybrid    popqa  minilm6 10      reader set minus set before generation 0.7823   0.7752  0.0070 -0.0135  0.0275             no difference detected
+hybrid    popqa  minilm6 10               both sets over the reader set 0.8282   0.7823  0.0459  0.0343  0.0577                             higher
+hybrid    popqa  minilm6 10       public over the set before generation 0.7834   0.7800  0.0034  0.0001  0.0068                         equivalent
+hybrid    popqa  minilm6 10      laplace over the set before generation 0.7769   0.7752  0.0018 -0.0002  0.0038                         equivalent
+hybrid    popqa  minilm6 10 laplace_unit over the set before generation 0.7768   0.7752  0.0016 -0.0002  0.0037                         equivalent
+hybrid    popqa  minilm6  5    reader set over the mean log-probability 0.7539   0.7134  0.0405  0.0302  0.0506                             higher
+hybrid    popqa  minilm6  5      reader set minus set before generation 0.7539   0.7771 -0.0232 -0.0439 -0.0007                              lower
+hybrid    popqa  minilm6  5               both sets over the reader set 0.8177   0.7539  0.0638  0.0500  0.0771                             higher
+hybrid    popqa  minilm6  5       public over the set before generation 0.7820   0.7796  0.0024 -0.0005  0.0054                         equivalent
+hybrid    popqa  minilm6  5      laplace over the set before generation 0.7784   0.7771  0.0014 -0.0008  0.0034                         equivalent
+hybrid    popqa  minilm6  5 laplace_unit over the set before generation 0.7777   0.7771  0.0006 -0.0011  0.0024                         equivalent
+hybrid triviaqa  minilm6 10    reader set over the mean log-probability 0.7986   0.7822  0.0164  0.0095  0.0228                             higher
+hybrid triviaqa  minilm6 10      reader set minus set before generation 0.7986   0.7281  0.0704  0.0438  0.0971                             higher
+hybrid triviaqa  minilm6 10               both sets over the reader set 0.8237   0.7986  0.0251  0.0131  0.0374                             higher
+hybrid triviaqa  minilm6 10       public over the set before generation 0.7251   0.7265 -0.0014 -0.0026 -0.0002                         equivalent
+hybrid triviaqa  minilm6 10      laplace over the set before generation 0.7312   0.7281  0.0031 -0.0001  0.0061                         equivalent
+hybrid triviaqa  minilm6 10 laplace_unit over the set before generation 0.7277   0.7281 -0.0004 -0.0024  0.0015                         equivalent
+hybrid triviaqa  minilm6  5    reader set over the mean log-probability 0.7825   0.7732  0.0093  0.0036  0.0145 difference smaller than the margin
+hybrid triviaqa  minilm6  5      reader set minus set before generation 0.7825   0.7296  0.0529  0.0264  0.0806                             higher
+hybrid triviaqa  minilm6  5               both sets over the reader set 0.8144   0.7825  0.0319  0.0185  0.0448                             higher
+hybrid triviaqa  minilm6  5       public over the set before generation 0.7292   0.7303 -0.0011 -0.0021 -0.0001                         equivalent
+hybrid triviaqa  minilm6  5      laplace over the set before generation 0.7315   0.7296  0.0019 -0.0003  0.0042                         equivalent
+hybrid triviaqa  minilm6  5 laplace_unit over the set before generation 0.7287   0.7296 -0.0009 -0.0028  0.0012                         equivalent

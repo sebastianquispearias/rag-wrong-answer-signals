@@ -1,0 +1,23 @@
+56 conditions; label exact match; B2 = the stronger control of p135; 'higher' after Holm at 0.05 inside the family, with the margin of 0.01
+
+bgem3, first two readers
+  unit Laplace dispersion over B2                                nq 0 of 4 (mean +0.0068) | hotpotqa 0 of 4 (mean +0.0022) | triviaqa 0 of 4 (mean +0.0045) | popqa 3 of 4 (mean +0.0119)
+  full Mahalanobis distance over B2                              nq 1 of 4 (mean +0.0069) | hotpotqa 0 of 4 (mean +0.0023) | triviaqa 0 of 4 (mean +0.0045) | popqa 3 of 4 (mean +0.0118)
+  class-conditional Mahalanobis distance over B2                 nq 1 of 4 (mean +0.0069) | hotpotqa 0 of 4 (mean +0.0023) | triviaqa 0 of 4 (mean +0.0045) | popqa 3 of 4 (mean +0.0117)
+  unit Laplace dispersion over B2 + full Mahalanobis distance    nq 0 of 4 (mean -0.0001) | hotpotqa 0 of 4 (mean +0.0000) | triviaqa 0 of 4 (mean +0.0000) | popqa 0 of 4 (mean +0.0001)
+  full Mahalanobis distance over B2 + unit Laplace dispersion    nq 0 of 4 (mean +0.0000) | hotpotqa 0 of 4 (mean +0.0001) | triviaqa 0 of 4 (mean +0.0000) | popqa 0 of 4 (mean -0.0000)
+
+minilm6, first two readers
+  unit Laplace dispersion over B2                                nq 0 of 4 (mean +0.0102) | hotpotqa 4 of 4 (mean +0.0123) | triviaqa 0 of 4 (mean +0.0028) | popqa 1 of 4 (mean +0.0081)
+  full Mahalanobis distance over B2                              nq 0 of 4 (mean +0.0088) | hotpotqa 4 of 4 (mean +0.0113) | triviaqa 0 of 4 (mean +0.0019) | popqa 1 of 4 (mean +0.0055)
+  class-conditional Mahalanobis distance over B2                 nq 0 of 4 (mean +0.0088) | hotpotqa 4 of 4 (mean +0.0113) | triviaqa 0 of 4 (mean +0.0018) | popqa 1 of 4 (mean +0.0054)
+  unit Laplace dispersion over B2 + full Mahalanobis distance    nq 0 of 4 (mean +0.0011) | hotpotqa 0 of 4 (mean +0.0006) | triviaqa 0 of 4 (mean +0.0003) | popqa 0 of 4 (mean +0.0026)
+  full Mahalanobis distance over B2 + unit Laplace dispersion    nq 0 of 4 (mean -0.0004) | hotpotqa 0 of 4 (mean -0.0004) | triviaqa 0 of 4 (mean -0.0007) | popqa 0 of 4 (mean +0.0000)
+
+minilm6, later reader configurations
+  unit Laplace dispersion over B2                                nq 1 of 6 (mean +0.0127) | hotpotqa 6 of 6 (mean +0.0155) | triviaqa 0 of 6 (mean +0.0020) | popqa 2 of 6 (mean +0.0072)
+  full Mahalanobis distance over B2                              nq 0 of 6 (mean +0.0113) | hotpotqa 6 of 6 (mean +0.0142) | triviaqa 0 of 6 (mean +0.0007) | popqa 0 of 6 (mean +0.0048)
+  class-conditional Mahalanobis distance over B2                 nq 0 of 6 (mean +0.0113) | hotpotqa 6 of 6 (mean +0.0142) | triviaqa 0 of 6 (mean +0.0007) | popqa 0 of 6 (mean +0.0047)
+  unit Laplace dispersion over B2 + full Mahalanobis distance    nq 0 of 6 (mean +0.0004) | hotpotqa 0 of 6 (mean +0.0014) | triviaqa 0 of 6 (mean +0.0007) | popqa 0 of 6 (mean +0.0021)
+  full Mahalanobis distance over B2 + unit Laplace dispersion    nq 0 of 6 (mean -0.0010) | hotpotqa 0 of 6 (mean +0.0001) | triviaqa 0 of 6 (mean -0.0006) | popqa 0 of 6 (mean -0.0002)
+
