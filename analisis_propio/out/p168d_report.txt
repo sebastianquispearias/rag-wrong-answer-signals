@@ -1,0 +1,27 @@
+
+== triviaqa2, qwen7b: 3000 questions, wrong by the judge 0.2353; retrieval set of 63 signals; labels equal to those stored for the confirmation in 1.0000 of the questions ==
+  AUROC reader 0.8095, reader+ptrue 0.8926, retrieval 0.7426, both 0.8301, all 0.8885
+  1. retrieval set + reader set minus reader set: +0.0206 [+0.0097, +0.0310] higher
+  2. retrieval set + reader set + P(True) minus reader set + P(True): -0.0042 [-0.0081, -0.0002] equivalent
+  3. reader set + P(True) minus retrieval set + reader set: +0.0625 [+0.0488, +0.0765] higher
+
+== triviaqa2, phi35: 3000 questions, wrong by the judge 0.2543; retrieval set of 63 signals; labels equal to those stored for the confirmation in 1.0000 of the questions ==
+  AUROC reader 0.8133, reader+ptrue 0.8590, retrieval 0.7485, both 0.8359, all 0.8643
+  1. retrieval set + reader set minus reader set: +0.0226 [+0.0119, +0.0321] higher
+  2. retrieval set + reader set + P(True) minus reader set + P(True): +0.0053 [-0.0009, +0.0109] no difference detected
+  3. reader set + P(True) minus retrieval set + reader set: +0.0231 [+0.0109, +0.0353] higher
+
+== popqa2, qwen7b: 3000 questions, wrong by the judge 0.5727; retrieval set of 63 signals; labels equal to those stored for the confirmation in 1.0000 of the questions ==
+  AUROC reader 0.7642, reader+ptrue 0.8417, retrieval 0.8337, both 0.8632, all 0.8854
+  1. retrieval set + reader set minus reader set: +0.0990 [+0.0844, +0.1142] higher
+  2. retrieval set + reader set + P(True) minus reader set + P(True): +0.0437 [+0.0347, +0.0534] higher
+  3. reader set + P(True) minus retrieval set + reader set: -0.0215 [-0.0354, -0.0083] lower
+
+== popqa2, phi35: 3000 questions, wrong by the judge 0.5787; retrieval set of 63 signals; labels equal to those stored for the confirmation in 1.0000 of the questions ==
+  AUROC reader 0.8050, reader+ptrue 0.8215, retrieval 0.8313, both 0.8719, all 0.8787
+  1. retrieval set + reader set minus reader set: +0.0669 [+0.0542, +0.0791] higher
+  2. retrieval set + reader set + P(True) minus reader set + P(True): +0.0572 [+0.0463, +0.0685] higher
+  3. reader set + P(True) minus retrieval set + reader set: -0.0504 [-0.0627, -0.0386] lower
+
+areas compared with out/p168b_report.txt: 8, not found: 0
+GATE PASSED
