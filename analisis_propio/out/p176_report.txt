@@ -1,0 +1,82 @@
+new rows:
+             model  method collection  reading  cal_pairs  temperature_det_delta temperature_det_reading temperature_hat_reading  isotonic_det_delta   isotonic_det_reading   isotonic_hat_reading
+bge-reranker-v2-m3 dropout   trecdl19 standard     103310                 0.0010  no difference detected  no difference detected              0.0044 no difference detected no difference detected
+bge-reranker-v2-m3 dropout   trecdl20 standard      88466                -0.0058  no difference detected  no difference detected             -0.0036 no difference detected no difference detected
+bge-reranker-v2-m3 dropout    scidocs standard        754                 0.0033  no difference detected  no difference detected              0.0085 no difference detected no difference detected
+
+counts of the 143 rows compared with out/p171_report.txt: 9, not found: 0
+GATE PASSED
+
+== 146 rows: the 143 of the article and the three new ones ==
+  rows: 146
+  temperature, dispersion minus deterministic: equivalent 6, higher 18, lower 5, difference smaller than the margin 1, no difference detected 116; median +0.0028
+  temperature, dispersion minus predicted dispersion: equivalent 72, higher 6, difference smaller than the margin 3, no difference detected 65; median +0.0012
+  isotonic, dispersion minus deterministic: equivalent 36, higher 6, difference smaller than the margin 5, no difference detected 99; median +0.0006
+  isotonic, dispersion minus predicted dispersion: equivalent 96, no difference detected 50; median +0.0002
+  platt lowers the ERCE of the temperature by 0.005 or more: deterministic 0, dispersion 13
+  isotonic lowers the ERCE of the temperature by 0.005 or more: deterministic 14, dispersion 37
+  rows with a median temperature at the first bound: 11, through the dispersion 11, through the deterministic score 0
+  rows whose reading of dispersion against deterministic changes with the wider bound: 3
+  isotonic regression: Brier score lower with dispersion in 62 of 146; logarithmic loss lower in 63 of 146
+    BERT-L2              ens                rows  6 (runs first; collections 4): Brier lower in  5 (median -0.00217), logarithmic loss lower in  4 (median -0.00422)
+    BERT-L2              full_B             rows  6 (runs first; collections 4): Brier lower in  5 (median -0.00101), logarithmic loss lower in  4 (median -0.00270)
+    BERT-L2              full_D             rows  6 (runs first; collections 4): Brier lower in  4 (median -0.00122), logarithmic loss lower in  3 (median -0.00125)
+    BERT-L2              head               rows 16 (runs first, s1; collections 6): Brier lower in  3 (median +0.00256), logarithmic loss lower in  5 (median +0.00396)
+    BERT-L4              full_B             rows 12 (runs first, r2s1; collections 4): Brier lower in 12 (median -0.00275), logarithmic loss lower in 10 (median -0.00717)
+    BERT-L4              full_D             rows 11 (runs first, r2s1; collections 4): Brier lower in 11 (median -0.00357), logarithmic loss lower in 10 (median -0.00938)
+    BERT-L4              head               rows 17 (runs first, r2s1, s1; collections 6): Brier lower in  3 (median +0.00422), logarithmic loss lower in  6 (median +0.00632)
+    MiniLM-L6            dropout            rows 12 (runs first; collections 8): Brier lower in  5 (median +0.00222), logarithmic loss lower in  6 (median +0.00007)
+    MiniLM-L6            laplace-bernoulli  rows 12 (runs first; collections 8): Brier lower in  0 (median +0.00650), logarithmic loss lower in  0 (median +0.02936)
+    MiniLM-L6            laplace-unit       rows 12 (runs first; collections 8): Brier lower in  6 (median -0.00011), logarithmic loss lower in  7 (median -0.00033)
+    bge-reranker-v2-m3   dropout            rows 12 (runs first; collections 8): Brier lower in  3 (median +0.00136), logarithmic loss lower in  4 (median +0.00493)
+    bge-reranker-v2-m3   laplace-bernoulli  rows 12 (runs first; collections 8): Brier lower in  2 (median +0.00140), logarithmic loss lower in  2 (median +0.00526)
+    bge-reranker-v2-m3   laplace-unit       rows 12 (runs first; collections 8): Brier lower in  3 (median +0.00066), logarithmic loss lower in  2 (median +0.00302)
+
+== main inventory, one run per configuration ==
+  rows: 117
+  temperature, dispersion minus deterministic: equivalent 5, higher 13, lower 3, difference smaller than the margin 1, no difference detected 95; median +0.0028
+  temperature, dispersion minus predicted dispersion: equivalent 52, higher 6, difference smaller than the margin 2, no difference detected 57; median +0.0015
+  isotonic, dispersion minus deterministic: equivalent 32, higher 5, difference smaller than the margin 4, no difference detected 76; median +0.0007
+  isotonic, dispersion minus predicted dispersion: equivalent 72, no difference detected 45; median +0.0003
+  platt lowers the ERCE of the temperature by 0.005 or more: deterministic 0, dispersion 13
+  isotonic lowers the ERCE of the temperature by 0.005 or more: deterministic 10, dispersion 27
+  rows with a median temperature at the first bound: 11, through the dispersion 11, through the deterministic score 0
+  rows whose reading of dispersion against deterministic changes with the wider bound: 3
+  isotonic regression: Brier score lower with dispersion in 49 of 117; logarithmic loss lower in 47 of 117
+    BERT-L2              ens                rows  6 (runs first; collections 4): Brier lower in  5 (median -0.00217), logarithmic loss lower in  4 (median -0.00422)
+    BERT-L2              full_B             rows  6 (runs first; collections 4): Brier lower in  5 (median -0.00101), logarithmic loss lower in  4 (median -0.00270)
+    BERT-L2              full_D             rows  6 (runs first; collections 4): Brier lower in  4 (median -0.00122), logarithmic loss lower in  3 (median -0.00125)
+    BERT-L2              head               rows 10 (runs s1; collections 6): Brier lower in  2 (median +0.00218), logarithmic loss lower in  3 (median +0.00396)
+    BERT-L4              full_B             rows  6 (runs first; collections 4): Brier lower in  6 (median -0.00236), logarithmic loss lower in  5 (median -0.00663)
+    BERT-L4              full_D             rows  6 (runs first; collections 4): Brier lower in  6 (median -0.00346), logarithmic loss lower in  5 (median -0.01104)
+    BERT-L4              head               rows  5 (runs s1; collections 3): Brier lower in  2 (median +0.00307), logarithmic loss lower in  2 (median +0.00762)
+    MiniLM-L6            dropout            rows 12 (runs first; collections 8): Brier lower in  5 (median +0.00222), logarithmic loss lower in  6 (median +0.00007)
+    MiniLM-L6            laplace-bernoulli  rows 12 (runs first; collections 8): Brier lower in  0 (median +0.00650), logarithmic loss lower in  0 (median +0.02936)
+    MiniLM-L6            laplace-unit       rows 12 (runs first; collections 8): Brier lower in  6 (median -0.00011), logarithmic loss lower in  7 (median -0.00033)
+    bge-reranker-v2-m3   dropout            rows 12 (runs first; collections 8): Brier lower in  3 (median +0.00136), logarithmic loss lower in  4 (median +0.00493)
+    bge-reranker-v2-m3   laplace-bernoulli  rows 12 (runs first; collections 8): Brier lower in  2 (median +0.00140), logarithmic loss lower in  2 (median +0.00526)
+    bge-reranker-v2-m3   laplace-unit       rows 12 (runs first; collections 8): Brier lower in  3 (median +0.00066), logarithmic loss lower in  2 (median +0.00302)
+
+== repeated runs, left out of the main inventory ==
+  rows: 29
+  temperature, dispersion minus deterministic: equivalent 1, higher 5, lower 2, no difference detected 21; median +0.0020
+  temperature, dispersion minus predicted dispersion: equivalent 20, difference smaller than the margin 1, no difference detected 8; median +0.0005
+  isotonic, dispersion minus deterministic: equivalent 4, higher 1, difference smaller than the margin 1, no difference detected 23; median +0.0003
+  isotonic, dispersion minus predicted dispersion: equivalent 24, no difference detected 5; median +0.0000
+  platt lowers the ERCE of the temperature by 0.005 or more: deterministic 0, dispersion 0
+  isotonic lowers the ERCE of the temperature by 0.005 or more: deterministic 4, dispersion 10
+  rows with a median temperature at the first bound: 0, through the dispersion 0, through the deterministic score 0
+  rows whose reading of dispersion against deterministic changes with the wider bound: 0
+  isotonic regression: Brier score lower with dispersion in 13 of 29; logarithmic loss lower in 16 of 29
+    BERT-L2              head               rows  6 (runs first; collections 4): Brier lower in  1 (median +0.00274), logarithmic loss lower in  2 (median +0.00432)
+    BERT-L4              full_B             rows  6 (runs r2s1; collections 4): Brier lower in  6 (median -0.00338), logarithmic loss lower in  5 (median -0.00717)
+    BERT-L4              full_D             rows  5 (runs r2s1; collections 3): Brier lower in  5 (median -0.00357), logarithmic loss lower in  5 (median -0.00838)
+    BERT-L4              head               rows 12 (runs first, r2s1; collections 4): Brier lower in  1 (median +0.00429), logarithmic loss lower in  4 (median +0.00574)
+
+== by place of dropout (p173), main inventory: small BERT, standard relevance, six collections ==
+dropout in the head alone: 9 rows (BERT-L2 head s1 6, BERT-L4 head s1 3)
+  no recalibration: median difference +0.0912; negative in 0 of 9; labels {'higher': 9}
+  temperature:      median difference -0.0007; negative in 5 of 9; labels {'no difference detected': 7, 'higher': 2}
+dropout in the whole network: 16 rows (BERT-L2 full_B first 4, BERT-L2 full_D first 4, BERT-L4 full_B first 4, BERT-L4 full_D first 4)
+  no recalibration: median difference -0.0210; negative in 12 of 16; labels {'lower': 11, 'higher': 4, 'no difference detected': 1}
+  temperature:      median difference +0.0007; negative in 7 of 16; labels {'no difference detected': 11, 'equivalent': 2, 'lower': 3}

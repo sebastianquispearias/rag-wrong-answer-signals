@@ -1,0 +1,173 @@
+Relevant = grade 1 or more (standard; grade 2 or more on TREC DL) or grade 2 or more (strict).  Judged only: at least 50 judged passages of grade 0.
+Holm across the collections of each source.  Higher is better for nDCG and AUROC; lower is better for ERCE.
+
+MiniLM-L6, dropout, standard reading: 18 collections (arguana, bioasq, bright-biology, bright-pony, climate-fever, cqadupstack-gaming, cqadupstack-webmasters, dbpedia-entity, miracl-en, nq, robust04-all, scidocs, signal1m, trec-covid, trec-news-all, trecdl19, trecdl20, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.472, from 0.122 to 0.760
+  nDCG@10: deterministic median 0.4507; mean - deterministic median +0.0016, from -0.0386 to +0.0289
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median -0.0005, from -0.0048 to +0.0261; above +0.005 in 5
+  pairs, top 200: ratio with sigma - margin: 18 collections, median +0.0016, from -0.0056 to +0.0182; after Holm positive 8, negative 3
+  pairs, top 200: sigma - predicted sigma: 18 collections, median -0.0006, from -0.0029 to +0.0053; after Holm positive 4, negative 5
+  pairs, judged only: ratio with sigma - margin: 7 collections, median +0.0010, from -0.0073 to +0.0062; after Holm positive 0, negative 1
+  pairs, judged only: sigma - predicted sigma: 7 collections, median -0.0010, from -0.0030 to +0.0038; after Holm positive 0, negative 1
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 8 collections, median +0.0015, from -0.0019 to +0.0063; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 8 collections, median +0.0030, from -0.0074 to +0.0079; after Holm positive 0, negative 0
+
+MiniLM-L6, dropout, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median +0.0010, from -0.0036 to +0.0076; after Holm positive 1, negative 1
+  pairs, top 200: sigma - predicted sigma: 6 collections, median -0.0018, from -0.0046 to +0.0025; after Holm positive 0, negative 1
+  pairs, judged only: ratio with sigma - margin: 4 collections, median +0.0015, from -0.0050 to +0.0069; after Holm positive 1, negative 1
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0020, from -0.0030 to +0.0034; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median -0.0006, from -0.0021 to +0.0013; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median -0.0042, from -0.0090 to +0.0033; after Holm positive 0, negative 0
+
+MiniLM-L6, laplace-bernoulli, standard reading: 18 collections (arguana, bioasq, bright-biology, bright-pony, climate-fever, cqadupstack-gaming, cqadupstack-webmasters, dbpedia-entity, miracl-en, nq, robust04-all, scidocs, signal1m, trec-covid, trec-news-all, trecdl19, trecdl20, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.991, from 0.450 to 0.997
+  nDCG@10: deterministic median 0.4507; mean - deterministic median +0.0000, from +0.0000 to +0.0000
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median -0.0001, from -0.0066 to +0.0462; above +0.005 in 3
+  pairs, top 200: ratio with sigma - margin: 18 collections, median -0.0391, from -0.1417 to -0.0052; after Holm positive 0, negative 16
+  pairs, top 200: sigma - predicted sigma: 18 collections, median -0.0014, from -0.0130 to +0.0055; after Holm positive 1, negative 3
+  pairs, judged only: ratio with sigma - margin: 7 collections, median -0.0173, from -0.0418 to -0.0120; after Holm positive 0, negative 6
+  pairs, judged only: sigma - predicted sigma: 7 collections, median -0.0018, from -0.0063 to +0.0041; after Holm positive 0, negative 1
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 8 collections, median +0.0028, from -0.0062 to +0.0081; after Holm positive 3, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 8 collections, median +0.0187, from -0.0059 to +0.0505; after Holm positive 5, negative 0
+
+MiniLM-L6, laplace-bernoulli, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median -0.0417, from -0.0598 to -0.0146; after Holm positive 0, negative 6
+  pairs, top 200: sigma - predicted sigma: 6 collections, median -0.0016, from -0.0057 to +0.0052; after Holm positive 0, negative 1
+  pairs, judged only: ratio with sigma - margin: 4 collections, median -0.0170, from -0.0509 to -0.0099; after Holm positive 0, negative 4
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0012, from -0.0062 to +0.0056; after Holm positive 0, negative 1
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median +0.0052, from +0.0004 to +0.0101; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median +0.0189, from +0.0019 to +0.0279; after Holm positive 0, negative 0
+
+MiniLM-L6, laplace-unit, standard reading: 18 collections (arguana, bioasq, bright-biology, bright-pony, climate-fever, cqadupstack-gaming, cqadupstack-webmasters, dbpedia-entity, miracl-en, nq, robust04-all, scidocs, signal1m, trec-covid, trec-news-all, trecdl19, trecdl20, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.552, from 0.082 to 0.752
+  nDCG@10: deterministic median 0.4507; mean - deterministic median +0.0000, from +0.0000 to +0.0000
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median +0.0007, from -0.0077 to +0.0427; above +0.005 in 6
+  pairs, top 200: ratio with sigma - margin: 18 collections, median +0.0003, from -0.0080 to +0.0166; after Holm positive 5, negative 6
+  pairs, top 200: sigma - predicted sigma: 18 collections, median -0.0008, from -0.0050 to +0.0017; after Holm positive 1, negative 5
+  pairs, judged only: ratio with sigma - margin: 7 collections, median +0.0005, from -0.0061 to +0.0028; after Holm positive 0, negative 1
+  pairs, judged only: sigma - predicted sigma: 7 collections, median -0.0002, from -0.0020 to +0.0012; after Holm positive 0, negative 1
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 8 collections, median +0.0006, from -0.0001 to +0.0052; after Holm positive 1, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 8 collections, median +0.0196, from -0.0059 to +0.0941; after Holm positive 3, negative 0
+
+MiniLM-L6, laplace-unit, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median +0.0008, from -0.0073 to +0.0064; after Holm positive 1, negative 1
+  pairs, top 200: sigma - predicted sigma: 6 collections, median -0.0013, from -0.0026 to +0.0011; after Holm positive 0, negative 2
+  pairs, judged only: ratio with sigma - margin: 4 collections, median +0.0017, from -0.0031 to +0.0022; after Holm positive 0, negative 0
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0013, from -0.0027 to +0.0003; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median +0.0010, from +0.0004 to +0.0040; after Holm positive 1, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median +0.0242, from -0.0020 to +0.0446; after Holm positive 1, negative 0
+
+MiniLM-L6 (evidential head), evidential, standard reading: 18 collections (arguana, bioasq, bright-biology, bright-pony, climate-fever, cqadupstack-gaming, cqadupstack-webmasters, dbpedia-entity, miracl-en, nq, robust04-all, scidocs, signal1m, trec-covid, trec-news-all, trecdl19, trecdl20, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.764, from 0.105 to 0.983
+  nDCG@10: deterministic median 0.4367; mean - deterministic median +0.0000, from +0.0000 to +0.0000
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median +0.0000, from -0.0006 to +0.0383; above +0.005 in 2
+  pairs, top 200: ratio with sigma - margin: 18 collections, median +0.0001, from -0.0005 to +0.0026; after Holm positive 3, negative 0
+  pairs, top 200: sigma - predicted sigma: 18 collections, median -0.0000, from -0.0005 to +0.0002; after Holm positive 0, negative 0
+  pairs, judged only: ratio with sigma - margin: 7 collections, median +0.0000, from -0.0011 to +0.0007; after Holm positive 0, negative 0
+  pairs, judged only: sigma - predicted sigma: 7 collections, median +0.0000, from -0.0011 to +0.0001; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 8 collections, median +0.0000, from -0.0001 to +0.0006; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 8 collections, median +0.0016, from +0.0002 to +0.0027; after Holm positive 2, negative 0
+
+MiniLM-L6 (evidential head), evidential, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median +0.0000, from -0.0003 to +0.0003; after Holm positive 0, negative 0
+  pairs, top 200: sigma - predicted sigma: 6 collections, median -0.0000, from -0.0003 to +0.0000; after Holm positive 0, negative 0
+  pairs, judged only: ratio with sigma - margin: 4 collections, median +0.0001, from -0.0020 to +0.0001; after Holm positive 0, negative 0
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0001, from -0.0020 to +0.0000; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median +0.0002, from -0.0000 to +0.0005; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median +0.0007, from +0.0004 to +0.0022; after Holm positive 0, negative 0
+
+MiniLM-L6 (evidential head), evidential-vacuity, standard reading: 18 collections (arguana, bioasq, bright-biology, bright-pony, climate-fever, cqadupstack-gaming, cqadupstack-webmasters, dbpedia-entity, miracl-en, nq, robust04-all, scidocs, signal1m, trec-covid, trec-news-all, trecdl19, trecdl20, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.907, from 0.194 to 0.992
+  nDCG@10: deterministic median 0.4367; mean - deterministic median +0.0000, from +0.0000 to +0.0000
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median +0.0000, from -0.0043 to +0.0024; above +0.005 in 0
+  pairs, top 200: ratio with sigma - margin: 18 collections, median +0.0106, from +0.0004 to +0.1231; after Holm positive 10, negative 0
+  pairs, top 200: sigma - predicted sigma: 18 collections, median -0.0004, from -0.0036 to +0.0010; after Holm positive 0, negative 0
+  pairs, judged only: ratio with sigma - margin: 7 collections, median +0.0045, from +0.0007 to +0.0167; after Holm positive 1, negative 0
+  pairs, judged only: sigma - predicted sigma: 7 collections, median -0.0002, from -0.0009 to +0.0031; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 8 collections, median +0.0015, from -0.0016 to +0.0184; after Holm positive 1, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 8 collections, median +0.0375, from -0.0035 to +0.0496; after Holm positive 6, negative 0
+
+MiniLM-L6 (evidential head), evidential-vacuity, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median +0.0026, from -0.0003 to +0.0280; after Holm positive 1, negative 0
+  pairs, top 200: sigma - predicted sigma: 6 collections, median +0.0000, from -0.0090 to +0.0039; after Holm positive 0, negative 0
+  pairs, judged only: ratio with sigma - margin: 4 collections, median +0.0042, from -0.0003 to +0.0147; after Holm positive 1, negative 0
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0006, from -0.0091 to +0.0077; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median +0.0007, from -0.0007 to +0.0350; after Holm positive 1, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median +0.0255, from +0.0043 to +0.0470; after Holm positive 2, negative 0
+
+Qwen2.5-7B-Instruct (pointwise), prompt-variation, standard reading: 9 collections (dbpedia-entity, miracl-en, robust04-all, signal1m, trec-covid, trec-news-all, trecdl19, trecdl20, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.656, from 0.565 to 0.682
+  nDCG@10: deterministic median 0.5100; mean - deterministic median +0.0382, from -0.0013 to +0.0559
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median -0.0026, from -0.0074 to +0.0033; above +0.005 in 0
+  pairs, top 200: ratio with sigma - margin: 9 collections, median +0.0191, from -0.0010 to +0.0482; after Holm positive 5, negative 0
+  pairs, top 200: sigma - predicted sigma: 9 collections, median -0.0177, from -0.0241 to -0.0083; after Holm positive 0, negative 8
+  pairs, judged only: ratio with sigma - margin: 7 collections, median +0.0027, from -0.0091 to +0.0366; after Holm positive 2, negative 0
+  pairs, judged only: sigma - predicted sigma: 7 collections, median -0.0158, from -0.0234 to -0.0004; after Holm positive 0, negative 6
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 7 collections, median +0.0227, from +0.0104 to +0.0415; after Holm positive 7, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 7 collections, median +0.0216, from -0.0108 to +0.0347; after Holm positive 4, negative 0
+
+Qwen2.5-7B-Instruct (pointwise), prompt-variation, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median +0.0335, from -0.0005 to +0.0578; after Holm positive 5, negative 0
+  pairs, top 200: sigma - predicted sigma: 6 collections, median -0.0124, from -0.0219 to -0.0055; after Holm positive 0, negative 4
+  pairs, judged only: ratio with sigma - margin: 4 collections, median +0.0259, from -0.0071 to +0.0497; after Holm positive 3, negative 0
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0141, from -0.0209 to -0.0021; after Holm positive 0, negative 2
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median +0.0212, from +0.0117 to +0.0308; after Holm positive 4, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median +0.0065, from -0.0186 to +0.0432; after Holm positive 1, negative 1
+
+bge-reranker-v2-m3, dropout, standard reading: 9 collections (bright-biology, bright-pony, dbpedia-entity, miracl-en, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.098, from 0.012 to 0.375
+  nDCG@10: deterministic median 0.4284; mean - deterministic median +0.0056, from -0.0079 to +0.0088
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median -0.0015, from -0.0071 to +0.0045; above +0.005 in 0
+  pairs, top 200: ratio with sigma - margin: 9 collections, median -0.0041, from -0.0244 to +0.0074; after Holm positive 0, negative 4
+  pairs, top 200: sigma - predicted sigma: 9 collections, median -0.0031, from -0.0238 to +0.0009; after Holm positive 0, negative 5
+  pairs, judged only: ratio with sigma - margin: 5 collections, median -0.0024, from -0.0037 to +0.0020; after Holm positive 0, negative 0
+  pairs, judged only: sigma - predicted sigma: 5 collections, median -0.0028, from -0.0030 to +0.0034; after Holm positive 0, negative 1
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 5 collections, median +0.0022, from +0.0022 to +0.0034; after Holm positive 1, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 5 collections, median +0.0044, from +0.0028 to +0.0054; after Holm positive 0, negative 0
+
+bge-reranker-v2-m3, dropout, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median -0.0048, from -0.0077 to +0.0025; after Holm positive 0, negative 4
+  pairs, top 200: sigma - predicted sigma: 6 collections, median -0.0022, from -0.0044 to -0.0005; after Holm positive 0, negative 1
+  pairs, judged only: ratio with sigma - margin: 4 collections, median -0.0047, from -0.0060 to -0.0021; after Holm positive 0, negative 2
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0017, from -0.0031 to -0.0007; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median +0.0012, from -0.0019 to +0.0033; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median +0.0010, from -0.0041 to +0.0042; after Holm positive 0, negative 0
+
+bge-reranker-v2-m3, laplace-bernoulli, standard reading: 18 collections (arguana, bioasq, bright-biology, bright-pony, climate-fever, cqadupstack-gaming, cqadupstack-webmasters, dbpedia-entity, miracl-en, nq, robust04-all, scidocs, signal1m, trec-covid, trec-news-all, trecdl19, trecdl20, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.889, from 0.252 to 0.990
+  nDCG@10: deterministic median 0.4730; mean - deterministic median +0.0000, from +0.0000 to +0.0000
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median -0.0002, from -0.0070 to +0.0185; above +0.005 in 2
+  pairs, top 200: ratio with sigma - margin: 18 collections, median -0.0171, from -0.1243 to +0.0027; after Holm positive 0, negative 15
+  pairs, top 200: sigma - predicted sigma: 18 collections, median -0.0012, from -0.0152 to +0.0082; after Holm positive 1, negative 5
+  pairs, judged only: ratio with sigma - margin: 7 collections, median -0.0067, from -0.0084 to +0.0037; after Holm positive 0, negative 3
+  pairs, judged only: sigma - predicted sigma: 7 collections, median -0.0010, from -0.0047 to +0.0010; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 8 collections, median +0.0017, from -0.0001 to +0.0079; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 8 collections, median +0.0018, from -0.0050 to +0.0120; after Holm positive 0, negative 0
+
+bge-reranker-v2-m3, laplace-bernoulli, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median -0.0165, from -0.0386 to -0.0071; after Holm positive 0, negative 6
+  pairs, top 200: sigma - predicted sigma: 6 collections, median -0.0046, from -0.0075 to -0.0018; after Holm positive 0, negative 3
+  pairs, judged only: ratio with sigma - margin: 4 collections, median -0.0132, from -0.0210 to -0.0044; after Holm positive 0, negative 4
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0046, from -0.0070 to -0.0005; after Holm positive 0, negative 2
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median +0.0007, from -0.0015 to +0.0027; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median +0.0006, from -0.0043 to +0.0030; after Holm positive 0, negative 0
+
+bge-reranker-v2-m3, laplace-unit, standard reading: 18 collections (arguana, bioasq, bright-biology, bright-pony, climate-fever, cqadupstack-gaming, cqadupstack-webmasters, dbpedia-entity, miracl-en, nq, robust04-all, scidocs, signal1m, trec-covid, trec-news-all, trecdl19, trecdl20, webis-touche2020)
+  variance of sigma explained by the mean (or by the score): median 0.274, from -0.014 to 0.878
+  nDCG@10: deterministic median 0.4730; mean - deterministic median +0.0000, from +0.0000 to +0.0000
+  risk with the constant chosen on other queries, held-out gain over the mean in nDCG@10: median -0.0000, from -0.0083 to +0.0236; above +0.005 in 4
+  pairs, top 200: ratio with sigma - margin: 18 collections, median -0.0000, from -0.0060 to +0.0282; after Holm positive 6, negative 3
+  pairs, top 200: sigma - predicted sigma: 18 collections, median -0.0014, from -0.0091 to +0.0039; after Holm positive 1, negative 7
+  pairs, judged only: ratio with sigma - margin: 7 collections, median -0.0014, from -0.0030 to +0.0034; after Holm positive 0, negative 0
+  pairs, judged only: sigma - predicted sigma: 7 collections, median +0.0002, from -0.0006 to +0.0016; after Holm positive 1, negative 0
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 8 collections, median +0.0029, from -0.0006 to +0.0070; after Holm positive 0, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 8 collections, median +0.0032, from +0.0003 to +0.0104; after Holm positive 1, negative 0
+
+bge-reranker-v2-m3, laplace-unit, strict reading: 6 collections (dbpedia-entity, robust04-all, signal1m, trec-covid, trec-news-all, webis-touche2020)
+  pairs, top 200: ratio with sigma - margin: 6 collections, median -0.0013, from -0.0019 to +0.0049; after Holm positive 0, negative 1
+  pairs, top 200: sigma - predicted sigma: 6 collections, median -0.0021, from -0.0057 to +0.0003; after Holm positive 0, negative 2
+  pairs, judged only: ratio with sigma - margin: 4 collections, median -0.0011, from -0.0025 to -0.0000; after Holm positive 0, negative 0
+  pairs, judged only: sigma - predicted sigma: 4 collections, median -0.0010, from -0.0045 to +0.0005; after Holm positive 0, negative 1
+  calibration, judged: ERCE with temperature, sigma - predicted sigma: 4 collections, median +0.0016, from -0.0023 to +0.0073; after Holm positive 1, negative 0
+  calibration, judged: ERCE with temperature, sigma - deterministic: 4 collections, median +0.0002, from -0.0055 to +0.0104; after Holm positive 0, negative 0

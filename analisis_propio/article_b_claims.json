@@ -15,38 +15,53 @@
   "id": "S2",
   "part": "1 dispersion with controls",
   "status": "supported",
-  "statement": "Without the 24 rows of the evidential head (143 rows): the bound of 100 on the temperature affected 11 rows, all through the dispersion; removing it changes the reading of dispersion against deterministic in 3 rows.",
-  "file": "out/p171_report.txt",
-  "script": "p171_calibration_counts_143.py",
+  "statement": "Main inventory of the calibration study (117 rows, one training run per model and procedure, without the evidential head): the bound of 100 on the temperature affected 11 rows, all through the dispersion; removing it changes the label of dispersion against the deterministic score in 3.",
+  "file": "out/p176_report.txt",
+  "script": "p176_calibration_inventory.py",
   "quotes": [
-   "  rows with a median temperature at the first bound: 11, through the dispersion 11, through the deterministic score 0",
-   "  rows whose reading of dispersion against deterministic changes with the wider bound: 3"
+   "counts of the 143 rows compared with out/p171_report.txt: 9, not found: 0",
+   "GATE PASSED",
+   "== main inventory, one run per configuration ==",
+   "rows: 117",
+   "rows with a median temperature at the first bound: 11, through the dispersion 11, through the deterministic score 0",
+   "rows whose reading of dispersion against deterministic changes with the wider bound: 3"
   ]
  },
  {
   "id": "S3",
   "part": "1 dispersion with controls",
   "status": "supported, point values",
-  "statement": "One temperature is not always a sufficient control: on the 143 rows the isotonic regression lowers the held-out ERCE by 0.005 or more in 14 (deterministic) and 37 (dispersion) rows; Platt scaling in 0 and 13.",
-  "file": "out/p171_report.txt",
-  "script": "p171_calibration_counts_143.py",
+  "statement": "One temperature is not always a sufficient control: on the 117 rows of the main inventory the isotonic regression lowers the held-out ERCE by 0.005 or more in 10 (deterministic) and 27 (dispersion); Platt in 0 and 13.",
+  "file": "out/p176_report.txt",
+  "script": "p176_calibration_inventory.py",
   "quotes": [
-   "  isotonic lowers the ERCE of the temperature by 0.005 or more: deterministic 14, dispersion 37",
-   "  platt lowers the ERCE of the temperature by 0.005 or more: deterministic 0, dispersion 13"
+   "counts of the 143 rows compared with out/p171_report.txt: 9, not found: 0",
+   "GATE PASSED",
+   "platt lowers the ERCE of the temperature by 0.005 or more: deterministic 0, dispersion 13",
+   "isotonic lowers the ERCE of the temperature by 0.005 or more: deterministic 10, dispersion 27"
   ]
  },
  {
   "id": "S3b",
   "part": "1 dispersion with controls",
   "status": "supported",
-  "statement": "On the 143 rows, with intervals from resamples of queries, under the isotonic regression the dispersion is labelled lower (better) than the deterministic score in 0 rows, equivalent in 36, higher in 6, smaller than the margin in 5 and no difference is detected in 96; against the dispersion predicted from the mean it is equivalent in 96 and no difference is detected in 47. Brier score lower in 61 of 143 and logarithmic loss in 62, concentrated in whole-network dropout of BERT-L4 (23 of 23 and 20 of 23).",
-  "file": "out/p171_report.txt",
-  "script": "p171_calibration_counts_143.py",
+  "statement": "On the 117 rows of the main inventory, with intervals from resamples of queries: under the isotonic regression the dispersion is better calibrated than the deterministic score in 0, equivalent in 32, worse in 5, smaller than the margin in 4, no difference detected in 76 (median +0.0007); against predicted dispersion equivalent 72, no difference 45; under the temperature 3 better, 5 equivalent, 13 worse, 1 smaller, 95 no difference. Brier lower with dispersion in 49 of 117 and logarithmic loss in 47; BERT-L4 whole network Brier lower in 12 of 12, logarithmic loss in 10 of 12. The 29 rows of repeated runs: isotonic better in 0; against predicted dispersion equivalent 24, no difference 5.",
+  "file": "out/p176_report.txt",
+  "script": "p176_calibration_inventory.py",
   "quotes": [
-   "  isotonic, dispersion minus deterministic: equivalent 36, higher 6, difference smaller than the margin 5, no difference detected 96; median +0.0006",
-   "  isotonic, dispersion minus predicted dispersion: equivalent 96, no difference detected 47; median +0.0002",
-   "  temperature, dispersion minus deterministic: equivalent 6, higher 18, lower 5, difference smaller than the margin 1, no difference detected 113; median +0.0028",
-   "  Brier score 61 of 143, median difference +0.00060; logarithmic loss 62 of 143, median difference +0.00172; ERCE 56 of 143, median difference +0.00063"
+   "counts of the 143 rows compared with out/p171_report.txt: 9, not found: 0",
+   "GATE PASSED",
+   "temperature, dispersion minus deterministic: equivalent 5, higher 13, lower 3, difference smaller than the margin 1, no difference detected 95; median +0.0028",
+   "temperature, dispersion minus predicted dispersion: equivalent 52, higher 6, difference smaller than the margin 2, no difference detected 57; median +0.0015",
+   "isotonic, dispersion minus deterministic: equivalent 32, higher 5, difference smaller than the margin 4, no difference detected 76; median +0.0007",
+   "isotonic, dispersion minus predicted dispersion: equivalent 72, no difference detected 45; median +0.0003",
+   "isotonic regression: Brier score lower with dispersion in 49 of 117; logarithmic loss lower in 47 of 117",
+   "BERT-L4 full_B rows 6 (runs first; collections 4): Brier lower in 6 (median -0.00236), logarithmic loss lower in 5 (median -0.00663)",
+   "BERT-L4 full_D rows 6 (runs first; collections 4): Brier lower in 6 (median -0.00346), logarithmic loss lower in 5 (median -0.01104)",
+   "== repeated runs, left out of the main inventory ==",
+   "rows: 29",
+   "isotonic, dispersion minus deterministic: equivalent 4, higher 1, difference smaller than the margin 1, no difference detected 23; median +0.0003",
+   "isotonic, dispersion minus predicted dispersion: equivalent 24, no difference detected 5; median +0.0000"
   ]
  },
  {
@@ -464,14 +479,19 @@
   "id": "S11",
   "part": "sigma",
   "status": "supported, found after the fact",
-  "statement": "On the six collections with the small BERT re-rankers (standard relevance), the unscaled ERCE of the probability with dispersion is higher than the deterministic one in 21 of 21 rows with dropout in the head alone (median +0.0621) and lower in 13 of 23 rows with dropout in the whole network (median -0.0133, higher in 6); with one temperature the medians are +0.0054 and +0.0011, with no difference detected in 14 of 21 and 15 of 23 rows.",
-  "file": "out/p173_report.txt",
-  "script": "p173_sign_by_place_of_dropout.py",
+  "statement": "Main inventory, small BERT re-rankers, standard relevance, six collections: with dropout in the head alone the unscaled ERCE with dispersion is higher in 9 of 9 rows (median +0.0912); with dropout in the whole network it is lower in 11 of 16 and higher in 4 (median -0.0210); after one temperature per signal the medians are -0.0007 and +0.0007 and no difference is detected in 7 of 9 and 11 of 16.",
+  "file": "out/p176_report.txt",
+  "script": "p176_calibration_inventory.py",
   "quotes": [
-   "  no recalibration: median difference +0.0621; negative in 0 of 21; labels {'higher': 21}",
-   "  no recalibration: median difference -0.0133; negative in 17 of 23; labels {'lower': 13, 'no difference detected': 4, 'higher': 6}",
-   "  temperature:      median difference +0.0011; negative in 10 of 23; labels {'no difference detected': 15, 'equivalent': 3, 'lower': 5}",
-   "  temperature:      median difference +0.0054; negative in 8 of 21; labels {'no difference detected': 14, 'higher': 7}"
+   "counts of the 143 rows compared with out/p171_report.txt: 9, not found: 0",
+   "GATE PASSED",
+   "== by place of dropout (p173), main inventory: small BERT, standard relevance, six collections ==",
+   "dropout in the head alone: 9 rows (BERT-L2 head s1 6, BERT-L4 head s1 3)",
+   "no recalibration: median difference +0.0912; negative in 0 of 9; labels {'higher': 9}",
+   "temperature: median difference -0.0007; negative in 5 of 9; labels {'no difference detected': 7, 'higher': 2}",
+   "dropout in the whole network: 16 rows (BERT-L2 full_B first 4, BERT-L2 full_D first 4, BERT-L4 full_B first 4, BERT-L4 full_D first 4)",
+   "no recalibration: median difference -0.0210; negative in 12 of 16; labels {'lower': 11, 'higher': 4, 'no difference detected': 1}",
+   "temperature: median difference +0.0007; negative in 7 of 16; labels {'no difference detected': 11, 'equivalent': 2, 'lower': 3}"
   ]
  },
  {
@@ -720,6 +740,20 @@
    "minilm6 qwen14bmb triviaqa k5 share that passes 0.9217 | confidence exactly 0 in 0.0853 | all: confidence 0.7962, score 0.6477 | passing only: confidence 0.7777, score 0.6188",
    "minilm6 qwen14bmb nq k10 share that passes 0.9217 | confidence exactly 0 in 0.0756 | all: confidence 0.8054, score 0.6130 | passing only: confidence 0.7943, score 0.6075",
    "minilm6 qwen14bmb triviaqa k10 share that passes 0.9303 | confidence exactly 0 in 0.0843 | all: confidence 0.7942, score 0.6454 | passing only: confidence 0.7780, score 0.6237"
+  ]
+ },
+ {
+  "id": "S15",
+  "part": "sigma",
+  "status": "exploratory, fourth source",
+  "statement": "Pointwise re-ranker based on Qwen2.5-7B with five wordings of the prompt: the mean of the wordings improves nDCG@10 over one wording by a median of +0.0382 on 9 collections; with a temperature per signal, on 7 collections, the ERCE with dispersion is higher than with predicted dispersion in 7 of 7 (median +0.0227) and higher than the deterministic one in 4 of 7 (median +0.0216).",
+  "file": "out/p107_report.txt",
+  "script": "p107_public_sources.py",
+  "quotes": [
+   "Qwen2.5-7B-Instruct (pointwise), prompt-variation, standard reading: 9 collections (dbpedia-entity, miracl-en, robust04-all, signal1m, trec-",
+   "nDCG@10: deterministic median 0.5100; mean - deterministic median +0.0382, from -0.0013 to +0.0559",
+   "calibration, judged: ERCE with temperature, sigma - predicted sigma: 7 collections, median +0.0227, from +0.0104 to +0.0415; after Holm positive 7, negative 0",
+   "calibration, judged: ERCE with temperature, sigma - deterministic: 7 collections, median +0.0216, from -0.0108 to +0.0347; after Holm positive 4, negative 0"
   ]
  }
 ]
