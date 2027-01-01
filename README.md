@@ -23,11 +23,22 @@ prints one line per claim and ends with `ALL BACKED`.
 
 The folder keeps its original name because the scripts use it as a path.
 
+## Rerun
+
+```
+pip install -r requirements.txt
+python analisis_propio/p157_confirmation_with_the_judge.py table     # the confirmation table, from the stored rows of the 16 conditions
+python analisis_propio/p157_confirmation_with_the_judge.py all 8     # refits the 16 conditions from the stored signals and verdicts
+python analisis_propio/p158_reference_calibrators.py run 8          # the calibration rows, from the stored pairs
+```
+
+These commands need the data described below.
+
 ## Data
 
-The pools of passages, the generated answers, the verdicts of the judge and the model checkpoints are not in this
-repository. The scripts read them from `~/replica_cohen/`. Without them the analyses cannot be rerun, but every output
-that backs a claim of the article is here.
+The pools of passages, the generated answers, the verdicts of the judge, the matrices of signals and the model
+checkpoints are not in this repository. The scripts read them from `~/replica_cohen/`. Without them the analyses cannot
+be rerun, but every output that backs a claim of the article is here, and the check above verifies each of them.
 
 ## Article
 
