@@ -746,7 +746,7 @@
   "id": "S15",
   "part": "sigma",
   "status": "exploratory, fourth source",
-  "statement": "Pointwise re-ranker based on Qwen2.5-7B with five wordings of the prompt: the mean of the wordings improves nDCG@10 over one wording by a median of +0.0382 on 9 collections; with a temperature per signal, on 7 collections, the ERCE with dispersion is higher than with predicted dispersion in 7 of 7 (median +0.0227) and higher than the deterministic one in 4 of 7 (median +0.0216).",
+  "statement": "Pointwise re-ranker based on Qwen2.5-7B with five wordings of the prompt: the mean of the wordings improves nDCG@10 over one wording by a median of +0.0397 on the seven collections of the calibration study (+0.0382 on nine); with a temperature per signal, on 7 collections, the ERCE with dispersion is higher than with predicted dispersion in 7 of 7 (median +0.0227) and against the deterministic one higher in 4 of 7 and lower in 1, Robust04 (median +0.0216). The median on seven collections is backed by S19 (out/p177_report.txt); the pointwise label lower of Robust04 is in out/p107_summary.csv and out/p132_report_llm.txt, and is not a gain after Holm.",
   "file": "out/p107_report.txt",
   "script": "p107_public_sources.py",
   "quotes": [
@@ -754,6 +754,122 @@
    "nDCG@10: deterministic median 0.5100; mean - deterministic median +0.0382, from -0.0013 to +0.0559",
    "calibration, judged: ERCE with temperature, sigma - predicted sigma: 7 collections, median +0.0227, from +0.0104 to +0.0415; after Holm positive 7, negative 0",
    "calibration, judged: ERCE with temperature, sigma - deterministic: 7 collections, median +0.0216, from -0.0108 to +0.0347; after Holm positive 4, negative 0"
+  ]
+ },
+ {
+  "id": "S16",
+  "part": "sigma",
+  "status": "exploratory, post hoc (after the gates of p141)",
+  "statement": "Evidential re-ranker trained here with the loss stated in the article of Yoon and Sael (divergence from the learned Dirichlet to the uniform one; their released code uses the reverse direction) (BERT-base, MS MARCO): on the exploratory questions of TriviaQA and PopQA its uncertainty over the strong control with the evidential score is equivalent in 16 of 16 conditions (mean -0.0009 and -0.0001); the evidential score over the strong control is equivalent in 14 and smaller than the margin in 2.",
+  "file": "out/p141i_report.txt",
+  "script": "p141i_evidential_detection.py",
+  "quotes": [
+   "evidential uncertainty over the strong control with the evidential score, triviaqa: 8 conditions, equivalent 8; mean difference -0.0009",
+   "evidential score over the strong control, triviaqa: 8 conditions, equivalent 6, difference smaller than the margin 2; mean difference +0.0030",
+   "evidential uncertainty over the strong control with the evidential score, popqa: 8 conditions, equivalent 8; mean difference -0.0001",
+   "evidential score over the strong control, popqa: 8 conditions, equivalent 8; mean difference +0.0006"
+  ]
+ },
+ {
+  "id": "S17",
+  "part": "sigma",
+  "status": "exploratory, not confirmed (HotpotQA and transfer were outside the confirmation)",
+  "statement": "Judge label, transfer between collections, logistic regression: Laplace dispersion with bge over the strong control qualifies on HotpotQA in 4 of 4 conditions (unit weights) and 3 of 4 (logistic weights), and the same with the control with shape features; inside HotpotQA unit-weight Laplace with MiniLM qualifies in 1 of 4 plus 3 of 6 conditions with logistic regression, none with boosted trees.",
+  "file": "out/p147_report.txt",
+  "script": "p147_judge_label.py",
+  "quotes": [
+   "laplace       sigma over the stronger control, logistic, transfer  nq 0 of 4 (mean -0.0058) | hotpotqa 3 of 4 (mean +0.0125)",
+   "laplace_unit  sigma over the stronger control, logistic, transfer  nq 0 of 4 (mean +0.0030) | hotpotqa 4 of 4 (mean +0.0179)",
+   "laplace_unit  sigma over the stronger control, logistic            nq 0 of 4 (mean -0.0024) | hotpotqa 1 of 4 (mean +0.0092)",
+   "laplace_unit  sigma over the stronger control, logistic            nq 0 of 6 (mean -0.0023) | hotpotqa 3 of 6 (mean +0.0101)"
+  ]
+ },
+ {
+  "id": "S18",
+  "part": "sigma",
+  "status": "exploratory, same as S17 with the expanded control",
+  "statement": "With the control with shape features the counts of S17 for bge under transfer stay at 3 of 4 and 4 of 4, and the within-collection gains of MiniLM disappear.",
+  "file": "out/p154_report.txt",
+  "script": "p154_more_analyses_with_the_judge.py",
+  "quotes": [
+   "laplace       sigma over the control with shape features, logistic, transfer                 nq 0 of 4 (mean -0.0044) | hotpotqa 3 of 4 (mean +0.0120)",
+   "laplace_unit  sigma over the control with shape features, logistic, transfer                 nq 0 of 4 (mean -0.0003) | hotpotqa 4 of 4 (mean +0.0193)",
+   "laplace_unit  sigma over the control with shape features, logistic                           nq 0 of 4 (mean -0.0022) | hotpotqa 0 of 4 (mean +0.0064)"
+  ]
+ },
+ {
+  "id": "S19",
+  "part": "sigma",
+  "status": "check not planned, made after the results",
+  "statement": "Place of dropout on the four shared collections with the same training run: head alone higher in 8 of 8 rows (median +0.0571); language-model re-ranker: ranking gain +0.0397 on the seven collections of the calibration study.",
+  "file": "out/p177_report.txt",
+  "script": "p177_balance_checks.py",
+  "quotes": [
+   "head: 8 rows | no recalibration: median +0.0571, {'higher': 8}",
+   "the seven of the calibration study: median +0.0397"
+  ]
+ },
+ {
+  "id": "S20",
+  "part": "sigma",
+  "status": "gates fixed before the analysis; failed",
+  "statement": "Evidential model of p141: the most frequent uncertainty value rounded to four decimals covers 0.269 (TREC-COVID) to 0.754 (SciDocs) of the passages of the eight calibration collections; nDCG@10 more than 0.02 below the twin in 4 of 18 collections (Signal-1M, BRIGHT pony, NQ, TREC DL 2020).",
+  "file": "out/p141g_gate_log.txt",
+  "script": "p141_evidential_twins.py",
+  "quotes": [
+   "scidocs                  nDCG@10 evidential 0.1395, twin 0.0804 (+0.0591); most frequent uncertainty covers 0.754 of the passages",
+   "trec-covid               nDCG@10 evidential 0.6295, twin 0.6255 (+0.0040); most frequent uncertainty covers 0.269 of the passages",
+   "trecdl20                 nDCG@10 evidential 0.6132, twin 0.6419 (-0.0286)",
+   "signal1m                 nDCG@10 evidential 0.2300, twin 0.2592 (-0.0292)",
+   "bright-pony              nDCG@10 evidential 0.0795, twin 0.1432 (-0.0637)",
+   "nq                       nDCG@10 evidential 0.4388, twin 0.4590 (-0.0201)",
+   "GATE FAILED: 18 pools compared"
+  ]
+ },
+ {
+  "id": "S21",
+  "part": "sigma",
+  "status": "planned analysis, labels without a prediction for Laplace",
+  "statement": "Transfer from BM25 to other first stages, judge label: unit-weight Laplace dispersion is higher in 3 of 8 conditions with the dense stage and 4 of 8 with the hybrid stage, all in PopQA; logistic-weight Laplace in 1 of 8 with each.",
+  "file": "out/p159b_report.txt",
+  "script": "p159b_confirmation_other_first_stage.py",
+  "quotes": [
+   "laplace_unit (no prediction): higher in 3 of 8 (mean +0.0066)",
+   "laplace_unit (no prediction): higher in 4 of 8 (mean +0.0089)",
+   "laplace (no prediction): higher in 1 of 8 (mean +0.0037)",
+   "laplace (no prediction): higher in 1 of 8 (mean +0.0047)",
+   "DPR-multi was trained with the training questions of TriviaQA and not with PopQA"
+  ]
+ },
+ {
+  "id": "D6",
+  "part": "delivery",
+  "status": "post hoc (after the confirmation, same new questions)",
+  "statement": "Certified delivery rule with the retrieval and reader signals, with and without the dispersion of each source (mean scores on both sides), judge label, 16 confirmation conditions, 100 partitions, targets 0.30 and 0.20: more correct answers delivered (a median gain of at least 0.01 over the 100 partitions and a positive difference in at least 95 of them) in 0 of 8 conditions of each collection for dropout and both Laplace versions; median differences from -0.0017 to +0.0022 (dropout) and from -0.0028 to +0.0033 (Laplace).",
+  "file": "out/p178_report.txt",
+  "script": "p178_delivery_with_dispersion.py",
+  "quotes": [
+   "target 0.30, public       popqa   : more in 0 of 8, fewer in 0; median difference from -0.0010 to +0.0015",
+   "target 0.20, public       triviaqa: more in 0 of 8, fewer in 0; median difference from -0.0017 to +0.0013",
+   "target 0.20, public       popqa   : more in 0 of 8, fewer in 0; median difference from -0.0015 to +0.0022",
+   "target 0.30, laplace      popqa   : more in 0 of 8, fewer in 0; median difference from -0.0028 to +0.0007",
+   "target 0.30, laplace_unit popqa   : more in 0 of 8, fewer in 0; median difference from -0.0027 to +0.0033",
+   "target 0.20, laplace      triviaqa: more in 0 of 8, fewer in 0; median difference from -0.0003 to +0.0032",
+   "reading of the plan, dropout, popqa, target 0.30: more in 0 of 8; the sentence stands with at most 1: STANDS"
+  ]
+ },
+ {
+  "id": "S22",
+  "part": "sigma",
+  "status": "planned (p175_NOTA_2026-12-30.md), out of fold inside the new questions, no expectation fixed",
+  "statement": "Language-model re-ranker (Qwen2.5-7B, five wordings) as a second model on the delivered passages, new questions of TriviaQA and PopQA, judge label: the dispersion across wordings over the strong control with their mean is equivalent in 16 of 16 conditions (mean -0.0005 and +0.0005); the mean of the wordings over the strong control is higher in 8 of 8 (TriviaQA, mean +0.0519) and 4 of 8 (PopQA, mean +0.0083).",
+  "file": "out/p175b_report.txt",
+  "script": "p175b_llm_wording_detection.py",
+  "quotes": [
+   "dispersion of the wordings over the strong control with their mean, triviaqa2: 8 conditions, equivalent 8; mean difference -0.0005",
+   "mean of the wordings over the strong control, triviaqa2: 8 conditions, higher 8; mean difference +0.0519",
+   "dispersion of the wordings over the strong control with their mean, popqa2: 8 conditions, equivalent 8; mean difference +0.0005",
+   "mean of the wordings over the strong control, popqa2: 8 conditions, higher 4, equivalent 4; mean difference +0.0083"
   ]
  }
 ]

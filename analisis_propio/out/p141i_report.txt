@@ -1,0 +1,70 @@
+
+== triviaqa, minilm6, qwen7b, k=5: 3000 questions, wrong by the judge 0.2390; AUROC control 0.7357, control+mean 0.7398, control+mean+dispersion 0.7388 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0010 [-0.0042, +0.0019] equivalent
+  evidential score over the strong control: +0.0042 [-0.0007, +0.0094] equivalent
+
+== triviaqa, minilm6, phi35, k=5: 3000 questions, wrong by the judge 0.2607; AUROC control 0.7323, control+mean 0.7403, control+mean+dispersion 0.7389 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0014 [-0.0037, +0.0010] equivalent
+  evidential score over the strong control: +0.0081 [+0.0013, +0.0148] difference smaller than the margin
+
+== triviaqa, minilm6, qwen7b, k=10: 3000 questions, wrong by the judge 0.2190; AUROC control 0.7322, control+mean 0.7344, control+mean+dispersion 0.7346 ==
+  evidential uncertainty over the strong control with the evidential score: +0.0003 [-0.0031, +0.0035] equivalent
+  evidential score over the strong control: +0.0021 [-0.0022, +0.0065] equivalent
+
+== triviaqa, minilm6, phi35, k=10: 3000 questions, wrong by the judge 0.2657; AUROC control 0.7330, control+mean 0.7381, control+mean+dispersion 0.7377 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0004 [-0.0020, +0.0012] equivalent
+  evidential score over the strong control: +0.0051 [+0.0000, +0.0105] difference smaller than the margin
+
+== triviaqa, bgem3, qwen7b, k=5: 3000 questions, wrong by the judge 0.2087; AUROC control 0.7941, control+mean 0.7952, control+mean+dispersion 0.7938 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0014 [-0.0026, -0.0002] equivalent
+  evidential score over the strong control: +0.0011 [-0.0025, +0.0051] equivalent
+
+== triviaqa, bgem3, phi35, k=5: 3000 questions, wrong by the judge 0.2270; AUROC control 0.8005, control+mean 0.8011, control+mean+dispersion 0.8001 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0010 [-0.0017, -0.0003] equivalent
+  evidential score over the strong control: +0.0005 [-0.0018, +0.0028] equivalent
+
+== triviaqa, bgem3, qwen7b, k=10: 3000 questions, wrong by the judge 0.2040; AUROC control 0.7846, control+mean 0.7855, control+mean+dispersion 0.7845 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0010 [-0.0018, -0.0003] equivalent
+  evidential score over the strong control: +0.0009 [-0.0029, +0.0046] equivalent
+
+== triviaqa, bgem3, phi35, k=10: 3000 questions, wrong by the judge 0.2343; AUROC control 0.7996, control+mean 0.8014, control+mean+dispersion 0.8002 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0012 [-0.0023, -0.0002] equivalent
+  evidential score over the strong control: +0.0018 [-0.0018, +0.0053] equivalent
+
+== popqa, minilm6, qwen7b, k=5: 3000 questions, wrong by the judge 0.5643; AUROC control 0.8447, control+mean 0.8455, control+mean+dispersion 0.8458 ==
+  evidential uncertainty over the strong control with the evidential score: +0.0002 [-0.0011, +0.0015] equivalent
+  evidential score over the strong control: +0.0008 [-0.0008, +0.0025] equivalent
+
+== popqa, minilm6, phi35, k=5: 3000 questions, wrong by the judge 0.5797; AUROC control 0.8428, control+mean 0.8430, control+mean+dispersion 0.8426 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0004 [-0.0011, +0.0003] equivalent
+  evidential score over the strong control: +0.0002 [-0.0011, +0.0016] equivalent
+
+== popqa, minilm6, qwen7b, k=10: 3000 questions, wrong by the judge 0.5627; AUROC control 0.8457, control+mean 0.8457, control+mean+dispersion 0.8459 ==
+  evidential uncertainty over the strong control with the evidential score: +0.0003 [-0.0007, +0.0013] equivalent
+  evidential score over the strong control: -0.0001 [-0.0016, +0.0014] equivalent
+
+== popqa, minilm6, phi35, k=10: 3000 questions, wrong by the judge 0.5680; AUROC control 0.8294, control+mean 0.8294, control+mean+dispersion 0.8293 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0001 [-0.0009, +0.0006] equivalent
+  evidential score over the strong control: -0.0000 [-0.0012, +0.0013] equivalent
+
+== popqa, bgem3, qwen7b, k=5: 3000 questions, wrong by the judge 0.5493; AUROC control 0.8598, control+mean 0.8600, control+mean+dispersion 0.8600 ==
+  evidential uncertainty over the strong control with the evidential score: +0.0000 [-0.0006, +0.0007] equivalent
+  evidential score over the strong control: +0.0001 [-0.0014, +0.0016] equivalent
+
+== popqa, bgem3, phi35, k=5: 3000 questions, wrong by the judge 0.5620; AUROC control 0.8510, control+mean 0.8518, control+mean+dispersion 0.8520 ==
+  evidential uncertainty over the strong control with the evidential score: +0.0002 [-0.0011, +0.0015] equivalent
+  evidential score over the strong control: +0.0008 [-0.0009, +0.0024] equivalent
+
+== popqa, bgem3, qwen7b, k=10: 3000 questions, wrong by the judge 0.5503; AUROC control 0.8641, control+mean 0.8659, control+mean+dispersion 0.8660 ==
+  evidential uncertainty over the strong control with the evidential score: +0.0001 [-0.0009, +0.0011] equivalent
+  evidential score over the strong control: +0.0018 [-0.0003, +0.0039] equivalent
+
+== popqa, bgem3, phi35, k=10: 3000 questions, wrong by the judge 0.5597; AUROC control 0.8516, control+mean 0.8529, control+mean+dispersion 0.8521 ==
+  evidential uncertainty over the strong control with the evidential score: -0.0008 [-0.0017, +0.0002] equivalent
+  evidential score over the strong control: +0.0012 [-0.0008, +0.0033] equivalent
+
+== per contrast and collection ==
+  evidential uncertainty over the strong control with the evidential score, triviaqa: 8 conditions, equivalent 8; mean difference -0.0009
+  evidential score over the strong control, triviaqa: 8 conditions, equivalent 6, difference smaller than the margin 2; mean difference +0.0030
+  evidential uncertainty over the strong control with the evidential score, popqa: 8 conditions, equivalent 8; mean difference -0.0001
+  evidential score over the strong control, popqa: 8 conditions, equivalent 8; mean difference +0.0006

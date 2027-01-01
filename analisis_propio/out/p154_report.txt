@@ -1,0 +1,120 @@
+LABEL: the judge model says the answer is not correct.
+
+################ p149 ################
+56 conditions; label: exact match; 'higher' after Holm inside each family, with the margin of 0.01
+
+bgem3, first two readers
+  public        sigma over the control with shape features, logistic                           nq 0 of 4 (mean -0.0006) | hotpotqa 0 of 4 (mean +0.0006) | triviaqa 0 of 4 (mean -0.0003) | popqa 0 of 4 (mean +0.0027)
+  public        sigma over the control with shape features, boosted trees                      nq 0 of 4 (mean -0.0010) | hotpotqa 0 of 4 (mean +0.0005) | triviaqa 0 of 4 (mean +0.0001) | popqa 0 of 4 (mean +0.0005)
+  public        sigma over the control with shape features + reader confidence, logistic       nq 0 of 4 (mean +0.0011) | hotpotqa 0 of 4 (mean +0.0002) | triviaqa 0 of 4 (mean -0.0001) | popqa 0 of 4 (mean +0.0031)
+  public        sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 4 (mean +0.0045) | hotpotqa 0 of 4 (mean +0.0011) | triviaqa 0 of 4 (mean +0.0008) | popqa 0 of 4 (mean +0.0013)
+  public        sigma over the control with shape features, logistic, transfer                 nq 0 of 4 (mean +0.0060) | hotpotqa 0 of 4 (mean -0.0031) | triviaqa 0 of 4 (mean -0.0019) | popqa 0 of 4 (mean +0.0059)
+  laplace       sigma over the control with shape features, logistic                           nq 0 of 4 (mean -0.0046) | hotpotqa 0 of 4 (mean +0.0003) | triviaqa 0 of 4 (mean -0.0006) | popqa 0 of 4 (mean +0.0054)
+  laplace       sigma over the control with shape features, boosted trees                      nq 0 of 4 (mean -0.0011) | hotpotqa 0 of 4 (mean +0.0001) | triviaqa 0 of 4 (mean +0.0008) | popqa 0 of 4 (mean +0.0070)
+  laplace       sigma over the control with shape features + reader confidence, logistic       nq 0 of 4 (mean -0.0023) | hotpotqa 0 of 4 (mean -0.0005) | triviaqa 0 of 4 (mean -0.0000) | popqa 0 of 4 (mean +0.0037)
+  laplace       sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 4 (mean +0.0021) | hotpotqa 0 of 4 (mean +0.0006) | triviaqa 0 of 4 (mean +0.0023) | popqa 0 of 4 (mean +0.0049)
+  laplace       sigma over the control with shape features, logistic, transfer                 nq 0 of 4 (mean -0.0044) | hotpotqa 3 of 4 (mean +0.0120) | triviaqa 0 of 4 (mean +0.0001) | popqa 0 of 4 (mean -0.0044)
+                shape features over the stronger control, logistic                             nq 0 of 4 (mean -0.0027) | hotpotqa 0 of 4 (mean +0.0088) | triviaqa 0 of 4 (mean +0.0020) | popqa 0 of 4 (mean +0.0013)
+                shape features over the stronger control, boosted trees                        nq 0 of 4 (mean +0.0036) | hotpotqa 2 of 4 (mean +0.0095) | triviaqa 0 of 4 (mean -0.0006) | popqa 0 of 4 (mean +0.0032)
+  laplace_unit  sigma over the control with shape features, logistic                           nq 0 of 4 (mean -0.0044) | hotpotqa 0 of 4 (mean +0.0006) | triviaqa 0 of 4 (mean -0.0008) | popqa 0 of 4 (mean +0.0062)
+  laplace_unit  sigma over the control with shape features, boosted trees                      nq 0 of 4 (mean -0.0038) | hotpotqa 0 of 4 (mean -0.0001) | triviaqa 0 of 4 (mean -0.0001) | popqa 0 of 4 (mean +0.0051)
+  laplace_unit  sigma over the control with shape features + reader confidence, logistic       nq 0 of 4 (mean -0.0025) | hotpotqa 0 of 4 (mean -0.0004) | triviaqa 0 of 4 (mean +0.0000) | popqa 0 of 4 (mean +0.0044)
+  laplace_unit  sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 4 (mean +0.0007) | hotpotqa 0 of 4 (mean +0.0002) | triviaqa 0 of 4 (mean +0.0023) | popqa 0 of 4 (mean +0.0036)
+  laplace_unit  sigma over the control with shape features, logistic, transfer                 nq 0 of 4 (mean -0.0003) | hotpotqa 4 of 4 (mean +0.0193) | triviaqa 0 of 4 (mean -0.0001) | popqa 0 of 4 (mean -0.0033)
+
+minilm6, first two readers
+  public        sigma over the control with shape features, logistic                           nq 0 of 4 (mean +0.0005) | hotpotqa 0 of 4 (mean -0.0009) | triviaqa 0 of 4 (mean +0.0005) | popqa 0 of 4 (mean +0.0040)
+  public        sigma over the control with shape features, boosted trees                      nq 0 of 4 (mean +0.0032) | hotpotqa 0 of 4 (mean +0.0008) | triviaqa 0 of 4 (mean +0.0002) | popqa 0 of 4 (mean +0.0035)
+  public        sigma over the control with shape features + reader confidence, logistic       nq 0 of 4 (mean -0.0010) | hotpotqa 0 of 4 (mean -0.0002) | triviaqa 0 of 4 (mean +0.0008) | popqa 0 of 4 (mean +0.0031)
+  public        sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 4 (mean -0.0023) | hotpotqa 0 of 4 (mean +0.0009) | triviaqa 0 of 4 (mean +0.0013) | popqa 0 of 4 (mean +0.0039)
+  public        sigma over the control with shape features, logistic, transfer                 nq 0 of 4 (mean +0.0005) | hotpotqa 0 of 4 (mean +0.0020) | triviaqa 0 of 4 (mean +0.0037) | popqa 3 of 4 (mean +0.0099)
+  laplace       sigma over the control with shape features, logistic                           nq 0 of 4 (mean -0.0011) | hotpotqa 0 of 4 (mean +0.0015) | triviaqa 0 of 4 (mean +0.0009) | popqa 0 of 4 (mean +0.0020)
+  laplace       sigma over the control with shape features, boosted trees                      nq 0 of 4 (mean -0.0023) | hotpotqa 0 of 4 (mean -0.0017) | triviaqa 0 of 4 (mean -0.0006) | popqa 0 of 4 (mean +0.0003)
+  laplace       sigma over the control with shape features + reader confidence, logistic       nq 0 of 4 (mean -0.0002) | hotpotqa 0 of 4 (mean +0.0001) | triviaqa 0 of 4 (mean +0.0001) | popqa 0 of 4 (mean +0.0015)
+  laplace       sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 4 (mean +0.0002) | hotpotqa 0 of 4 (mean +0.0001) | triviaqa 0 of 4 (mean +0.0003) | popqa 0 of 4 (mean +0.0002)
+  laplace       sigma over the control with shape features, logistic, transfer                 nq 0 of 4 (mean +0.0026) | hotpotqa 0 of 4 (mean -0.0053) | triviaqa 0 of 4 (mean +0.0004) | popqa 0 of 4 (mean -0.0055)
+                shape features over the stronger control, logistic                             nq 0 of 4 (mean -0.0046) | hotpotqa 4 of 4 (mean +0.0122) | triviaqa 0 of 4 (mean -0.0032) | popqa 0 of 4 (mean +0.0011)
+                shape features over the stronger control, boosted trees                        nq 1 of 4 (mean +0.0106) | hotpotqa 3 of 4 (mean +0.0152) | triviaqa 0 of 4 (mean -0.0008) | popqa 0 of 4 (mean +0.0008)
+  laplace_unit  sigma over the control with shape features, logistic                           nq 0 of 4 (mean -0.0022) | hotpotqa 0 of 4 (mean +0.0064) | triviaqa 0 of 4 (mean +0.0034) | popqa 0 of 4 (mean +0.0043)
+  laplace_unit  sigma over the control with shape features, boosted trees                      nq 0 of 4 (mean -0.0029) | hotpotqa 0 of 4 (mean +0.0004) | triviaqa 0 of 4 (mean +0.0055) | popqa 0 of 4 (mean +0.0028)
+  laplace_unit  sigma over the control with shape features + reader confidence, logistic       nq 0 of 4 (mean -0.0008) | hotpotqa 0 of 4 (mean +0.0025) | triviaqa 0 of 4 (mean +0.0016) | popqa 0 of 4 (mean +0.0026)
+  laplace_unit  sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 4 (mean -0.0007) | hotpotqa 0 of 4 (mean +0.0004) | triviaqa 0 of 4 (mean +0.0029) | popqa 0 of 4 (mean +0.0024)
+  laplace_unit  sigma over the control with shape features, logistic, transfer                 nq 0 of 4 (mean +0.0004) | hotpotqa 0 of 4 (mean -0.0063) | triviaqa 0 of 4 (mean -0.0022) | popqa 0 of 4 (mean -0.0061)
+
+minilm6, later reader configurations
+  public        sigma over the control with shape features, logistic                           nq 0 of 6 (mean -0.0023) | hotpotqa 0 of 6 (mean -0.0006) | triviaqa 0 of 6 (mean -0.0002) | popqa 0 of 6 (mean +0.0026)
+  public        sigma over the control with shape features, boosted trees                      nq 0 of 6 (mean +0.0059) | hotpotqa 0 of 6 (mean +0.0024) | triviaqa 0 of 6 (mean +0.0013) | popqa 0 of 6 (mean +0.0028)
+  public        sigma over the control with shape features + reader confidence, logistic       nq 0 of 6 (mean -0.0023) | hotpotqa 0 of 6 (mean -0.0001) | triviaqa 0 of 6 (mean +0.0006) | popqa 0 of 6 (mean +0.0022)
+  public        sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 6 (mean +0.0010) | hotpotqa 0 of 6 (mean +0.0007) | triviaqa 0 of 6 (mean -0.0016) | popqa 0 of 6 (mean +0.0039)
+  public        sigma over the control with shape features, logistic, transfer                 nq 0 of 6 (mean +0.0008) | hotpotqa 0 of 6 (mean +0.0021) | triviaqa 0 of 6 (mean +0.0028) | popqa 0 of 6 (mean +0.0089)
+  laplace       sigma over the control with shape features, logistic                           nq 0 of 6 (mean -0.0015) | hotpotqa 0 of 6 (mean +0.0007) | triviaqa 0 of 6 (mean +0.0016) | popqa 0 of 6 (mean +0.0029)
+  laplace       sigma over the control with shape features, boosted trees                      nq 0 of 6 (mean -0.0012) | hotpotqa 0 of 6 (mean +0.0002) | triviaqa 0 of 6 (mean +0.0036) | popqa 0 of 6 (mean -0.0001)
+  laplace       sigma over the control with shape features + reader confidence, logistic       nq 0 of 6 (mean -0.0009) | hotpotqa 0 of 6 (mean -0.0005) | triviaqa 0 of 6 (mean +0.0004) | popqa 0 of 6 (mean +0.0029)
+  laplace       sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 6 (mean -0.0012) | hotpotqa 0 of 6 (mean +0.0002) | triviaqa 0 of 6 (mean +0.0010) | popqa 0 of 6 (mean +0.0003)
+  laplace       sigma over the control with shape features, logistic, transfer                 nq 0 of 6 (mean +0.0019) | hotpotqa 0 of 6 (mean -0.0037) | triviaqa 0 of 6 (mean +0.0012) | popqa 0 of 6 (mean -0.0026)
+                shape features over the stronger control, logistic                             nq 0 of 6 (mean -0.0070) | hotpotqa 6 of 6 (mean +0.0147) | triviaqa 0 of 6 (mean -0.0038) | popqa 0 of 6 (mean +0.0008)
+                shape features over the stronger control, boosted trees                        nq 0 of 6 (mean -0.0039) | hotpotqa 5 of 6 (mean +0.0151) | triviaqa 0 of 6 (mean -0.0001) | popqa 0 of 6 (mean +0.0026)
+  laplace_unit  sigma over the control with shape features, logistic                           nq 0 of 6 (mean -0.0021) | hotpotqa 0 of 6 (mean +0.0067) | triviaqa 0 of 6 (mean +0.0020) | popqa 0 of 6 (mean +0.0049)
+  laplace_unit  sigma over the control with shape features, boosted trees                      nq 0 of 6 (mean +0.0031) | hotpotqa 0 of 6 (mean +0.0020) | triviaqa 1 of 6 (mean +0.0052) | popqa 0 of 6 (mean +0.0024)
+  laplace_unit  sigma over the control with shape features + reader confidence, logistic       nq 0 of 6 (mean -0.0019) | hotpotqa 0 of 6 (mean +0.0009) | triviaqa 0 of 6 (mean +0.0013) | popqa 0 of 6 (mean +0.0030)
+  laplace_unit  sigma over the control with shape features + reader confidence, boosted trees  nq 0 of 6 (mean -0.0018) | hotpotqa 0 of 6 (mean +0.0003) | triviaqa 0 of 6 (mean +0.0029) | popqa 0 of 6 (mean +0.0009)
+  laplace_unit  sigma over the control with shape features, logistic, transfer                 nq 0 of 6 (mean +0.0003) | hotpotqa 0 of 6 (mean -0.0044) | triviaqa 0 of 6 (mean -0.0014) | popqa 0 of 6 (mean -0.0086)
+
+
+################ p150 ################
+56 conditions; one cut (delivery); 100 splits; delta 0.05. 'keeps' = at most 0.05 of the splits above the target (for conformal selection: pooled error at most the target).
+
+signal: confidence; target 0.30
+  grid with Bonferroni (p134)            delivered: mean 0.688 | nq 0.988 hotpotqa 0.657 triviaqa 0.993 popqa 0.115 | splits that deliver nothing 0.10 | pooled error (mean of conditions) 0.223, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.198, at most the target in 56 of 56 | splits above the target: mean 0.008, worst 0.10 | keeps its guarantee in 53 of 56
+  fixed sequence over the grid           delivered: mean 0.715 | nq 0.989 hotpotqa 0.705 triviaqa 0.997 popqa 0.168 | splits that deliver nothing 0.06 | pooled error (mean of conditions) 0.235, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.218, at most the target in 56 of 56 | splits above the target: mean 0.039, worst 0.22 | keeps its guarantee in 36 of 56 | delivers more than the grid while keeping it in 18 of 56
+  SGR (Geifman and El-Yaniv)             delivered: mean 0.602 | nq 0.983 hotpotqa 0.375 triviaqa 0.964 popqa 0.084 | splits that deliver nothing 0.27 | pooled error (mean of conditions) 0.230, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.161, at most the target in 56 of 56 | splits above the target: mean 0.020, worst 0.17 | keeps its guarantee in 50 of 56 | delivers more than the grid while keeping it in 1 of 56
+  conformal selection (expected error)   delivered: mean 0.778 | nq 1.000 hotpotqa 0.800 triviaqa 1.000 popqa 0.312 | splits that deliver nothing 0.00 | pooled error (mean of conditions) 0.259, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.256, at most the target in 40 of 56 | splits above the target: mean 0.260, worst 0.65 | keeps its guarantee in 34 of 56 | delivers more than the grid while keeping it in 34 of 56
+  observed rule (no guarantee)           delivered: mean 0.764 | nq 0.999 hotpotqa 0.774 triviaqa 0.999 popqa 0.284 | splits that deliver nothing 0.00 | pooled error (mean of conditions) 0.252, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.250, at most the target in 56 of 56 | splits above the target: mean 0.183, worst 0.45 | keeps its guarantee in 28 of 56 | delivers more than the grid while keeping it in 10 of 56
+
+signal: confidence; target 0.20
+  grid with Bonferroni (p134)            delivered: mean 0.449 | nq 0.687 hotpotqa 0.322 triviaqa 0.780 popqa 0.007 | splits that deliver nothing 0.24 | pooled error (mean of conditions) 0.149, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.110, at most the target in 56 of 56 | splits above the target: mean 0.021, worst 0.33 | keeps its guarantee in 53 of 56
+  fixed sequence over the grid           delivered: mean 0.493 | nq 0.727 hotpotqa 0.378 triviaqa 0.835 popqa 0.031 | splits that deliver nothing 0.22 | pooled error (mean of conditions) 0.169, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.128, at most the target in 56 of 56 | splits above the target: mean 0.094, worst 1.00 | keeps its guarantee in 15 of 56 | delivers more than the grid while keeping it in 15 of 56
+  SGR (Geifman and El-Yaniv)             delivered: mean 0.333 | nq 0.671 hotpotqa 0.193 triviaqa 0.461 popqa 0.007 | splits that deliver nothing 0.48 | pooled error (mean of conditions) 0.156, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.080, at most the target in 56 of 56 | splits above the target: mean 0.033, worst 0.33 | keeps its guarantee in 45 of 56 | delivers more than the grid while keeping it in 8 of 56
+  conformal selection (expected error)   delivered: mean 0.628 | nq 0.934 hotpotqa 0.494 triviaqa 0.928 popqa 0.158 | splits that deliver nothing 0.02 | pooled error (mean of conditions) 0.202, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.194, at most the target in 40 of 56 | splits above the target: mean 0.440, worst 0.85 | keeps its guarantee in 26 of 56 | delivers more than the grid while keeping it in 26 of 56
+  observed rule (no guarantee)           delivered: mean 0.607 | nq 0.921 hotpotqa 0.468 triviaqa 0.906 popqa 0.133 | splits that deliver nothing 0.03 | pooled error (mean of conditions) 0.193, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.183, at most the target in 56 of 56 | splits above the target: mean 0.336, worst 0.84 | keeps its guarantee in 3 of 56 | delivers more than the grid while keeping it in 3 of 56
+
+signal: score + confidence; target 0.30
+  grid with Bonferroni (p134)            delivered: mean 0.723 | nq 0.987 hotpotqa 0.672 triviaqa 0.994 popqa 0.238 | splits that deliver nothing 0.00 | pooled error (mean of conditions) 0.221, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.218, at most the target in 56 of 56 | splits above the target: mean 0.005, worst 0.03 | keeps its guarantee in 56 of 56
+  fixed sequence over the grid           delivered: mean 0.751 | nq 0.992 hotpotqa 0.720 triviaqa 0.998 popqa 0.295 | splits that deliver nothing 0.00 | pooled error (mean of conditions) 0.235, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.233, at most the target in 56 of 56 | splits above the target: mean 0.031, worst 0.11 | keeps its guarantee in 37 of 56 | delivers more than the grid while keeping it in 18 of 56
+  SGR (Geifman and El-Yaniv)             delivered: mean 0.621 | nq 0.984 hotpotqa 0.377 triviaqa 0.960 popqa 0.164 | splits that deliver nothing 0.23 | pooled error (mean of conditions) 0.230, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.172, at most the target in 56 of 56 | splits above the target: mean 0.017, worst 0.12 | keeps its guarantee in 52 of 56 | delivers more than the grid while keeping it in 2 of 56
+  conformal selection (expected error)   delivered: mean 0.802 | nq 1.000 hotpotqa 0.811 triviaqa 1.000 popqa 0.398 | splits that deliver nothing 0.00 | pooled error (mean of conditions) 0.258, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.256, at most the target in 40 of 56 | splits above the target: mean 0.255, worst 0.58 | keeps its guarantee in 32 of 56 | delivers more than the grid while keeping it in 32 of 56
+  observed rule (no guarantee)           delivered: mean 0.789 | nq 0.999 hotpotqa 0.785 triviaqa 0.999 popqa 0.373 | splits that deliver nothing 0.00 | pooled error (mean of conditions) 0.252, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.251, at most the target in 56 of 56 | splits above the target: mean 0.176, worst 0.42 | keeps its guarantee in 28 of 56 | delivers more than the grid while keeping it in 10 of 56
+
+signal: score + confidence; target 0.20
+  grid with Bonferroni (p134)            delivered: mean 0.480 | nq 0.707 hotpotqa 0.331 triviaqa 0.829 popqa 0.052 | splits that deliver nothing 0.14 | pooled error (mean of conditions) 0.142, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.120, at most the target in 56 of 56 | splits above the target: mean 0.013, worst 0.06 | keeps its guarantee in 55 of 56
+  fixed sequence over the grid           delivered: mean 0.534 | nq 0.777 hotpotqa 0.382 triviaqa 0.868 popqa 0.111 | splits that deliver nothing 0.08 | pooled error (mean of conditions) 0.161, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.145, at most the target in 56 of 56 | splits above the target: mean 0.059, worst 0.11 | keeps its guarantee in 21 of 56 | delivers more than the grid while keeping it in 20 of 56
+  SGR (Geifman and El-Yaniv)             delivered: mean 0.363 | nq 0.692 hotpotqa 0.211 triviaqa 0.506 popqa 0.042 | splits that deliver nothing 0.41 | pooled error (mean of conditions) 0.154, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.089, at most the target in 56 of 56 | splits above the target: mean 0.037, worst 0.11 | keeps its guarantee in 39 of 56 | delivers more than the grid while keeping it in 1 of 56
+  conformal selection (expected error)   delivered: mean 0.656 | nq 0.935 hotpotqa 0.505 triviaqa 0.947 popqa 0.238 | splits that deliver nothing 0.00 | pooled error (mean of conditions) 0.199, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.196, at most the target in 36 of 56 | splits above the target: mean 0.434, worst 0.59 | keeps its guarantee in 25 of 56 | delivers more than the grid while keeping it in 25 of 56
+  observed rule (no guarantee)           delivered: mean 0.635 | nq 0.922 hotpotqa 0.479 triviaqa 0.924 popqa 0.215 | splits that deliver nothing 0.00 | pooled error (mean of conditions) 0.189, mean over splits of the share of wrong among the delivered (0 when nothing is delivered) 0.187, at most the target in 56 of 56 | splits above the target: mean 0.311, worst 0.48 | keeps its guarantee in 3 of 56 | delivers more than the grid while keeping it in 3 of 56
+
+
+################ p151 ################
+56 conditions; label exact match; B2 = the stronger control of p135; 'higher' after Holm at 0.05 inside the family, with the margin of 0.01
+
+bgem3, first two readers
+  unit Laplace dispersion over B2                                nq 0 of 4 (mean -0.0049) | hotpotqa 0 of 4 (mean +0.0007) | triviaqa 0 of 4 (mean -0.0006) | popqa 0 of 4 (mean +0.0066)
+  full Mahalanobis distance over B2                              nq 0 of 4 (mean -0.0049) | hotpotqa 0 of 4 (mean +0.0008) | triviaqa 0 of 4 (mean -0.0007) | popqa 0 of 4 (mean +0.0067)
+  class-conditional Mahalanobis distance over B2                 nq 0 of 4 (mean -0.0049) | hotpotqa 0 of 4 (mean +0.0008) | triviaqa 0 of 4 (mean -0.0006) | popqa 0 of 4 (mean +0.0067)
+  unit Laplace dispersion over B2 + full Mahalanobis distance    nq 0 of 4 (mean +0.0000) | hotpotqa 0 of 4 (mean -0.0000) | triviaqa 0 of 4 (mean +0.0000) | popqa 0 of 4 (mean -0.0001)
+  full Mahalanobis distance over B2 + unit Laplace dispersion    nq 0 of 4 (mean +0.0001) | hotpotqa 0 of 4 (mean +0.0000) | triviaqa 0 of 4 (mean -0.0000) | popqa 0 of 4 (mean -0.0000)
+
+minilm6, first two readers
+  unit Laplace dispersion over B2                                nq 0 of 4 (mean -0.0024) | hotpotqa 1 of 4 (mean +0.0092) | triviaqa 0 of 4 (mean +0.0012) | popqa 0 of 4 (mean +0.0046)
+  full Mahalanobis distance over B2                              nq 0 of 4 (mean -0.0019) | hotpotqa 0 of 4 (mean +0.0084) | triviaqa 0 of 4 (mean +0.0008) | popqa 0 of 4 (mean +0.0025)
+  class-conditional Mahalanobis distance over B2                 nq 0 of 4 (mean -0.0020) | hotpotqa 0 of 4 (mean +0.0084) | triviaqa 0 of 4 (mean +0.0008) | popqa 0 of 4 (mean +0.0024)
+  unit Laplace dispersion over B2 + full Mahalanobis distance    nq 0 of 4 (mean -0.0004) | hotpotqa 0 of 4 (mean +0.0007) | triviaqa 0 of 4 (mean +0.0001) | popqa 0 of 4 (mean +0.0024)
+  full Mahalanobis distance over B2 + unit Laplace dispersion    nq 0 of 4 (mean +0.0000) | hotpotqa 0 of 4 (mean -0.0001) | triviaqa 0 of 4 (mean -0.0003) | popqa 0 of 4 (mean +0.0003)
+
+minilm6, later reader configurations
+  unit Laplace dispersion over B2                                nq 0 of 6 (mean -0.0023) | hotpotqa 3 of 6 (mean +0.0101) | triviaqa 0 of 6 (mean +0.0008) | popqa 0 of 6 (mean +0.0046)
+  full Mahalanobis distance over B2                              nq 0 of 6 (mean -0.0023) | hotpotqa 2 of 6 (mean +0.0091) | triviaqa 0 of 6 (mean -0.0001) | popqa 0 of 6 (mean +0.0026)
+  class-conditional Mahalanobis distance over B2                 nq 0 of 6 (mean -0.0022) | hotpotqa 2 of 6 (mean +0.0090) | triviaqa 0 of 6 (mean -0.0001) | popqa 0 of 6 (mean +0.0025)
+  unit Laplace dispersion over B2 + full Mahalanobis distance    nq 0 of 6 (mean +0.0012) | hotpotqa 0 of 6 (mean +0.0010) | triviaqa 0 of 6 (mean +0.0008) | popqa 0 of 6 (mean +0.0021)
+  full Mahalanobis distance over B2 + unit Laplace dispersion    nq 0 of 6 (mean +0.0012) | hotpotqa 0 of 6 (mean +0.0000) | triviaqa 0 of 6 (mean -0.0001) | popqa 0 of 6 (mean +0.0000)
+
+

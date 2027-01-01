@@ -1,0 +1,19 @@
+31 05:37:01 webis-touche2020         nDCG@10 evidential 0.2813, twin 0.2621 (+0.0193); most frequent uncertainty covers 0.391 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0635, 0.2794  <-- fails
+31 05:37:02 trec-news-all            nDCG@10 evidential 0.3530, twin 0.2537 (+0.0993); most frequent uncertainty covers 0.703 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.0641  <-- fails
+31 05:37:02 signal1m                 nDCG@10 evidential 0.2300, twin 0.2592 (-0.0292); most frequent uncertainty covers 0.405 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0635, 0.1082  <-- fails
+31 05:37:02 bright-biology           nDCG@10 evidential 0.0729, twin 0.0507 (+0.0222); most frequent uncertainty covers 0.288 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0635, 0.0674  <-- fails
+31 05:37:02 bright-pony              nDCG@10 evidential 0.0795, twin 0.1432 (-0.0637); most frequent uncertainty covers 0.058 of the passages; vacuity percentiles 5, 50, 95: 0.0635, 0.0655, 0.3171  <-- fails
+31 05:37:03 robust04-all             nDCG@10 evidential 0.4097, twin 0.2279 (+0.1817); most frequent uncertainty covers 0.633 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.0643  <-- fails
+31 05:37:04 bioasq                   nDCG@10 evidential 0.4781, twin 0.4342 (+0.0439); most frequent uncertainty covers 0.435 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0635, 0.1893  <-- fails
+31 05:37:04 cqadupstack-webmasters   nDCG@10 evidential 0.3196, twin 0.3312 (-0.0116); most frequent uncertainty covers 0.583 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.1050  <-- fails
+31 05:37:05 miracl-en                nDCG@10 evidential 0.4816, twin 0.4796 (+0.0020); most frequent uncertainty covers 0.432 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0635, 0.1703  <-- fails
+31 05:37:06 scidocs                  nDCG@10 evidential 0.1395, twin 0.0804 (+0.0591); most frequent uncertainty covers 0.754 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.0637  <-- fails
+31 05:37:07 arguana                  nDCG@10 evidential 0.5077, twin 0.4496 (+0.0580); most frequent uncertainty covers 0.327 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0636, 0.0771  <-- fails
+31 05:37:09 climate-fever            nDCG@10 evidential 0.1869, twin 0.0979 (+0.0890); most frequent uncertainty covers 0.601 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.0637  <-- fails
+31 05:37:10 cqadupstack-gaming       nDCG@10 evidential 0.4900, twin 0.4641 (+0.0259); most frequent uncertainty covers 0.707 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.0678  <-- fails
+31 05:37:13 nq                       nDCG@10 evidential 0.4388, twin 0.4590 (-0.0201); most frequent uncertainty covers 0.503 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.0954  <-- fails
+31 05:37:13 trecdl19                 nDCG@10 evidential 0.6568, twin 0.6511 (+0.0058); most frequent uncertainty covers 0.530 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.1659  <-- fails
+31 05:37:13 trecdl20                 nDCG@10 evidential 0.6132, twin 0.6419 (-0.0286); most frequent uncertainty covers 0.533 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0634, 0.1654  <-- fails
+31 05:37:13 trec-covid               nDCG@10 evidential 0.6295, twin 0.6255 (+0.0040); most frequent uncertainty covers 0.269 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0669, 0.3178  <-- fails
+31 05:37:14 dbpedia-entity           nDCG@10 evidential 0.4052, twin 0.3590 (+0.0462); most frequent uncertainty covers 0.443 of the passages; vacuity percentiles 5, 50, 95: 0.0634, 0.0635, 0.1170  <-- fails
+31 05:37:14 GATE FAILED: 18 pools compared

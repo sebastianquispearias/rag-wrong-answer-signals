@@ -1,0 +1,35 @@
+GATE PASSED: the rows and medians of out/p176_report.txt are reproduced
+
+== dropout in the head alone against the whole network, ERCE with dispersion minus deterministic ==
+as in the article (main inventory)
+  head, run s1, six collections (BERT-L2) and three (BERT-L4): 9 rows | no recalibration: median +0.0912, {'higher': 9} | temperature: median -0.0007, {'no difference detected': 7, 'higher': 2}
+  whole network, run first, four collections: 16 rows | no recalibration: median -0.0210, {'lower': 11, 'higher': 4, 'no difference detected': 1} | temperature: median +0.0007, {'no difference detected': 11, 'equivalent': 2, 'lower': 3}
+same four collections and same run (first) on both sides
+  head: 8 rows | no recalibration: median +0.0571, {'higher': 8} | temperature: median +0.0063, {'higher': 2, 'no difference detected': 6}
+  whole network: 16 rows | no recalibration: median -0.0210, {'lower': 11, 'higher': 4, 'no difference detected': 1} | temperature: median +0.0007, {'no difference detected': 11, 'equivalent': 2, 'lower': 3}
+head of the main inventory restricted to the four shared collections
+  head, run s1: 5 rows | no recalibration: median +0.0617, {'higher': 5} | temperature: median +0.0127, {'higher': 2, 'no difference detected': 3}
+
+by collection, run first, no recalibration
+collection      miracl-en  robust04-all  scidocs  trec-news-all
+model   method                                                 
+BERT-L2 full_B     0.0323       -0.0242  -0.0133        -0.0260
+        full_D     0.0312       -0.0279  -0.0238        -0.0296
+        head       0.1594        0.0652   0.0520         0.0621
+BERT-L4 full_B     0.0607       -0.0069  -0.0273        -0.0208
+        full_D     0.0583       -0.0125  -0.0218        -0.0212
+        head       0.1378        0.0369   0.0321         0.0394
+
+== language-model re-ranker, nDCG@10 of the mean of five wordings minus one wording ==
+      collection  ndcg10_det  ndcg10_mu    gain
+webis-touche2020      0.2180     0.2306  0.0126
+        signal1m      0.2667     0.2769  0.0102
+        trecdl20      0.6434     0.6992  0.0559
+        trecdl19      0.6843     0.7292  0.0449
+       miracl-en      0.5100     0.5482  0.0382
+   trec-news-all      0.4275     0.4262 -0.0013
+  dbpedia-entity      0.3762     0.4159  0.0397
+      trec-covid      0.8224     0.8314  0.0090
+    robust04-all      0.5586     0.6041  0.0455
+  nine collections: median +0.0382, from -0.0013 to +0.0559
+  the seven of the calibration study: median +0.0397, from -0.0013 to +0.0559; rows with calibration pairs: 7 of 7, outside them: 0

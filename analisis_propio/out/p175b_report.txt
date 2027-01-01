@@ -1,0 +1,70 @@
+
+== triviaqa2, minilm6, qwen7b, k=5: 3000 questions, wrong by the judge 0.2353; AUROC control 0.7459, control+mean 0.8248, control+mean+dispersion 0.8242 ==
+  dispersion of the wordings over the strong control with their mean: -0.0006 [-0.0012, +0.0000] equivalent
+  mean of the wordings over the strong control: +0.0789 [+0.0640, +0.0949] higher
+
+== triviaqa2, minilm6, phi35, k=5: 3000 questions, wrong by the judge 0.2543; AUROC control 0.7483, control+mean 0.8209, control+mean+dispersion 0.8206 ==
+  dispersion of the wordings over the strong control with their mean: -0.0004 [-0.0011, +0.0004] equivalent
+  mean of the wordings over the strong control: +0.0726 [+0.0580, +0.0880] higher
+
+== triviaqa2, minilm6, qwen7b, k=10: 3000 questions, wrong by the judge 0.2207; AUROC control 0.7414, control+mean 0.8101, control+mean+dispersion 0.8090 ==
+  dispersion of the wordings over the strong control with their mean: -0.0011 [-0.0023, +0.0001] equivalent
+  mean of the wordings over the strong control: +0.0687 [+0.0532, +0.0843] higher
+
+== triviaqa2, minilm6, phi35, k=10: 3000 questions, wrong by the judge 0.2457; AUROC control 0.7465, control+mean 0.8235, control+mean+dispersion 0.8234 ==
+  dispersion of the wordings over the strong control with their mean: -0.0001 [-0.0011, +0.0010] equivalent
+  mean of the wordings over the strong control: +0.0770 [+0.0616, +0.0920] higher
+
+== triviaqa2, bgem3, qwen7b, k=5: 3000 questions, wrong by the judge 0.2040; AUROC control 0.7918, control+mean 0.8216, control+mean+dispersion 0.8208 ==
+  dispersion of the wordings over the strong control with their mean: -0.0008 [-0.0024, +0.0006] equivalent
+  mean of the wordings over the strong control: +0.0298 [+0.0189, +0.0409] higher
+
+== triviaqa2, bgem3, phi35, k=5: 3000 questions, wrong by the judge 0.2227; AUROC control 0.7955, control+mean 0.8232, control+mean+dispersion 0.8225 ==
+  dispersion of the wordings over the strong control with their mean: -0.0007 [-0.0016, +0.0002] equivalent
+  mean of the wordings over the strong control: +0.0278 [+0.0189, +0.0373] higher
+
+== triviaqa2, bgem3, qwen7b, k=10: 3000 questions, wrong by the judge 0.1987; AUROC control 0.7873, control+mean 0.8214, control+mean+dispersion 0.8212 ==
+  dispersion of the wordings over the strong control with their mean: -0.0002 [-0.0022, +0.0018] equivalent
+  mean of the wordings over the strong control: +0.0341 [+0.0228, +0.0455] higher
+
+== triviaqa2, bgem3, phi35, k=10: 3000 questions, wrong by the judge 0.2263; AUROC control 0.8001, control+mean 0.8261, control+mean+dispersion 0.8256 ==
+  dispersion of the wordings over the strong control with their mean: -0.0005 [-0.0014, +0.0004] equivalent
+  mean of the wordings over the strong control: +0.0260 [+0.0168, +0.0354] higher
+
+== popqa2, minilm6, qwen7b, k=5: 3000 questions, wrong by the judge 0.5727; AUROC control 0.8350, control+mean 0.8481, control+mean+dispersion 0.8482 ==
+  dispersion of the wordings over the strong control with their mean: +0.0001 [-0.0007, +0.0008] equivalent
+  mean of the wordings over the strong control: +0.0131 [+0.0079, +0.0184] higher
+
+== popqa2, minilm6, phi35, k=5: 3000 questions, wrong by the judge 0.5787; AUROC control 0.8299, control+mean 0.8439, control+mean+dispersion 0.8437 ==
+  dispersion of the wordings over the strong control with their mean: -0.0002 [-0.0008, +0.0003] equivalent
+  mean of the wordings over the strong control: +0.0140 [+0.0085, +0.0195] higher
+
+== popqa2, minilm6, qwen7b, k=10: 3000 questions, wrong by the judge 0.5623; AUROC control 0.8302, control+mean 0.8423, control+mean+dispersion 0.8417 ==
+  dispersion of the wordings over the strong control with their mean: -0.0006 [-0.0018, +0.0006] equivalent
+  mean of the wordings over the strong control: +0.0121 [+0.0067, +0.0176] higher
+
+== popqa2, minilm6, phi35, k=10: 3000 questions, wrong by the judge 0.5703; AUROC control 0.8235, control+mean 0.8356, control+mean+dispersion 0.8354 ==
+  dispersion of the wordings over the strong control with their mean: -0.0002 [-0.0009, +0.0005] equivalent
+  mean of the wordings over the strong control: +0.0122 [+0.0069, +0.0176] higher
+
+== popqa2, bgem3, qwen7b, k=5: 3000 questions, wrong by the judge 0.5457; AUROC control 0.8521, control+mean 0.8557, control+mean+dispersion 0.8571 ==
+  dispersion of the wordings over the strong control with their mean: +0.0014 [-0.0004, +0.0031] equivalent
+  mean of the wordings over the strong control: +0.0036 [+0.0006, +0.0065] equivalent
+
+== popqa2, bgem3, phi35, k=5: 3000 questions, wrong by the judge 0.5573; AUROC control 0.8478, control+mean 0.8513, control+mean+dispersion 0.8524 ==
+  dispersion of the wordings over the strong control with their mean: +0.0011 [-0.0006, +0.0029] equivalent
+  mean of the wordings over the strong control: +0.0036 [+0.0007, +0.0064] equivalent
+
+== popqa2, bgem3, qwen7b, k=10: 3000 questions, wrong by the judge 0.5543; AUROC control 0.8536, control+mean 0.8572, control+mean+dispersion 0.8595 ==
+  dispersion of the wordings over the strong control with their mean: +0.0023 [+0.0003, +0.0044] equivalent
+  mean of the wordings over the strong control: +0.0036 [+0.0007, +0.0064] equivalent
+
+== popqa2, bgem3, phi35, k=10: 3000 questions, wrong by the judge 0.5623; AUROC control 0.8422, control+mean 0.8463, control+mean+dispersion 0.8463 ==
+  dispersion of the wordings over the strong control with their mean: +0.0001 [-0.0010, +0.0011] equivalent
+  mean of the wordings over the strong control: +0.0041 [+0.0009, +0.0073] equivalent
+
+== per contrast and collection ==
+  dispersion of the wordings over the strong control with their mean, triviaqa2: 8 conditions, equivalent 8; mean difference -0.0005
+  mean of the wordings over the strong control, triviaqa2: 8 conditions, higher 8; mean difference +0.0519
+  dispersion of the wordings over the strong control with their mean, popqa2: 8 conditions, equivalent 8; mean difference +0.0005
+  mean of the wordings over the strong control, popqa2: 8 conditions, higher 4, equivalent 4; mean difference +0.0083

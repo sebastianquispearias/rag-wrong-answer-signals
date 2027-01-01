@@ -1,0 +1,116 @@
+LABEL: the judge model says the answer is not correct. 16 conditions, 100 partitions of the exploratory questions; measured on the new questions.
+correct = correct answers delivered as a share of the new questions; with = with the dispersion signals of the source.
+
+target 0.30, public       triviaqa: more in 0 of 8, fewer in 0; median difference from +0.0000 to +0.0000 (mean +0.0000); median error without 0.1985 to 0.2533, with 0.1986 to 0.2537
+target 0.30, public       popqa   : more in 0 of 8, fewer in 0; median difference from -0.0010 to +0.0015 (mean +0.0004); median error without 0.2389 to 0.2602, with 0.2393 to 0.2661
+target 0.30, laplace      triviaqa: more in 0 of 8, fewer in 0; median difference from +0.0000 to +0.0000 (mean +0.0000); median error without 0.1984 to 0.2534, with 0.1984 to 0.2533
+target 0.30, laplace      popqa   : more in 0 of 8, fewer in 0; median difference from -0.0028 to +0.0007 (mean -0.0005); median error without 0.2404 to 0.2612, with 0.2409 to 0.2656
+target 0.30, laplace_unit triviaqa: more in 0 of 8, fewer in 0; median difference from +0.0000 to +0.0000 (mean +0.0000); median error without 0.1984 to 0.2534, with 0.1985 to 0.2533
+target 0.30, laplace_unit popqa   : more in 0 of 8, fewer in 0; median difference from -0.0027 to +0.0033 (mean +0.0004); median error without 0.2404 to 0.2612, with 0.2384 to 0.2602
+target 0.20, public       triviaqa: more in 0 of 8, fewer in 0; median difference from -0.0017 to +0.0013 (mean +0.0000); median error without 0.1425 to 0.1557, with 0.1420 to 0.1547
+target 0.20, public       popqa   : more in 0 of 8, fewer in 0; median difference from -0.0015 to +0.0022 (mean +0.0004); median error without 0.1362 to 0.1582, with 0.1367 to 0.1583
+target 0.20, laplace      triviaqa: more in 0 of 8, fewer in 0; median difference from -0.0003 to +0.0032 (mean +0.0006); median error without 0.1435 to 0.1547, with 0.1419 to 0.1543
+target 0.20, laplace      popqa   : more in 0 of 8, fewer in 0; median difference from -0.0028 to +0.0010 (mean -0.0005); median error without 0.1376 to 0.1581, with 0.1380 to 0.1578
+target 0.20, laplace_unit triviaqa: more in 0 of 8, fewer in 0; median difference from -0.0013 to +0.0028 (mean +0.0004); median error without 0.1435 to 0.1547, with 0.1420 to 0.1545
+target 0.20, laplace_unit popqa   : more in 0 of 8, fewer in 0; median difference from -0.0027 to +0.0027 (mean +0.0009); median error without 0.1376 to 0.1581, with 0.1376 to 0.1561
+
+reading of the plan, dropout, triviaqa, target 0.30: more in 0 of 8; the sentence stands with at most 1: STANDS
+reading of the plan, dropout, popqa, target 0.30: more in 0 of 8; the sentence stands with at most 1: STANDS
+
+reranker reader     data  k       source  target  correct_without  correct_with  median_diff  positive  negative  error_without  error_with  nothing_without  nothing_with                    reading
+   bgem3  phi35    popqa  5      laplace     0.2           0.2505        0.2513      -0.0003        42        55         0.1528      0.1548                0             0 no difference of that size
+   bgem3  phi35    popqa  5      laplace     0.3           0.3450        0.3440      -0.0003        39        55         0.2433      0.2422                0             0 no difference of that size
+   bgem3  phi35    popqa  5 laplace_unit     0.2           0.2505        0.2515      -0.0008        40        59         0.1528      0.1561                0             0 no difference of that size
+   bgem3  phi35    popqa  5 laplace_unit     0.3           0.3450        0.3435      -0.0007        39        57         0.2433      0.2409                0             0 no difference of that size
+   bgem3  phi35    popqa  5       public     0.2           0.2550        0.2555       0.0003        51        48         0.1536      0.1540                0             0 no difference of that size
+   bgem3  phi35    popqa  5       public     0.3           0.3468        0.3467       0.0000        45        48         0.2405      0.2418                0             0 no difference of that size
+   bgem3  phi35    popqa 10      laplace     0.2           0.2585        0.2555      -0.0028        28        69         0.1503      0.1534                0             0 no difference of that size
+   bgem3  phi35    popqa 10      laplace     0.3           0.3465        0.3430      -0.0028        16        83         0.2470      0.2444                0             0 no difference of that size
+   bgem3  phi35    popqa 10 laplace_unit     0.2           0.2585        0.2567      -0.0027        25        74         0.1503      0.1544                0             0 no difference of that size
+   bgem3  phi35    popqa 10 laplace_unit     0.3           0.3465        0.3427      -0.0027        15        83         0.2470      0.2437                0             0 no difference of that size
+   bgem3  phi35    popqa 10       public     0.2           0.2597        0.2585      -0.0015        39        58         0.1480      0.1505                0             0 no difference of that size
+   bgem3  phi35    popqa 10       public     0.3           0.3472        0.3487       0.0002        50        45         0.2451      0.2449                0             0 no difference of that size
+   bgem3  phi35 triviaqa  5      laplace     0.2           0.7250        0.7260       0.0000        48        45         0.1438      0.1423                0             0 no difference of that size
+   bgem3  phi35 triviaqa  5      laplace     0.3           0.7773        0.7773       0.0000         0         0         0.2216      0.2216                0             0 no difference of that size
+   bgem3  phi35 triviaqa  5 laplace_unit     0.2           0.7250        0.7253       0.0003        58        36         0.1438      0.1420                0             0 no difference of that size
+   bgem3  phi35 triviaqa  5 laplace_unit     0.3           0.7773        0.7773       0.0000         0         0         0.2216      0.2219                0             0 no difference of that size
+   bgem3  phi35 triviaqa  5       public     0.2           0.7248        0.7250       0.0000        49        43         0.1438      0.1436                0             0 no difference of that size
+   bgem3  phi35 triviaqa  5       public     0.3           0.7773        0.7773       0.0000         0         0         0.2216      0.2216                0             0 no difference of that size
+   bgem3  phi35 triviaqa 10      laplace     0.2           0.7228        0.7270       0.0032        85        11         0.1463      0.1454                0             0 no difference of that size
+   bgem3  phi35 triviaqa 10      laplace     0.3           0.7737        0.7737       0.0000         1        15         0.2250      0.2249                0             0 no difference of that size
+   bgem3  phi35 triviaqa 10 laplace_unit     0.2           0.7228        0.7260       0.0028        84        12         0.1463      0.1448                0             0 no difference of that size
+   bgem3  phi35 triviaqa 10 laplace_unit     0.3           0.7737        0.7737       0.0000         6         2         0.2250      0.2245                0             0 no difference of that size
+   bgem3  phi35 triviaqa 10       public     0.2           0.7237        0.7237       0.0002        50        38         0.1473      0.1454                0             0 no difference of that size
+   bgem3  phi35 triviaqa 10       public     0.3           0.7737        0.7737       0.0000         3         1         0.2250      0.2245                0             0 no difference of that size
+   bgem3 qwen7b    popqa  5      laplace     0.2           0.2530        0.2525       0.0003        54        42         0.1378      0.1390                0             0 no difference of that size
+   bgem3 qwen7b    popqa  5      laplace     0.3           0.3545        0.3548      -0.0003        35        52         0.2444      0.2425                0             0 no difference of that size
+   bgem3 qwen7b    popqa  5 laplace_unit     0.2           0.2530        0.2548       0.0010        58        41         0.1378      0.1384                0             0 no difference of that size
+   bgem3 qwen7b    popqa  5 laplace_unit     0.3           0.3545        0.3542      -0.0010        29        66         0.2444      0.2408                0             0 no difference of that size
+   bgem3 qwen7b    popqa  5       public     0.2           0.2535        0.2530      -0.0007        39        57         0.1362      0.1384                0             0 no difference of that size
+   bgem3 qwen7b    popqa  5       public     0.3           0.3573        0.3655       0.0003        56        42         0.2450      0.2572                0             0 no difference of that size
+   bgem3 qwen7b    popqa 10      laplace     0.2           0.2612        0.2580      -0.0012        38        59         0.1376      0.1380                0             0 no difference of that size
+   bgem3 qwen7b    popqa 10      laplace     0.3           0.3660        0.3668      -0.0017        25        73         0.2612      0.2656                0             0 no difference of that size
+   bgem3 qwen7b    popqa 10 laplace_unit     0.2           0.2612        0.2595       0.0008        54        43         0.1376      0.1393                0             0 no difference of that size
+   bgem3 qwen7b    popqa 10 laplace_unit     0.3           0.3660        0.3665      -0.0010        32        66         0.2612      0.2602                0             0 no difference of that size
+   bgem3 qwen7b    popqa 10       public     0.2           0.2645        0.2670       0.0003        54        43         0.1363      0.1367                0             0 no difference of that size
+   bgem3 qwen7b    popqa 10       public     0.3           0.3670        0.3723       0.0015        66        29         0.2602      0.2661                0             0 no difference of that size
+   bgem3 qwen7b triviaqa  5      laplace     0.2           0.7625        0.7633       0.0010        73        21         0.1482      0.1471                0             0 no difference of that size
+   bgem3 qwen7b triviaqa  5      laplace     0.3           0.7957        0.7957       0.0000        15        17         0.2035      0.2033                0             0 no difference of that size
+   bgem3 qwen7b triviaqa  5 laplace_unit     0.2           0.7625        0.7633       0.0003        60        31         0.1482      0.1467                0             0 no difference of that size
+   bgem3 qwen7b triviaqa  5 laplace_unit     0.3           0.7957        0.7957       0.0000        25        22         0.2035      0.2033                0             0 no difference of that size
+   bgem3 qwen7b triviaqa  5       public     0.2           0.7623        0.7630       0.0007        58        32         0.1483      0.1481                0             0 no difference of that size
+   bgem3 qwen7b triviaqa  5       public     0.3           0.7957        0.7957       0.0000        30         7         0.2035      0.2035                0             0 no difference of that size
+   bgem3 qwen7b triviaqa 10      laplace     0.2           0.7697        0.7697       0.0003        53        27         0.1467      0.1458                0             0 no difference of that size
+   bgem3 qwen7b triviaqa 10      laplace     0.3           0.8010        0.8010       0.0000         7        14         0.1984      0.1984                0             0 no difference of that size
+   bgem3 qwen7b triviaqa 10 laplace_unit     0.2           0.7697        0.7698       0.0003        52        38         0.1467      0.1459                0             0 no difference of that size
+   bgem3 qwen7b triviaqa 10 laplace_unit     0.3           0.8010        0.8010       0.0000        15        10         0.1984      0.1985                0             0 no difference of that size
+   bgem3 qwen7b triviaqa 10       public     0.2           0.7695        0.7687      -0.0007        38        59         0.1467      0.1445                0             0 no difference of that size
+   bgem3 qwen7b triviaqa 10       public     0.3           0.8010        0.8010       0.0000        40        10         0.1985      0.1986                0             0 no difference of that size
+ minilm6  phi35    popqa  5      laplace     0.2           0.2162        0.2173       0.0000        47        44         0.1420      0.1388                0             0 no difference of that size
+ minilm6  phi35    popqa  5      laplace     0.3           0.3195        0.3213       0.0003        58        35         0.2452      0.2471                0             0 no difference of that size
+ minilm6  phi35    popqa  5 laplace_unit     0.2           0.2162        0.2208       0.0027        71        27         0.1420      0.1386                0             0 no difference of that size
+ minilm6  phi35    popqa  5 laplace_unit     0.3           0.3195        0.3270       0.0033        85        14         0.2452      0.2480                0             0 no difference of that size
+ minilm6  phi35    popqa  5       public     0.2           0.2180        0.2228       0.0017        61        38         0.1385      0.1449                0             0 no difference of that size
+ minilm6  phi35    popqa  5       public     0.3           0.3272        0.3298       0.0000        44        49         0.2449      0.2461                0             0 no difference of that size
+ minilm6  phi35    popqa 10      laplace     0.2           0.2493        0.2487       0.0000        48        45         0.1568      0.1554                0             0 no difference of that size
+ minilm6  phi35    popqa 10      laplace     0.3           0.3357        0.3357       0.0000        40        47         0.2478      0.2476                0             0 no difference of that size
+ minilm6  phi35    popqa 10 laplace_unit     0.2           0.2493        0.2512       0.0015        63        35         0.1568      0.1538                0             0 no difference of that size
+ minilm6  phi35    popqa 10 laplace_unit     0.3           0.3357        0.3358      -0.0003        46        51         0.2478      0.2521                0             0 no difference of that size
+ minilm6  phi35    popqa 10       public     0.2           0.2505        0.2502      -0.0002        47        50         0.1544      0.1551                0             0 no difference of that size
+ minilm6  phi35    popqa 10       public     0.3           0.3355        0.3348      -0.0010        38        61         0.2492      0.2508                0             0 no difference of that size
+ minilm6  phi35 triviaqa  5      laplace     0.2           0.6697        0.6703       0.0000        45        43         0.1447      0.1447                0             0 no difference of that size
+ minilm6  phi35 triviaqa  5      laplace     0.3           0.7457        0.7457       0.0000        10        14         0.2534      0.2533                0             0 no difference of that size
+ minilm6  phi35 triviaqa  5 laplace_unit     0.2           0.6697        0.6702      -0.0003        41        51         0.1447      0.1442                0             0 no difference of that size
+ minilm6  phi35 triviaqa  5 laplace_unit     0.3           0.7457        0.7457       0.0000        23         7         0.2534      0.2533                0             0 no difference of that size
+ minilm6  phi35 triviaqa  5       public     0.2           0.6702        0.6687      -0.0017        24        73         0.1440      0.1442                0             0 no difference of that size
+ minilm6  phi35 triviaqa  5       public     0.3           0.7457        0.7457       0.0000        15        19         0.2533      0.2537                0             0 no difference of that size
+ minilm6  phi35 triviaqa 10      laplace     0.2           0.6880        0.6877       0.0003        51        44         0.1435      0.1431                0             0 no difference of that size
+ minilm6  phi35 triviaqa 10      laplace     0.3           0.7475        0.7475       0.0000        17        23         0.2149      0.2145                0             0 no difference of that size
+ minilm6  phi35 triviaqa 10 laplace_unit     0.2           0.6880        0.6865      -0.0013        27        67         0.1435      0.1435                0             0 no difference of that size
+ minilm6  phi35 triviaqa 10 laplace_unit     0.3           0.7475        0.7473       0.0000        29        23         0.2149      0.2149                0             0 no difference of that size
+ minilm6  phi35 triviaqa 10       public     0.2           0.6875        0.6873      -0.0002        48        50         0.1425      0.1420                0             0 no difference of that size
+ minilm6  phi35 triviaqa 10       public     0.3           0.7477        0.7473       0.0000        15        35         0.2151      0.2137                0             0 no difference of that size
+ minilm6 qwen7b    popqa  5      laplace     0.2           0.2203        0.2405       0.0010        61        36         0.1409      0.1430                0             0 no difference of that size
+ minilm6 qwen7b    popqa  5      laplace     0.3           0.3313        0.3320       0.0007        58        34         0.2497      0.2488                0             0 no difference of that size
+ minilm6 qwen7b    popqa  5 laplace_unit     0.2           0.2203        0.2245       0.0018        61        39         0.1409      0.1376                0             0 no difference of that size
+ minilm6 qwen7b    popqa  5 laplace_unit     0.3           0.3313        0.3348       0.0030        84        16         0.2497      0.2450                0             0 no difference of that size
+ minilm6 qwen7b    popqa  5       public     0.2           0.2338        0.2467       0.0010        58        38         0.1411      0.1447                0             0 no difference of that size
+ minilm6 qwen7b    popqa  5       public     0.3           0.3348        0.3372       0.0010        60        34         0.2519      0.2506                0             0 no difference of that size
+ minilm6 qwen7b    popqa 10      laplace     0.2           0.2590        0.2582      -0.0007        42        54         0.1581      0.1578                0             0 no difference of that size
+ minilm6 qwen7b    popqa 10      laplace     0.3           0.3405        0.3405       0.0000        43        49         0.2404      0.2409                0             0 no difference of that size
+ minilm6 qwen7b    popqa 10 laplace_unit     0.2           0.2590        0.2602       0.0027        64        30         0.1581      0.1511                0             0 no difference of that size
+ minilm6 qwen7b    popqa 10 laplace_unit     0.3           0.3405        0.3437       0.0023        83        16         0.2404      0.2384                0             0 no difference of that size
+ minilm6 qwen7b    popqa 10       public     0.2           0.2598        0.2622       0.0022        62        37         0.1582      0.1583                0             0 no difference of that size
+ minilm6 qwen7b    popqa 10       public     0.3           0.3420        0.3447       0.0010        58        38         0.2389      0.2393                0             0 no difference of that size
+ minilm6 qwen7b triviaqa  5      laplace     0.2           0.7160        0.7152      -0.0003        32        60         0.1547      0.1543                0             0 no difference of that size
+ minilm6 qwen7b triviaqa  5      laplace     0.3           0.7647        0.7647       0.0000         1         1         0.2351      0.2351                0             0 no difference of that size
+ minilm6 qwen7b triviaqa  5 laplace_unit     0.2           0.7160        0.7167       0.0003        56        37         0.1547      0.1545                0             0 no difference of that size
+ minilm6 qwen7b triviaqa  5 laplace_unit     0.3           0.7647        0.7647       0.0000         0        12         0.2351      0.2351                0             0 no difference of that size
+ minilm6 qwen7b triviaqa  5       public     0.2           0.7157        0.7170       0.0013        66        25         0.1534      0.1547                0             0 no difference of that size
+ minilm6 qwen7b triviaqa  5       public     0.3           0.7647        0.7647       0.0000         3         7         0.2351      0.2351                0             0 no difference of that size
+ minilm6 qwen7b triviaqa 10      laplace     0.2           0.7422        0.7282       0.0003        55        40         0.1541      0.1419                0             0 no difference of that size
+ minilm6 qwen7b triviaqa 10      laplace     0.3           0.7793        0.7793       0.0000         6         2         0.2204      0.2204                0             0 no difference of that size
+ minilm6 qwen7b triviaqa 10 laplace_unit     0.2           0.7422        0.7308       0.0005        61        33         0.1541      0.1441                0             0 no difference of that size
+ minilm6 qwen7b triviaqa 10 laplace_unit     0.3           0.7793        0.7793       0.0000         6        10         0.2204      0.2204                0             0 no difference of that size
+ minilm6 qwen7b triviaqa 10       public     0.2           0.7438        0.7412       0.0003        53        42         0.1557      0.1533                0             0 no difference of that size
+ minilm6 qwen7b triviaqa 10       public     0.3           0.7793        0.7793       0.0000        14         1         0.2204      0.2207                0             0 no difference of that size
