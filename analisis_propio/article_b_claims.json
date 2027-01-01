@@ -871,5 +871,18 @@
    "dispersion of the wordings over the strong control with their mean, popqa2: 8 conditions, equivalent 8; mean difference +0.0005",
    "mean of the wordings over the strong control, popqa2: 8 conditions, higher 4, equivalent 4; mean difference +0.0083"
   ]
+ },
+ {
+  "id": "S23",
+  "part": "sigma",
+  "status": "planned (p175_NOTA_2026-12-30.md), exploratory conditions, out of fold inside each condition",
+  "statement": "Language-model re-ranker as a second model, 56 exploratory conditions, judge label: the dispersion across wordings over the strong control with their mean is equivalent in 50, higher in 1 (NQ, MiniLM, Qwen2.5-7B, 10 passages, +0.0144 [+0.0052, +0.0235]), smaller than the margin in 1 and without a detected difference in 4; the mean of the wordings is higher in 48 of 56.",
+  "file": "out/p175c_report.txt",
+  "script": "p175c_llm_wording_exploratory.py",
+  "quotes": [
+   "dispersion of the wordings over the strong control with their mean, all collections, both re-rankers: 56 conditions, difference smaller than the margin 1, equivalent 50, higher 1, no difference detected 4; mean difference +0.0013",
+   "mean of the wordings over the strong control, all collections, both re-rankers: 56 conditions, difference smaller than the margin 6, equivalent 2, higher 48; mean difference +0.0442",
+   "dispersion of the wordings over the strong control with their mean: +0.0144 [+0.0052, +0.0235] higher"
+  ]
  }
 ]
