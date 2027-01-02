@@ -16,7 +16,7 @@ prints one line per claim and ends with `ALL BACKED`.
 | Path | Content |
 |---|---|
 | `GUIDE.md` | The article in five lines, its findings with their files, the words it uses, and the scripts that matter. |
-| `analisis_propio/pNN_*.py` | Analysis scripts, numbered in the order they were written. |
+| `analisis_propio/pNN_*.py` | Scripts, numbered in the order they were written. They include the ones that build the pools of passages, run the re-rankers, the readers and the judge, and extract the signals. |
 | `analisis_propio/pNN_NOTA_*.md` | The plan of each analysis, written and dated before it ran. |
 | `analisis_propio/out/` | Outputs that back the claims. |
 | `analisis_propio/annotation_p136/`, `annotation_p163/` | The answers annotated by a person and the labels. |
