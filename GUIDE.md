@@ -16,7 +16,7 @@ probabilities of the reader. The last two are produced anyway.
 | Finding | Number | Output file |
 |---|---|---|
 | With the same recalibration on both sides, the calibration gap of re-ranker uncertainty almost disappears | median difference from +0.0904 to +0.0021 | `analisis_propio/out/p111_report.txt` |
-| Dropout dispersion adds nothing over a strong control on new questions | gain in 0 of 16 conditions | `analisis_propio/out/p157_report.txt` |
+| Dropout dispersion gives no qualifying gain over a strong control on new questions | gain in 0 of 16 conditions | `analisis_propio/out/p157_report.txt` |
 | It costs 1.75 to 9.73 times the re-ranking | | `analisis_propio/out/p131b_cost_log.txt` |
 | Several reader signals together beat the usual single one | +0.0206 and +0.0535 AUROC | `analisis_propio/out/p157_report.txt` |
 | On PopQA the retrieval signals add to the reader | +0.0849 AUROC, 8 of 8 conditions | `analisis_propio/out/p157_report.txt` |
@@ -69,8 +69,8 @@ to article A.
 
 ## 7. What is still open
 
-An evidential re-ranker whose training does not learn yet (`p141`), and the reader Gemma-4, whose answers are long
-sentences (`p145`). The article does not use them.
+The reader Gemma-4, whose answers are long sentences (`p145`). The article does not use it. The evidential re-ranker of
+`p141` did not meet its two acceptance criteria and enters the article only in the exploratory detection analysis of `p141i`.
 
 ## 8. Rules
 

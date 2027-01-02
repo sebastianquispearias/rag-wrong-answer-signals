@@ -884,5 +884,30 @@
    "mean of the wordings over the strong control, all collections, both re-rankers: 56 conditions, difference smaller than the margin 6, equivalent 2, higher 48; mean difference +0.0442",
    "dispersion of the wordings over the strong control with their mean: +0.0144 [+0.0052, +0.0235] higher"
   ]
+ },
+ {
+  "id": "S24",
+  "part": "sigma",
+  "status": "post hoc (p175_NOTA_2_2027-01-01.md), after p175b and p175c",
+  "statement": "Language-model re-ranker, detector fitted on the exploratory questions and evaluated on the new ones, judge label: the dispersion across wordings is equivalent in 16 of 16 conditions (mean -0.0006 and +0.0005); the mean of the wordings is higher in 8 of 8 (TriviaQA) and 4 of 8 (PopQA).",
+  "file": "out/p175d_report.txt",
+  "script": "p175d_llm_wording_fitted_on_exploratory.py",
+  "quotes": [
+   "dispersion of the wordings over the strong control with their mean, triviaqa: 8 conditions, equivalent 8; mean difference -0.0006",
+   "dispersion of the wordings over the strong control with their mean, popqa: 8 conditions, equivalent 8; mean difference +0.0005",
+   "mean of the wordings over the strong control, triviaqa: 8 conditions, higher 8; mean difference +0.0511"
+  ]
+ },
+ {
+  "id": "S25",
+  "part": "sigma",
+  "status": "planned (p180_NOTA_2027-01-01.md), out of fold inside each condition, no expectation fixed",
+  "statement": "Ensemble of five BERT-L2 models as a second model on the delivered passages, judge label: its dispersion over the strong control with its mean is equivalent in 16 of 16 conditions of the new questions and, in the 56 exploratory ones, equivalent in 50, without a detected difference in 5 and smaller than the margin in 1; no qualifying gain.",
+  "file": "out/p180b_report.txt",
+  "script": "p180b_ensemble_detection.py",
+  "quotes": [
+   "dispersion of the ensemble over the strong control with its mean, new, all collections: 16 conditions, equivalent 16; mean difference +0.0001",
+   "dispersion of the ensemble over the strong control with its mean, exploratory, all collections: 56 conditions, difference smaller than the margin 1, equivalent 50, no difference detected 5; mean difference +0.0006"
+  ]
  }
 ]

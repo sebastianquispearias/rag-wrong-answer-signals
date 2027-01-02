@@ -1,0 +1,307 @@
+LABEL: the judge model says the answer is not correct. 16 conditions of the new questions and 56 exploratory ones, out of fold inside each condition.
+
+== new, triviaqa, minilm6, qwen7b, k=5: 3000 questions, wrong by the judge 0.2353; AUROC control 0.7497, control+mean 0.7503, control+mean+dispersion 0.7490 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0013 [-0.0024, -0.0002] equivalent
+  mean of the ensemble over the strong control: +0.0006 [-0.0016, +0.0030] equivalent
+
+== new, triviaqa, minilm6, qwen7b, k=10: 3000 questions, wrong by the judge 0.2207; AUROC control 0.7455, control+mean 0.7455, control+mean+dispersion 0.7441 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0014 [-0.0027, -0.0001] equivalent
+  mean of the ensemble over the strong control: +0.0000 [-0.0022, +0.0022] equivalent
+
+== new, triviaqa, minilm6, phi35, k=5: 3000 questions, wrong by the judge 0.2543; AUROC control 0.7513, control+mean 0.7510, control+mean+dispersion 0.7501 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0008 [-0.0016, -0.0001] equivalent
+  mean of the ensemble over the strong control: -0.0003 [-0.0029, +0.0021] equivalent
+
+== new, triviaqa, minilm6, phi35, k=10: 3000 questions, wrong by the judge 0.2457; AUROC control 0.7429, control+mean 0.7418, control+mean+dispersion 0.7413 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0005 [-0.0010, +0.0001] equivalent
+  mean of the ensemble over the strong control: -0.0011 [-0.0027, +0.0008] equivalent
+
+== new, triviaqa, bgem3, qwen7b, k=5: 3000 questions, wrong by the judge 0.2040; AUROC control 0.7885, control+mean 0.7878, control+mean+dispersion 0.7874 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0004 [-0.0018, +0.0010] equivalent
+  mean of the ensemble over the strong control: -0.0007 [-0.0026, +0.0011] equivalent
+
+== new, triviaqa, bgem3, qwen7b, k=10: 3000 questions, wrong by the judge 0.1987; AUROC control 0.7840, control+mean 0.7832, control+mean+dispersion 0.7829 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0003 [-0.0011, +0.0006] equivalent
+  mean of the ensemble over the strong control: -0.0008 [-0.0027, +0.0011] equivalent
+
+== new, triviaqa, bgem3, phi35, k=5: 3000 questions, wrong by the judge 0.2227; AUROC control 0.7952, control+mean 0.7948, control+mean+dispersion 0.7977 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0029 [-0.0001, +0.0058] equivalent
+  mean of the ensemble over the strong control: -0.0004 [-0.0024, +0.0015] equivalent
+
+== new, triviaqa, bgem3, phi35, k=10: 3000 questions, wrong by the judge 0.2263; AUROC control 0.8023, control+mean 0.8021, control+mean+dispersion 0.8025 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0004 [-0.0010, +0.0018] equivalent
+  mean of the ensemble over the strong control: -0.0002 [-0.0022, +0.0018] equivalent
+
+== new, popqa, minilm6, qwen7b, k=5: 3000 questions, wrong by the judge 0.5727; AUROC control 0.8353, control+mean 0.8351, control+mean+dispersion 0.8355 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0005 [-0.0009, +0.0018] equivalent
+  mean of the ensemble over the strong control: -0.0003 [-0.0016, +0.0012] equivalent
+
+== new, popqa, minilm6, qwen7b, k=10: 3000 questions, wrong by the judge 0.5623; AUROC control 0.8296, control+mean 0.8290, control+mean+dispersion 0.8285 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0006 [-0.0015, +0.0004] equivalent
+  mean of the ensemble over the strong control: -0.0006 [-0.0020, +0.0008] equivalent
+
+== new, popqa, minilm6, phi35, k=5: 3000 questions, wrong by the judge 0.5787; AUROC control 0.8328, control+mean 0.8324, control+mean+dispersion 0.8329 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0005 [-0.0008, +0.0018] equivalent
+  mean of the ensemble over the strong control: -0.0004 [-0.0021, +0.0012] equivalent
+
+== new, popqa, minilm6, phi35, k=10: 3000 questions, wrong by the judge 0.5703; AUROC control 0.8188, control+mean 0.8195, control+mean+dispersion 0.8199 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0005 [-0.0011, +0.0020] equivalent
+  mean of the ensemble over the strong control: +0.0007 [-0.0009, +0.0024] equivalent
+
+== new, popqa, bgem3, qwen7b, k=5: 3000 questions, wrong by the judge 0.5457; AUROC control 0.8502, control+mean 0.8498, control+mean+dispersion 0.8504 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0006 [-0.0006, +0.0018] equivalent
+  mean of the ensemble over the strong control: -0.0005 [-0.0022, +0.0014] equivalent
+
+== new, popqa, bgem3, qwen7b, k=10: 3000 questions, wrong by the judge 0.5543; AUROC control 0.8549, control+mean 0.8565, control+mean+dispersion 0.8565 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0000 [-0.0013, +0.0014] equivalent
+  mean of the ensemble over the strong control: +0.0016 [-0.0006, +0.0040] equivalent
+
+== new, popqa, bgem3, phi35, k=5: 3000 questions, wrong by the judge 0.5573; AUROC control 0.8456, control+mean 0.8462, control+mean+dispersion 0.8469 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0006 [-0.0005, +0.0017] equivalent
+  mean of the ensemble over the strong control: +0.0006 [-0.0009, +0.0022] equivalent
+
+== new, popqa, bgem3, phi35, k=10: 3000 questions, wrong by the judge 0.5623; AUROC control 0.8400, control+mean 0.8419, control+mean+dispersion 0.8426 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0007 [-0.0007, +0.0022] equivalent
+  mean of the ensemble over the strong control: +0.0020 [-0.0003, +0.0042] equivalent
+
+== exploratory, nq, minilm6, qwen7b, k=5: 1865 questions, wrong by the judge 0.2113; AUROC control 0.6156, control+mean 0.6135, control+mean+dispersion 0.6218 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0083 [+0.0005, +0.0163] difference smaller than the margin
+  mean of the ensemble over the strong control: -0.0021 [-0.0075, +0.0035] equivalent
+
+== exploratory, nq, minilm6, qwen7b, k=10: 1865 questions, wrong by the judge 0.2016; AUROC control 0.6154, control+mean 0.6165, control+mean+dispersion 0.6157 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0008 [-0.0059, +0.0041] equivalent
+  mean of the ensemble over the strong control: +0.0011 [-0.0046, +0.0072] equivalent
+
+== exploratory, nq, minilm6, phi35, k=5: 1865 questions, wrong by the judge 0.2488; AUROC control 0.5876, control+mean 0.5871, control+mean+dispersion 0.5947 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0076 [-0.0016, +0.0164] no difference detected
+  mean of the ensemble over the strong control: -0.0005 [-0.0059, +0.0050] equivalent
+
+== exploratory, nq, minilm6, phi35, k=10: 1865 questions, wrong by the judge 0.2488; AUROC control 0.5762, control+mean 0.5743, control+mean+dispersion 0.5754 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0011 [-0.0070, +0.0093] equivalent
+  mean of the ensemble over the strong control: -0.0019 [-0.0069, +0.0031] equivalent
+
+== exploratory, nq, minilm6, phi4, k=5: 1865 questions, wrong by the judge 0.1989; AUROC control 0.6304, control+mean 0.6329, control+mean+dispersion 0.6393 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0064 [-0.0034, +0.0162] no difference detected
+  mean of the ensemble over the strong control: +0.0025 [-0.0063, +0.0107] no difference detected
+
+== exploratory, nq, minilm6, phi4, k=10: 1865 questions, wrong by the judge 0.1818; AUROC control 0.5841, control+mean 0.5924, control+mean+dispersion 0.5970 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0046 [-0.0051, +0.0139] no difference detected
+  mean of the ensemble over the strong control: +0.0083 [-0.0019, +0.0181] no difference detected
+
+== exploratory, nq, minilm6, qwen14bmb, k=5: 1865 questions, wrong by the judge 0.1753; AUROC control 0.6346, control+mean 0.6352, control+mean+dispersion 0.6365 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0013 [-0.0062, +0.0088] equivalent
+  mean of the ensemble over the strong control: +0.0006 [-0.0063, +0.0072] equivalent
+
+== exploratory, nq, minilm6, qwen14bmb, k=10: 1865 questions, wrong by the judge 0.1609; AUROC control 0.5824, control+mean 0.5842, control+mean+dispersion 0.5869 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0027 [-0.0048, +0.0107] no difference detected
+  mean of the ensemble over the strong control: +0.0019 [-0.0083, +0.0116] no difference detected
+
+== exploratory, nq, minilm6, qwen7bmb, k=5: 1865 questions, wrong by the judge 0.1952; AUROC control 0.6054, control+mean 0.6014, control+mean+dispersion 0.6101 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0086 [-0.0026, +0.0194] no difference detected
+  mean of the ensemble over the strong control: -0.0040 [-0.0114, +0.0039] no difference detected
+
+== exploratory, nq, minilm6, qwen7bmb, k=10: 1865 questions, wrong by the judge 0.1753; AUROC control 0.6146, control+mean 0.6094, control+mean+dispersion 0.6112 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0018 [-0.0050, +0.0084] equivalent
+  mean of the ensemble over the strong control: -0.0052 [-0.0095, -0.0012] equivalent
+
+== exploratory, nq, bgem3, qwen7b, k=5: 1865 questions, wrong by the judge 0.1877; AUROC control 0.6383, control+mean 0.6354, control+mean+dispersion 0.6341 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0013 [-0.0070, +0.0042] equivalent
+  mean of the ensemble over the strong control: -0.0029 [-0.0079, +0.0021] equivalent
+
+== exploratory, nq, bgem3, qwen7b, k=10: 1865 questions, wrong by the judge 0.1920; AUROC control 0.6272, control+mean 0.6262, control+mean+dispersion 0.6235 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0027 [-0.0046, -0.0008] equivalent
+  mean of the ensemble over the strong control: -0.0009 [-0.0056, +0.0036] equivalent
+
+== exploratory, nq, bgem3, phi35, k=5: 1865 questions, wrong by the judge 0.2247; AUROC control 0.6038, control+mean 0.6031, control+mean+dispersion 0.6017 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0014 [-0.0047, +0.0022] equivalent
+  mean of the ensemble over the strong control: -0.0007 [-0.0056, +0.0043] equivalent
+
+== exploratory, nq, bgem3, phi35, k=10: 1865 questions, wrong by the judge 0.2311; AUROC control 0.5987, control+mean 0.5937, control+mean+dispersion 0.5898 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0039 [-0.0067, -0.0011] equivalent
+  mean of the ensemble over the strong control: -0.0050 [-0.0094, -0.0006] equivalent
+
+== exploratory, hotpotqa, minilm6, qwen7b, k=5: 6285 questions, wrong by the judge 0.3814; AUROC control 0.6459, control+mean 0.6666, control+mean+dispersion 0.6665 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0001 [-0.0004, +0.0002] equivalent
+  mean of the ensemble over the strong control: +0.0207 [+0.0138, +0.0275] higher
+
+== exploratory, hotpotqa, minilm6, qwen7b, k=10: 6285 questions, wrong by the judge 0.3737; AUROC control 0.6379, control+mean 0.6598, control+mean+dispersion 0.6580 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0017 [-0.0024, -0.0010] equivalent
+  mean of the ensemble over the strong control: +0.0219 [+0.0144, +0.0300] higher
+
+== exploratory, hotpotqa, minilm6, phi35, k=5: 6285 questions, wrong by the judge 0.4081; AUROC control 0.6411, control+mean 0.6597, control+mean+dispersion 0.6594 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0003 [-0.0017, +0.0010] equivalent
+  mean of the ensemble over the strong control: +0.0186 [+0.0120, +0.0249] higher
+
+== exploratory, hotpotqa, minilm6, phi35, k=10: 6285 questions, wrong by the judge 0.4138; AUROC control 0.6278, control+mean 0.6465, control+mean+dispersion 0.6463 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0002 [-0.0010, +0.0006] equivalent
+  mean of the ensemble over the strong control: +0.0187 [+0.0118, +0.0260] higher
+
+== exploratory, hotpotqa, minilm6, phi4, k=5: 6285 questions, wrong by the judge 0.3287; AUROC control 0.6511, control+mean 0.6705, control+mean+dispersion 0.6695 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0011 [-0.0018, -0.0004] equivalent
+  mean of the ensemble over the strong control: +0.0194 [+0.0123, +0.0265] higher
+
+== exploratory, hotpotqa, minilm6, phi4, k=10: 6285 questions, wrong by the judge 0.3117; AUROC control 0.6400, control+mean 0.6618, control+mean+dispersion 0.6623 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0004 [-0.0013, +0.0021] equivalent
+  mean of the ensemble over the strong control: +0.0218 [+0.0144, +0.0293] higher
+
+== exploratory, hotpotqa, minilm6, qwen14bmb, k=5: 6285 questions, wrong by the judge 0.3298; AUROC control 0.6542, control+mean 0.6724, control+mean+dispersion 0.6726 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0002 [-0.0008, +0.0012] equivalent
+  mean of the ensemble over the strong control: +0.0182 [+0.0115, +0.0248] higher
+
+== exploratory, hotpotqa, minilm6, qwen14bmb, k=10: 6285 questions, wrong by the judge 0.3117; AUROC control 0.6418, control+mean 0.6629, control+mean+dispersion 0.6627 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0002 [-0.0016, +0.0010] equivalent
+  mean of the ensemble over the strong control: +0.0211 [+0.0135, +0.0290] higher
+
+== exploratory, hotpotqa, minilm6, qwen7bmb, k=5: 6285 questions, wrong by the judge 0.3585; AUROC control 0.6510, control+mean 0.6710, control+mean+dispersion 0.6709 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0001 [-0.0009, +0.0006] equivalent
+  mean of the ensemble over the strong control: +0.0200 [+0.0125, +0.0271] higher
+
+== exploratory, hotpotqa, minilm6, qwen7bmb, k=10: 6285 questions, wrong by the judge 0.3564; AUROC control 0.6395, control+mean 0.6636, control+mean+dispersion 0.6633 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0003 [-0.0014, +0.0009] equivalent
+  mean of the ensemble over the strong control: +0.0241 [+0.0167, +0.0310] higher
+
+== exploratory, hotpotqa, bgem3, qwen7b, k=5: 6285 questions, wrong by the judge 0.3356; AUROC control 0.6996, control+mean 0.7005, control+mean+dispersion 0.7001 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0004 [-0.0010, +0.0003] equivalent
+  mean of the ensemble over the strong control: +0.0008 [-0.0007, +0.0025] equivalent
+
+== exploratory, hotpotqa, bgem3, qwen7b, k=10: 6285 questions, wrong by the judge 0.3419; AUROC control 0.6909, control+mean 0.6919, control+mean+dispersion 0.6909 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0010 [-0.0019, -0.0002] equivalent
+  mean of the ensemble over the strong control: +0.0010 [-0.0008, +0.0028] equivalent
+
+== exploratory, hotpotqa, bgem3, phi35, k=5: 6285 questions, wrong by the judge 0.3666; AUROC control 0.6935, control+mean 0.6935, control+mean+dispersion 0.6931 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0004 [-0.0014, +0.0006] equivalent
+  mean of the ensemble over the strong control: -0.0000 [-0.0015, +0.0014] equivalent
+
+== exploratory, hotpotqa, bgem3, phi35, k=10: 6285 questions, wrong by the judge 0.3827; AUROC control 0.6766, control+mean 0.6778, control+mean+dispersion 0.6774 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0004 [-0.0010, +0.0002] equivalent
+  mean of the ensemble over the strong control: +0.0013 [-0.0005, +0.0030] equivalent
+
+== exploratory, triviaqa, minilm6, qwen7b, k=5: 3000 questions, wrong by the judge 0.2390; AUROC control 0.7356, control+mean 0.7348, control+mean+dispersion 0.7344 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0003 [-0.0022, +0.0014] equivalent
+  mean of the ensemble over the strong control: -0.0009 [-0.0029, +0.0011] equivalent
+
+== exploratory, triviaqa, minilm6, qwen7b, k=10: 3000 questions, wrong by the judge 0.2190; AUROC control 0.7321, control+mean 0.7291, control+mean+dispersion 0.7286 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0005 [-0.0021, +0.0010] equivalent
+  mean of the ensemble over the strong control: -0.0030 [-0.0051, -0.0009] equivalent
+
+== exploratory, triviaqa, minilm6, phi35, k=5: 3000 questions, wrong by the judge 0.2607; AUROC control 0.7296, control+mean 0.7281, control+mean+dispersion 0.7271 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0010 [-0.0032, +0.0013] equivalent
+  mean of the ensemble over the strong control: -0.0015 [-0.0036, +0.0006] equivalent
+
+== exploratory, triviaqa, minilm6, phi35, k=10: 3000 questions, wrong by the judge 0.2657; AUROC control 0.7314, control+mean 0.7308, control+mean+dispersion 0.7306 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0002 [-0.0015, +0.0010] equivalent
+  mean of the ensemble over the strong control: -0.0006 [-0.0025, +0.0014] equivalent
+
+== exploratory, triviaqa, minilm6, phi4, k=5: 3000 questions, wrong by the judge 0.2293; AUROC control 0.7253, control+mean 0.7242, control+mean+dispersion 0.7253 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0011 [-0.0016, +0.0036] equivalent
+  mean of the ensemble over the strong control: -0.0011 [-0.0034, +0.0013] equivalent
+
+== exploratory, triviaqa, minilm6, phi4, k=10: 3000 questions, wrong by the judge 0.2137; AUROC control 0.7410, control+mean 0.7402, control+mean+dispersion 0.7399 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0003 [-0.0022, +0.0016] equivalent
+  mean of the ensemble over the strong control: -0.0008 [-0.0033, +0.0014] equivalent
+
+== exploratory, triviaqa, minilm6, qwen14bmb, k=5: 3000 questions, wrong by the judge 0.2117; AUROC control 0.7620, control+mean 0.7604, control+mean+dispersion 0.7612 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0008 [-0.0013, +0.0030] equivalent
+  mean of the ensemble over the strong control: -0.0015 [-0.0040, +0.0009] equivalent
+
+== exploratory, triviaqa, minilm6, qwen14bmb, k=10: 3000 questions, wrong by the judge 0.1973; AUROC control 0.7522, control+mean 0.7505, control+mean+dispersion 0.7501 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0005 [-0.0025, +0.0015] equivalent
+  mean of the ensemble over the strong control: -0.0016 [-0.0034, +0.0002] equivalent
+
+== exploratory, triviaqa, minilm6, qwen7bmb, k=5: 3000 questions, wrong by the judge 0.2303; AUROC control 0.7418, control+mean 0.7411, control+mean+dispersion 0.7410 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0002 [-0.0021, +0.0016] equivalent
+  mean of the ensemble over the strong control: -0.0006 [-0.0023, +0.0009] equivalent
+
+== exploratory, triviaqa, minilm6, qwen7bmb, k=10: 3000 questions, wrong by the judge 0.2193; AUROC control 0.7371, control+mean 0.7358, control+mean+dispersion 0.7359 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0001 [-0.0018, +0.0020] equivalent
+  mean of the ensemble over the strong control: -0.0013 [-0.0031, +0.0004] equivalent
+
+== exploratory, triviaqa, bgem3, qwen7b, k=5: 3000 questions, wrong by the judge 0.2087; AUROC control 0.7975, control+mean 0.7966, control+mean+dispersion 0.7960 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0006 [-0.0017, +0.0004] equivalent
+  mean of the ensemble over the strong control: -0.0009 [-0.0026, +0.0010] equivalent
+
+== exploratory, triviaqa, bgem3, qwen7b, k=10: 3000 questions, wrong by the judge 0.2040; AUROC control 0.7914, control+mean 0.7913, control+mean+dispersion 0.7906 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0007 [-0.0015, +0.0002] equivalent
+  mean of the ensemble over the strong control: -0.0001 [-0.0025, +0.0023] equivalent
+
+== exploratory, triviaqa, bgem3, phi35, k=5: 3000 questions, wrong by the judge 0.2270; AUROC control 0.8055, control+mean 0.8048, control+mean+dispersion 0.8034 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0014 [-0.0025, -0.0003] equivalent
+  mean of the ensemble over the strong control: -0.0007 [-0.0020, +0.0006] equivalent
+
+== exploratory, triviaqa, bgem3, phi35, k=10: 3000 questions, wrong by the judge 0.2343; AUROC control 0.8013, control+mean 0.8010, control+mean+dispersion 0.8004 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0006 [-0.0016, +0.0004] equivalent
+  mean of the ensemble over the strong control: -0.0002 [-0.0024, +0.0018] equivalent
+
+== exploratory, popqa, minilm6, qwen7b, k=5: 3000 questions, wrong by the judge 0.5643; AUROC control 0.8462, control+mean 0.8456, control+mean+dispersion 0.8453 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0003 [-0.0014, +0.0008] equivalent
+  mean of the ensemble over the strong control: -0.0006 [-0.0016, +0.0004] equivalent
+
+== exploratory, popqa, minilm6, qwen7b, k=10: 3000 questions, wrong by the judge 0.5627; AUROC control 0.8425, control+mean 0.8421, control+mean+dispersion 0.8423 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0003 [-0.0007, +0.0013] equivalent
+  mean of the ensemble over the strong control: -0.0004 [-0.0020, +0.0012] equivalent
+
+== exploratory, popqa, minilm6, phi35, k=5: 3000 questions, wrong by the judge 0.5797; AUROC control 0.8421, control+mean 0.8410, control+mean+dispersion 0.8408 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0002 [-0.0012, +0.0008] equivalent
+  mean of the ensemble over the strong control: -0.0011 [-0.0019, -0.0003] equivalent
+
+== exploratory, popqa, minilm6, phi35, k=10: 3000 questions, wrong by the judge 0.5680; AUROC control 0.8308, control+mean 0.8305, control+mean+dispersion 0.8316 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0011 [-0.0004, +0.0026] equivalent
+  mean of the ensemble over the strong control: -0.0003 [-0.0016, +0.0008] equivalent
+
+== exploratory, popqa, minilm6, phi4, k=5: 3000 questions, wrong by the judge 0.5767; AUROC control 0.8357, control+mean 0.8352, control+mean+dispersion 0.8351 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0001 [-0.0011, +0.0008] equivalent
+  mean of the ensemble over the strong control: -0.0004 [-0.0015, +0.0006] equivalent
+
+== exploratory, popqa, minilm6, phi4, k=10: 3000 questions, wrong by the judge 0.5600; AUROC control 0.8405, control+mean 0.8401, control+mean+dispersion 0.8402 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0001 [-0.0011, +0.0013] equivalent
+  mean of the ensemble over the strong control: -0.0004 [-0.0015, +0.0007] equivalent
+
+== exploratory, popqa, minilm6, qwen14bmb, k=5: 3000 questions, wrong by the judge 0.5597; AUROC control 0.8374, control+mean 0.8372, control+mean+dispersion 0.8377 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0005 [-0.0010, +0.0019] equivalent
+  mean of the ensemble over the strong control: -0.0002 [-0.0012, +0.0009] equivalent
+
+== exploratory, popqa, minilm6, qwen14bmb, k=10: 3000 questions, wrong by the judge 0.5467; AUROC control 0.8426, control+mean 0.8425, control+mean+dispersion 0.8430 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0005 [-0.0007, +0.0018] equivalent
+  mean of the ensemble over the strong control: -0.0001 [-0.0018, +0.0016] equivalent
+
+== exploratory, popqa, minilm6, qwen7bmb, k=5: 3000 questions, wrong by the judge 0.5657; AUROC control 0.8437, control+mean 0.8440, control+mean+dispersion 0.8437 ==
+  dispersion of the ensemble over the strong control with its mean: -0.0003 [-0.0013, +0.0008] equivalent
+  mean of the ensemble over the strong control: +0.0003 [-0.0009, +0.0014] equivalent
+
+== exploratory, popqa, minilm6, qwen7bmb, k=10: 3000 questions, wrong by the judge 0.5567; AUROC control 0.8452, control+mean 0.8460, control+mean+dispersion 0.8463 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0003 [-0.0006, +0.0013] equivalent
+  mean of the ensemble over the strong control: +0.0007 [-0.0009, +0.0023] equivalent
+
+== exploratory, popqa, bgem3, qwen7b, k=5: 3000 questions, wrong by the judge 0.5493; AUROC control 0.8577, control+mean 0.8606, control+mean+dispersion 0.8616 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0009 [-0.0006, +0.0024] equivalent
+  mean of the ensemble over the strong control: +0.0030 [+0.0004, +0.0058] equivalent
+
+== exploratory, popqa, bgem3, qwen7b, k=10: 3000 questions, wrong by the judge 0.5503; AUROC control 0.8643, control+mean 0.8695, control+mean+dispersion 0.8727 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0031 [+0.0010, +0.0053] equivalent
+  mean of the ensemble over the strong control: +0.0053 [+0.0022, +0.0081] equivalent
+
+== exploratory, popqa, bgem3, phi35, k=5: 3000 questions, wrong by the judge 0.5620; AUROC control 0.8498, control+mean 0.8534, control+mean+dispersion 0.8545 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0011 [-0.0004, +0.0025] equivalent
+  mean of the ensemble over the strong control: +0.0036 [+0.0010, +0.0063] equivalent
+
+== exploratory, popqa, bgem3, phi35, k=10: 3000 questions, wrong by the judge 0.5597; AUROC control 0.8536, control+mean 0.8600, control+mean+dispersion 0.8627 ==
+  dispersion of the ensemble over the strong control with its mean: +0.0026 [-0.0000, +0.0052] equivalent
+  mean of the ensemble over the strong control: +0.0065 [+0.0030, +0.0100] difference smaller than the margin
+
+== per contrast, part and collection ==
+  dispersion of the ensemble over the strong control with its mean, new, triviaqa: 8 conditions, equivalent 8; mean difference -0.0002
+  dispersion of the ensemble over the strong control with its mean, new, all collections: 16 conditions, equivalent 16; mean difference +0.0001
+  mean of the ensemble over the strong control, new, triviaqa: 8 conditions, equivalent 8; mean difference -0.0004
+  mean of the ensemble over the strong control, new, all collections: 16 conditions, equivalent 16; mean difference +0.0000
+  dispersion of the ensemble over the strong control with its mean, new, popqa: 8 conditions, equivalent 8; mean difference +0.0004
+  mean of the ensemble over the strong control, new, popqa: 8 conditions, equivalent 8; mean difference +0.0004
+  dispersion of the ensemble over the strong control with its mean, exploratory, nq: 14 conditions, difference smaller than the margin 1, equivalent 8, no difference detected 5; mean difference +0.0023
+  dispersion of the ensemble over the strong control with its mean, exploratory, all collections: 56 conditions, difference smaller than the margin 1, equivalent 50, no difference detected 5; mean difference +0.0006
+  mean of the ensemble over the strong control, exploratory, nq: 14 conditions, equivalent 10, no difference detected 4; mean difference -0.0006
+  mean of the ensemble over the strong control, exploratory, all collections: 56 conditions, difference smaller than the margin 1, equivalent 41, higher 10, no difference detected 4; mean difference +0.0036
+  dispersion of the ensemble over the strong control with its mean, exploratory, hotpotqa: 14 conditions, equivalent 14; mean difference -0.0004
+  mean of the ensemble over the strong control, exploratory, hotpotqa: 14 conditions, equivalent 4, higher 10; mean difference +0.0148
+  dispersion of the ensemble over the strong control with its mean, exploratory, triviaqa: 14 conditions, equivalent 14; mean difference -0.0003
+  mean of the ensemble over the strong control, exploratory, triviaqa: 14 conditions, equivalent 14; mean difference -0.0011
+  dispersion of the ensemble over the strong control with its mean, exploratory, popqa: 14 conditions, equivalent 14; mean difference +0.0007
+  mean of the ensemble over the strong control, exploratory, popqa: 14 conditions, difference smaller than the margin 1, equivalent 13; mean difference +0.0011
